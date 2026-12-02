@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+{% block noindex %}<meta name="robots" content="noindex">{% endblock %}
+{% block title %}Add Course{% endblock %}
+{% block customCss %}
+    {{ super() }}
+{% endblock %}
+{% block content %}
+
+<div class="container" style="max-width: 700px;" data-aos="fade-up">
+    <h2 class="mb-3">Add New Course</h2>
+    <form method="POST">
+
+        <div class="mb-3">
+            <label>Course Name</label>
+            <input type="text" name="name" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label>Category</label>
+            <select name="category" class="form-control">
+                <option>MRCP1</option>
+                <option>MRCP2</option>
+                <option>MEDICINE</option>
+                <option>PACES</option>
+                <option>Free Courses</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label>Image Path (static)</label>
+            <input type="text" name="image" class="form-control" placeholder="mrcp1/1.png">
+        </div>
+
+        <div class="mb-3">
+            <label>Description</label>
+            <textarea name="description" class="form-control" rows="4"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label>Contents</label>
+            <textarea name="contents" class="form-control" rows="5"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label>Fees</label>
+            <textarea name="fees" class="form-control" rows="5"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label>Display Order</label>
+            <input type="number" name="display_order" class="form-control" value="0">
+        </div>
+
+        <button class="btn btn-success w-100">Create Course</button>
+    </form>
+</div>
+
+{% endblock %}

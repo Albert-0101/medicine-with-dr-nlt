@@ -1,0 +1,272 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}Medicine Respiration Test{% endblock %}
+{% block quizHeaderTitle %}Medicine Respiration Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 65-year-old male with a 40 pack-year smoking history presents with a 6-month history of progressive exertional dyspnea and a chronic cough productive of white sputum. On examination, he is tachypneic with a prolonged expiratory phase and faint wheezing bilaterally. Spirometry is performed before and after the administration of 400 mcg of inhaled Salbutamol.",
+    "questionEnd": "Which of the following post-bronchodilator spirometric parameters is required to confirm a diagnosis of Chronic Obstructive Pulmonary Disease (COPD)?",
+    "options": [
+      "A. An FEV1/FVC ratio \u2265 0.70",
+      "B. An FEV1/FVC ratio < 0.70",
+      "C. An increase in FEV1 by >12% and >200 mL",
+      "D. A Total Lung Capacity (TLC) <80% of predicted values",
+      "E. A post-bronchodilator FEV1 >80% of predicted values"
+    ],
+    "answer": "B. An FEV1/FVC ratio < 0.70",
+    "explanation": "According to the GOLD criteria, the diagnostic hallmark of COPD is fixed (non-fully reversible) airflow limitation. This is defined mechanically by a post-bronchodilator Forced Expiratory Volume in 1 second to Forced Vital Capacity (FEV1/FVC) ratio of <0.70. A significant bronchodilator reversibility response points toward asthma rather than COPD, while a reduced TLC indicates a restrictive rather than an obstructive defect."
+  },
+  {
+    "question": "A 24-year-old female presents to the emergency department with an acute, severe exacerbation of asthma. She is tachycardic (118 bpm), tachypneic (28 breaths/min), and speaking in broken sentences. A continuous nebulized beta-2 agonist and systemic corticosteroids have been initiated. An arterial blood gas (ABG) is performed on room air.",
+    "questionEnd": "Which of the following ABG results represents a critical warning sign of impending respiratory failure and mandates immediate senior anesthetic review?",
+    "options": [
+      "A. pH 7.46, pCO2 4.2 kPa (31.5 mmHg), pO2 9.2 kPa (69 mmHg)",
+      "B. pH 7.48, pCO2 3.8 kPa (28.5 mmHg), pO2 10.1 kPa (75.8 mmHg)",
+      "C. pH 7.35, pCO2 5.3 kPa (40 mmHg), pO2 8.8 kPa (66 mmHg)",
+      "D. pH 7.51, pCO2 3.2 kPa (24 mmHg), pO2 11.5 kPa (86.3 mmHg)",
+      "E. pH 7.44, pCO2 4.0 kPa (30 mmHg), pO2 9.5 kPa (71.3 mmHg)"
+    ],
+    "answer": "C. pH 7.35, pCO2 5.3 kPa (40 mmHg), pO2 8.8 kPa (66 mmHg)",
+    "explanation": "During an acute severe asthma exacerbation, hyperventilation normally causes a primary respiratory alkalosis with a low pCO2 (hypocapnia). Finding a 'normal' or rising pCO2 (5.3 kPa or 40 mmHg) in a tiring patient indicates that they can no longer maintain the extreme work of breathing required to clear carbon dioxide. This represents an alarming sign of respiratory muscle exhaustion and impending respiratory failure, constituting a life-threatening 'silent chest' equivalent that warrants urgent anesthetic or ICU intervention."
+  },
+  {
+    "question": "A 45-year-old male presents with a 5-day history of high fever, pleuritic right-sided chest pain, and a cough productive of rusty-colored sputum. On physical examination, there is dullness to percussion, increased tactile fremitus, and bronchial breathing at the right lung base. A chest X-ray confirms right lower lobe consolidation.",
+    "questionEnd": "What is the most common causative pathogen responsible for this presentation of community-acquired pneumonia (CAP)?",
+    "options": [
+      "A. Mycoplasma pneumoniae",
+      "B. Haemophilus influenzae",
+      "C. Streptococcus pneumoniae",
+      "D. Legionella pneumophila",
+      "E. Staphylococcus aureus"
+    ],
+    "answer": "C. Streptococcus pneumoniae",
+    "explanation": "Streptococcus pneumoniae (pneumococcus) remains the most common causative pathogen of community-acquired bacterial pneumonia across all age groups globally, classically presenting with an acute onset of high fever, lobar consolidation, and 'rusty' sputum. Mycoplasma is an atypical pathogen causing diffuse interstitial changes, while Haemophilus is heavily associated with underlying COPD."
+  },
+  {
+    "question": "A 35-year-old male accountant presents to the acute medical clinic with a 4-day history of dry cough, low-grade fever, malaise, and progressive shortness of breath. He was recently commenced on low-dose oral Prednisolone for a severe dermatological flare. His chest X-ray shows patchy bilateral interstitial infiltrates. Laboratory testing reveals a markedly elevated serum lactate dehydrogenase (LDH).",
+    "questionEnd": "What diagnosis is supported by a sputum sample stained with silver stain demonstrating multiple round, cup-shaped cysts?",
+    "options": [
+      "A. Mycoplasma pneumonia; treat with oral Clarithromycin",
+      "B. Pneumocystis jirovecii pneumonia (PJP); treat with high-dose Co-trimoxazole (Sulfamethoxazole/Trimethoprim)",
+      "C. Pulmonary Tuberculosis; initiate rifampicin, isoniazid, pyrazinamide, and ethambutol",
+      "D. Invasive Pulmonary Aspergillosis; treat with intravenous Voriconazole",
+      "E. Legionnaires' disease; treat with intravenous Levofloxacin"
+    ],
+    "answer": "B. Pneumocystis jirovecii pneumonia (PJP); treat with high-dose Co-trimoxazole (Sulfamethoxazole/Trimethoprim)",
+    "explanation": "Pneumocystis jirovecii is an opportunistic fungal pathogen that causes severe pneumonia in immunocompromised hosts, including patients on systemic corticosteroids. Classic features include an elevated serum LDH, exertional desaturation, and interstitial infiltrates, with silver stains showing characteristic cup-shaped cysts. High-dose Co-trimoxazole is the definitive first-line therapeutic agent."
+  },
+  {
+    "question": "A 58-year-old male is evaluated using the CURB-65 scoring system in the emergency department for a newly diagnosed community-acquired pneumonia. His parameters are: Confused to time and place, Respiratory Rate 32 breaths/min, Blood Pressure 105/65 mmHg, Age 58 years, and Blood Urea Nitrogen (BUN) 8.2 mmol/L (elevated).",
+    "questionEnd": "What is his calculated CURB-65 score, and what is the recommended management pathway based on this score?",
+    "options": [
+      "A. Score of 1; suitable for outpatient management with oral antibiotics",
+      "B. Score of 2; requires short-stay inpatient admission or close outpatient surveillance",
+      "C. Score of 3; indicates severe pneumonia requiring urgent inpatient admission and consideration for intensive care unit (ICU) assessment",
+      "D. Score of 4; mandates immediate intubation and mechanical ventilation",
+      "E. Score of 5; indicates terminal disease eligible for palliative care pathways only"
+    ],
+    "answer": "C. Score of 3; indicates severe pneumonia requiring urgent inpatient admission and consideration for intensive care unit (ICU) assessment",
+    "explanation": "The CURB-65 scoring system assigns 1 point each for: Confusion (present = 1), Urea >7 mmol/L (present = 1), Respiratory rate \u2265 30 breaths/min (present = 1), Blood pressure (systolic <90 or diastolic \u2264 60 mmHg; absent = 0), and Age \u2265 65 years (absent = 0). This patient scores 3 points (Confusion, Urea, Respiratory rate). A score \u2265 3 indicates high-risk severe pneumonia, requiring urgent inpatient hospital admission and consideration for intensive care review."
+  },
+  {
+    "question": "A 28-year-old woman presents with a 3-week history of dry cough, progressive exertional dyspnea, and painful, red nodules over both shins (erythema nodosum). She also notes bilateral ankle swelling and arthralgia. A chest X-ray reveals striking, symmetrical bilateral hilar lymphadenopathy with clear lung fields. Serum angiotensin-converting enzyme (ACE) levels are elevated.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Pulmonary Tuberculosis",
+      "B. Hodgkin Lymphoma",
+      "C. Sarcoidosis (L\u00f6fgren's syndrome variant)",
+      "D. Idiopathic Pulmonary Fibrosis",
+      "E. Small cell lung carcinoma"
+    ],
+    "answer": "C. Sarcoidosis (L\u00f6fgren's syndrome variant)",
+    "explanation": "L\u00f6fgren's syndrome is an acute, benign presentation of sarcoidosis characterized by the clinical triad of bilateral hilar lymphadenopathy, erythema nodosum, and polyarthritis/arthralgia. Sarcoidosis is a multisystem, non-caseating granulomatous disease that frequently elevates serum ACE levels. Because L\u00f6fgren's syndrome has a highly specific clinical phenotype with an excellent prognosis, a tissue biopsy is often unnecessary if this configuration is fully present."
+  },
+  {
+    "question": "A 62-year-old male retired shipyard worker presents with a 1-year history of progressive, non-productive cough and exertional dyspnea. On physical examination, he has digital clubbing and fine, velcro-like end-expiratory crackles heard throughout both lung bases.",
+    "questionEnd": "What diagnosis is supported by a High-Resolution Computed Tomography (HRCT) of the chest demonstrating subpleural reticular opacities, traction bronchiectasis, and a 'honeycombing' pattern?",
+    "options": [
+      "A. Chronic Bronchitis",
+      "B. Idiopathic Pulmonary Fibrosis (IPF)",
+      "C. Hypersensitivity Pneumonitis",
+      "D. Pulmonary Alveolar Proteinosis",
+      "E. Acute Respiratory Distress Syndrome (ARDS)"
+    ],
+    "answer": "B. Idiopathic Pulmonary Fibrosis (IPF)",
+    "explanation": "Idiopathic Pulmonary Fibrosis is a chronic, progressive fibrosing interstitial pneumonia of unknown etiology. It characteristically presents in older adults with progressive dyspnea, dry cough, digital clubbing, and bilateral basal 'velcro' crackles. The definitive diagnostic pattern on HRCT is a Usual Interstitial Pneumonia (UIP) pattern, characterized by subpleural, basal-predominant reticulation, traction bronchiectasis, and honeycombing."
+  },
+  {
+    "question": "A 43-year-old woman undergoes an elective total abdominal hysterectomy. On postoperative day 3, she develops sudden-onset, severe dyspnea, tachycardia (112 bpm), and pleuritic right-sided chest pain. She is hypoxic with an oxygen saturation of 89% on room air. Her chest X-ray is entirely normal.",
+    "questionEnd": "What is the diagnostic imaging modality of choice to confirm the suspected diagnosis?",
+    "options": [
+      "A. Contrast-enhanced Computed Tomography Pulmonary Angiogram (CTPA)",
+      "B. Transthoracic echocardiography (TTE)",
+      "C. Flexible fiberoptic bronchoscopy",
+      "D. High-Resolution CT of the chest (HRCT)",
+      "E. Barium swallow study"
+    ],
+    "answer": "A. Contrast-enhanced Computed Tomography Pulmonary Angiogram (CTPA)",
+    "explanation": "This patient is presenting with a classic, high-acuity acute pulmonary embolism (PE), a major postoperative risk driven by deep vein thrombosis tracking into the pulmonary arterial bed. For a stable patient with suspected PE, a contrast-enhanced CTPA is the first-line diagnostic imaging modality of choice, as it directly visualizes filling defects within the pulmonary vasculature. A normal chest X-ray in a severely dyspneic, hypoxic patient is highly characteristic of an acute PE."
+  },
+  {
+    "question": "A 71-year-old male with a 50 pack-year smoking history presents with a 3-month history of hemoptysis, unexplained weight loss, and a persistent right-sided cough. A chest CT reveals a central, cavitating 4 cm mass near the right main bronchus. Laboratory evaluation reveals an elevated serum adjusted calcium level of 2.92 mmol/L with a suppressed parathyroid hormone (PTH) level.",
+    "questionEnd": "What histological subtype of lung cancer is most likely responsible for this presentation?",
+    "options": [
+      "A. Adenocarcinoma",
+      "B. Small cell carcinoma",
+      "C. Squamous cell carcinoma",
+      "D. Large cell neuroendocrine carcinoma",
+      "E. Bronchial carcinoid tumor"
+    ],
+    "answer": "C. Squamous cell carcinoma",
+    "explanation": "Squamous cell carcinoma of the lung is strongly linked to smoking and characteristically arises centrally within the major bronchi, often undergoing central necrosis and cavitation. It is uniquely associated with the paraneoplastic production of Parathyroid Hormone-Related Protein (PTHrP), which stimulates osteoclasts and drives hypercalcemia while suppressing native pituitary PTH. Adenocarcinoma, by contrast, is typically peripheral and is the most common subtype in non-smokers."
+  },
+  {
+    "question": "A 68-year-old male with severe COPD is admitted to the medical ward with an acute hypercapnic respiratory failure exacerbation. Despite optimal therapy with controlled oxygen (24% Venturi mask), nebulized bronchodilators, and systemic steroids, his repeat arterial blood gas reveals: pH 7.28, pCO2 8.4 kPa (63 mmHg), and HCO3 32 mmol/L.",
+    "questionEnd": "What is the next most appropriate management step to avoid endotracheal intubation?",
+    "options": [
+      "A. Increase the oxygen delivery via a high-flow non-rebreather mask to 15 L/min",
+      "B. Initiate Non-Invasive Positive Pressure Ventilation (NIPPV) via a bilevel nasal/facial mask (BiPAP)",
+      "C. Administer an intravenous bolus of high-dose Doxapram respiratory stimulant",
+      "D. Intravenous loading dose of Aminophylline",
+      "E. Immediate sedation and surgical tracheostomy formation"
+    ],
+    "answer": "B. Initiate Non-Invasive Positive Pressure Ventilation (NIPPV) via a bilevel nasal/facial mask (BiPAP)",
+    "explanation": "For patients experiencing an acute exacerbation of COPD with persistent hypercapnic respiratory acidosis (pH < 7.35, pCO2 > 6.0 kPa) despite optimal medical therapy, bilevel NIPPV is the gold-standard treatment of choice. It decreases the work of breathing, improves alveolar ventilation, facilitates CO2 clearance, and significantly reduces intubation rates and mortality. High-flow unmonitored oxygen is contraindicated as it can worsen hypercapnia by blunting the hypoxic respiratory drive."
+  },
+  {
+    "question": "A 22-year-old male tall, thin college student presents to emergency services with sudden-onset left-sided pleuritic chest pain and dyspnea that began while he was watching television. On physical examination, there is decreased chest expansion, hyper-resonance to percussion, and an absolute absence of breath sounds over the left lung field. Tracheal deviation is not present. A chest X-ray confirms a primary spontaneous pneumothorax with a 3.5 cm rim of air at the level of the hilum.",
+    "questionEnd": "What is the correct initial management strategy?",
+    "options": [
+      "A. Reassurance and discharge home with a repeat outpatient X-ray in 2 weeks",
+      "B. Needle aspiration of the pleural space using a 14-16G cannula in the second intercostal space",
+      "C. Emergent insertion of a large-bore surgical chest tube in the left fifth intercostal space",
+      "D. Immediate needle decompression in the left second intercostal space at the mid-clavicular line",
+      "E. High-dose oral steroid therapy to promote pleural reabsorption"
+    ],
+    "answer": "B. Needle aspiration of the pleural space using a 14-16G cannula in the second intercostal space",
+    "explanation": "According to BTS and international guidelines, a large (>2 cm at the hilum) primary spontaneous pneumothorax in a hemodynamically stable patient should first be managed with simple needle aspiration. If aspiration fails to reduce the size or resolve symptoms, inserting a small-bore intercostal chest drain is the next step. Immediate needle decompression is reserved exclusively for a life-threatening tension pneumothorax, which features hemodynamic instability and mediastinal/tracheal shift."
+  },
+  {
+    "question": "A 55-year-old male presents with a 2-week history of a progressive left-sided pleural effusion. Thoracentesis is performed to analyze the pleural fluid, yielding the following parameters: Pleural fluid protein 42 g/L, synchronous serum protein 62 g/L, and pleural fluid LDH 240 U/L (Upper limit of normal for serum LDH is 200 U/L).",
+    "questionEnd": "How is this fluid classified according to Light's criteria, and what is the most likely category of underlying disease?",
+    "options": [
+      "A. Transudate; highly suggestive of congestive heart failure or liver cirrhosis",
+      "B. Exudate; highly suggestive of underlying malignancy, pneumonia, or tuberculosis",
+      "C. Transudate; highly suggestive of nephrotic syndrome volume expansion",
+      "D. Chylothorax; highly suggestive of thoracic duct rupture",
+      "E. Pseudotransudate; pathognomonic for severe acute pancreatitis"
+    ],
+    "answer": "B. Exudate; highly suggestive of underlying malignancy, pneumonia, or tuberculosis",
+    "explanation": "Under Light's criteria, a pleural effusion is classified as an exudate if it meets at least one of the following criteria: (1) Pleural fluid protein / serum protein ratio >0.5; (2) Pleural fluid LDH / serum LDH ratio >0.6; or (3) Pleural fluid LDH >2/3 the upper limit of normal for serum LDH. In this patient, the protein ratio is 42/62 = 0.67 (>0.5), which classifies the fluid as an exudate. Exudates are driven by localized inflammation, infection, or malignancy that increases capillary permeability, whereas transudates are driven by systemic hydrostatic or oncotic pressure imbalances (e.g., heart failure)."
+  },
+  {
+    "question": "A 34-year-old female primary school teacher is evaluated for a 2-month history of persistent cough, low-grade evening fevers, drenching night sweats, and a 6 kg weight loss. She grew up in an endemic region. A chest X-ray reveals a patch of fibrocavitary consolidation in the left lung apex along with prominent ipsilateral hilar lymphadenopathy.",
+    "questionEnd": "What is the standard first-line initial phase pharmacological regimen for this condition?",
+    "options": [
+      "A. Rifampicin and Isoniazid daily for 6 months",
+      "B. Rifampicin, Isoniazid, Pyrazinamide, and Ethambutol daily for 2 months",
+      "C. High-dose Azithromycin, Ethambutol, and Rifabutin for 12 months",
+      "D. Intravenous Ceftriaxone and oral Clarithromycin for 14 days",
+      "E. Ciprofloxacin and Metronidazole duotherapy for 1 month"
+    ],
+    "answer": "B. Rifampicin, Isoniazid, Pyrazinamide, and Ethambutol daily for 2 months",
+    "explanation": "This clinical presentation (chronic productive cough, night sweats, weight loss, upper lobe cavitatory changes) is classic for active Pulmonary Tuberculosis (TB). Standard initial therapy for fully drug-sensitive Mycobacterium tuberculosis consists of a 2-month intensive phase with four drugs: Rifampicin, Isoniazid, Pyrazinamide, and Ethambutol. This is followed by a 4-month continuation phase with Rifampicin and Isoniazid alone, making a total of 6 months of therapy. Current guidelines also recommend a 4-month treatment regimen (2HPMZ/2HPM) as an alternative to the standard 6-month regimen."
+  },
+  {
+    "question": "A 50-year-old male presents to the clinic with severe daytime somnolence, morning headaches, and cognitive fog. His partner reports that he snores loudly and has frequent, alarming gasping episodes during sleep. On examination, his BMI is 36 kg/m^2, his neck circumference is increased, and he has a crowded oropharynx (Mallampati score 4).",
+    "questionEnd": "What is the gold-standard diagnostic evaluation required to confirm this condition?",
+    "options": [
+      "A. 24-hour ambulatory arterial blood gas monitoring",
+      "B. Overnight inpatient nocturnal polysomnography",
+      "C. High-Resolution CT scan of the upper airway structures",
+      "D. Flexible fiberoptic laryngoscopy during wakefulness",
+      "E. Direct spirometry before and after exercise challenge"
+    ],
+    "answer": "B. Overnight inpatient nocturnal polysomnography",
+    "explanation": "The clinical description identifies Obstructive Sleep Apnea (OSA), a condition characterized by repetitive closure or collapse of the upper airway during sleep, leading to transient hypoxia and sleep fragmentation. Overnight polysomnography (or multi-channel respiratory polygraphy) is the gold-standard diagnostic tool, which records airflow, respiratory effort, electroencephalography, and oxygen saturation to calculate the Apnea-Hypopnea Index (AHI)."
+  },
+  {
+    "question": "A 68-year-old female with a history of severe rheumatoid arthritis is admitted with a severe bacterial urosepsis. Over the next 24 hours, she develops severe dyspnea, tachypnea, and severe hypoxemia refractory to high-flow oxygen, requiring mechanical ventilation. Her chest X-ray reveals diffuse, bilateral fluffy alveolar infiltrates (\"white-out lungs\"). Echocardiography demonstrates a normal left ventricular function with a normal capillary wedge pressure.",
+    "questionEnd": "What pathology explains this sudden pulmonary failure?",
+    "options": [
+      "A. Acute cardiogenic pulmonary edema from myocardial infarction",
+      "B. Acute Respiratory Distress Syndrome (ARDS) secondary to non-thoracic sepsis",
+      "C. Fulminant acute interstitial eosinophilic pneumonia",
+      "D. Idiopathic fibrosing cryptogenic organizing pneumonia",
+      "E. Bilateral main stem mucous plugging obstruction"
+    ],
+    "answer": "B. Acute Respiratory Distress Syndrome (ARDS) secondary to non-thoracic sepsis",
+    "explanation": "ARDS is an acute, life-threatening inflammatory lung injury precipitated by a systemic insult (such as sepsis, trauma, or severe pancreatitis). It is characterized pathologically by endothelial damage, increased alveolar-capillary permeability, and diffuse alveolar damage, resulting in non-cardiogenic pulmonary edema. Diagnosis requires: acute onset (<1 week), bilateral opacities on chest imaging not fully explained by volume overload, and severe hypoxemia (PaO2/FiO2 ratio \u2264 300 mmHg) with no evidence of left atrial hypertension."
+  },
+  {
+    "question": "A 45-year-old male presents with chronic cough and progressive dyspnea. He has worked for 20 years in sandblasting and stone cutting. A chest X-ray demonstrates multiple small, rounded opacities predominant in the upper lung zones along with a characteristic \"eggshell calcification\" pattern of the hilar lymph nodes.",
+    "questionEnd": "What occupational lung disease is present, and which infectious disease is this patient at a significantly increased lifetime risk of contracting?",
+    "options": [
+      "A. Asbestosis; increased risk of malignant pleural mesothelioma",
+      "B. Silicosis; increased risk of Pulmonary Tuberculosis",
+      "C. Coal Workers' Pneumoconiosis; increased risk of rheumatoid lung disease (Caplan's syndrome)",
+      "D. Berylliosis; increased risk of non-Hodgkin lymphoma",
+      "E. Farmer's Lung; increased risk of invasive candidiasis"
+    ],
+    "answer": "B. Silicosis; increased risk of Pulmonary Tuberculosis",
+    "explanation": "Long-term inhalation of crystalline silica dioxide (common in sandblasting, quarrying, and stone work) causes silicosis, an occupational pneumoconiosis characterized by upper-zone fibrotic nodules and 'eggshell' calcification of the hilar lymph nodes. Silica particles damage alveolar macrophages, impairing their ability to clear mycobacteria and significantly increasing the patient's susceptibility to Pulmonary Tuberculosis (silicotuberculosis)."
+  },
+  {
+    "question": "A 23-year-old male presents with a chronic cough and recurrent episodes of lower respiratory tract infections since early childhood, often productive of large volumes of purulent, foul-smelling sputum. He also notes chronic foul-smelling diarrhea and steatorrhea. On examination, he has digital clubbing and diffuse bilateral coarse crackles. A high-resolution CT scan confirms extensive, widespread bronchiectasis.",
+    "questionEnd": "What genetic test is indicated to confirm the diagnosis?",
+    "options": [
+      "A. Alpha-1 antitrypsin phenotype testing",
+      "B. Cystic Fibrosis Transmembrane Conductance Regulator (CFTR) gene mutation analysis or sweat chloride testing",
+      "C. Ciliary ultrastructural analysis via electron microscopy",
+      "D. Somatic JAK2 point mutation screening",
+      "E. Serum immunoglobulin electrophoresis panel"
+    ],
+    "answer": "B. Cystic Fibrosis Transmembrane Conductance Regulator (CFTR) gene mutation analysis or sweat chloride testing",
+    "explanation": "This patient presents with signs of Cystic Fibrosis (CF), an autosomal recessive disorder caused by mutations in the CFTR gene. Defective chloride transport results in dehydrated, hyperviscous exocrine secretions that lead to chronic bronchiectasis and recurrent infections in the respiratory tract, alongside exocrine pancreatic insufficiency (causing malabsorption and steatorrhea) in the gastrointestinal tract. A sweat chloride test (>60 mmol/L) or CFTR genetic analysis is diagnostic."
+  },
+  {
+    "question": "A 34-year-old male presents with a 3-month history of episodic dyspnea, wheezing, and dry cough that occurs predominantly at night and during early morning hours. He notes that his symptoms clear completely during vacations. Spirometry performed while he is symptomatic demonstrates an obstructive pattern that reverses completely, showing an increase in FEV1 of 16% and 280 mL after inhaling 400 mcg of Salbutamol.",
+    "questionEnd": "What is the diagnosis, and what is the preferred first-line maintenance therapy for long-term control?",
+    "options": [
+      "A. COPD; treat with long-acting anticholinergic (LAMA) monotherapy",
+      "B. Asthma; treat with an inhaled corticosteroid (ICS) combined with a long-acting beta-2 agonist (LABA) as needed or daily maintenance",
+      "C. Chronic Bronchitis; treat with continuous low-dose oral prednisone",
+      "D. Bronchiectasis; treat with rotating courses of oral fluoroquinolones",
+      "E. Cryptogenic organizing pneumonia; treat with immediate surgical resection"
+    ],
+    "answer": "B. Asthma; treat with an inhaled corticosteroid (ICS) combined with a long-acting beta-2 agonist (LABA) as needed or daily maintenance",
+    "explanation": "The variable symptoms (nocturnal wheezing, coughing) and objective evidence of significant, fully reversible airflow limitation (FEV1 improvement >12% and >200 mL) confirm a diagnosis of asthma. Under GINA and British guidelines, managing asthma avoids short-acting beta-agonist (SABA) monotherapy due to increased risk of exacerbations. Instead, first-line controller maintenance and reliever therapy centers on a low-dose Inhaled Corticosteroid (ICS) combined with a fast-onset Long-Acting Beta-Agonist (LABA), such as Formoterol, used as needed or as regular daily maintenance."
+  },
+  {
+    "question": "A 38-year-old male non-smoker presents with progressive exertional dyspnea and cough over the past 2 years. His father died of severe emphysema at age 42, and his brother has a history of unexplained juvenile liver cirrhosis. On examination, he has decreased breath sounds and hyper-resonance predominant at both lung bases. A chest X-ray confirms panacinar emphysema localized predominantly to the lower lung zones.",
+    "questionEnd": "What is the diagnostic laboratory evaluation of choice?",
+    "options": [
+      "A. High-resolution CT scan tracking airway dimensions",
+      "B. Serum Alpha-1 Antitrypsin (AAT) level and Pi-typing (phenotype) analysis",
+      "C. Sweat chloride conductivity analysis",
+      "D. Serum anti-nuclear antibody (ANA) screening panel",
+      "E. Sputum cytology looking for malignant squamous sheets"
+    ],
+    "answer": "B. Serum Alpha-1 Antitrypsin (AAT) level and Pi-typing (phenotype) analysis",
+    "explanation": "Alpha-1 antitrypsin deficiency is an autosomal co-dominant genetic disorder where a lack of the protease inhibitor AAT leaves the lungs vulnerable to unregulated neutrophil elastase activity. This leads to early-onset panacinar emphysema which, unlike standard smoking-induced centrilobular emphysema, characteristically involves the lower lung zones (basal predominance). It is frequently accompanied by hepatic protein accumulation leading to liver cirrhosis. Confirming the diagnosis requires measuring serum AAT levels and performing genetic Pi-typing."
+  },
+  {
+    "question": "A 52-year-old woman with a history of regular tobacco use presents to clinic for a routine review. Her spirometry reveals a post-bronchodilator FEV1/FVC ratio of 0.62, confirming an obstructive airflow defect, and her absolute post-bronchodilator FEV1 is calculated at 64% of her predicted value.",
+    "questionEnd": "According to the GOLD spirometric staging criteria for COPD, how is her airflow limitation classified?",
+    "options": [
+      "A. GOLD 1 (Mild)",
+      "B. GOLD 2 (Moderate)",
+      "C. GOLD 3 (Severe)",
+      "D. GOLD 4 (Very Severe)",
+      "E. Stage 0 (At-risk pre-clinical phenotype)"
+    ],
+    "answer": "B. GOLD 2 (Moderate)",
+    "explanation": "Once an obstructive defect (FEV1/FVC < 0.70) is confirmed, the severity of airflow limitation in COPD is graded based on the post-bronchodilator FEV1 percentage of predicted values: GOLD 1 (Mild): FEV1 \u2265 80% predicted; GOLD 2 (Moderate): 50% \u2264 FEV1 < 80% predicted; GOLD 3 (Severe): 30% \u2264 FEV1 < 50% predicted; GOLD 4 (Very Severe): FEV1 < 30% predicted. Since this patient's FEV1 is 64% predicted, she is staged as GOLD 2 (Moderate)."
+  }
+]
+
+</script>
+{% endblock %}

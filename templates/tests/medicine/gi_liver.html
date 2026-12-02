@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}Medicine GI Liver Test{% endblock %}
+{% block quizHeaderTitle %}Medicine GI Liver Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 42-year-old woman presents to her general practitioner with a 6-month history of progressive fatigue, generalized pruritus, and dry eyes. On physical examination, she has mild xanthelasma around her eyelids and a palpable liver edge. Laboratory investigations reveal a significantly elevated serum alkaline phosphatase (ALP) level, mild hyperbilirubinemia, and strongly positive anti-mitochondrial antibodies (AMA).",
+    "questionEnd": "What is the first-line medical therapy to slow disease progression?",
+    "options": [
+      "A. High-dose oral Prednisolone",
+      "B. Ursodeoxycholic acid (UDCA)",
+      "C. Intravenous Infliximab infusions",
+      "D. Oral Azathioprine",
+      "E. High-dose Penicillamine"
+    ],
+    "answer": "B. Ursodeoxycholic acid (UDCA)",
+    "explanation": "This patient presents with classic features of Primary Biliary Cholangitis (PBC), formerly known as primary biliary cirrhosis. PBC is a chronic, autoimmune cholestatic liver disease characterized by the destruction of interlobular bile ducts, classically presenting in middle-aged women with fatigue, pruritus, and a highly specific positive anti-mitochondrial antibody (AMA) titer. Ursodeoxycholic acid (UDCA) is the first-line therapy, as it alters the bile acid pool to reduce choleretic toxicity and slows progression toward cirrhosis. Corticosteroids do not provide structural benefits in pure PBC."
+  },
+  {
+    "question": "A 28-year-old man presents with a 4-week history of bloody diarrhea, lower abdominal cramping, and tenesmus. On examination, he is febrile (37.9°C) and has localized left lower quadrant tenderness. Rigid sigmoidoscopy reveals diffuse, continuous mucosal inflammation, erythema, and loss of the normal vascular pattern extending proximally from the anal verge. A biopsy confirms crypt abscesses and architectural distortion limited to the mucosa.",
+    "questionEnd": "What is the most appropriate first-line therapy for inducing remission in this patient if the disease is mild-to-moderate?",
+    "options": [
+      "A. Oral Metronidazole",
+      "B. Topical or oral 5-Aminosalicylic acid (5-ASA / Mesalazine)",
+      "C. Subcutaneous Adalimumab",
+      "D. Intravenous Cyclosporine",
+      "E. Oral Azathioprine maintenance monotherapy"
+    ],
+    "answer": "B. Topical or oral 5-Aminosalicylic acid (5-ASA / Mesalazine)",
+    "explanation": "The clinical presentation (bloody diarrhea, tenesmus), sigmoidoscopy findings (continuous inflammation extending from the rectum), and histological landmarks (mucosal inflammation with crypt abscesses) confirm a diagnosis of Ulcerative Colitis (UC). For mild-to-moderate active UC, 5-aminosalicylic acid (5-ASA) compounds, such as mesalazine, are the first-line therapeutic agents utilized to induce and maintain remission. Azathioprine is used for maintaining remission in steroid-dependent or refractory cases, but it works too slowly to induce acute remission."
+  },
+  {
+    "question": "A 64-year-old male with a long-standing history of alcohol misuse and chronic hepatitis C infection is brought to the emergency department vomiting large amounts of bright red blood. On examination, he is hypotensive (BP 85/50 mmHg), tachycardic (HR 115 bpm), and has visible spider naevi and caput medusae across his abdomen. While aggressive fluid resuscitation and blood cross-matching are underway, which pharmacological agent should be initiated immediately before emergency endoscopy?",
+    "questionEnd": "Which pharmacological agent should be initiated immediately before emergency endoscopy?",
+    "options": [
+      "A. High-dose intravenous Omeprazole infusion",
+      "B. Intravenous Terlipressin bolus",
+      "C. Intravenous Tranexamic acid",
+      "D. Oral Carvedilol titrated to effect",
+      "E. Subcutaneous Low-Molecular-Weight Heparin"
+    ],
+    "answer": "B. Intravenous Terlipressin bolus",
+    "explanation": "This patient is presenting with a life-threatening upper gastrointestinal hemorrhage secondary to ruptured esophageal or gastric varices, driven by underlying portal hypertension and liver cirrhosis. A vasoactive medication, such as Terlipressin (or Octreotide), must be administered immediately on clinical suspicion of variceal bleeding before diagnostic endoscopy. Terlipressin induces splanchnic vasoconstriction, reducing portal venous inflow and variceal pressure to slow the bleeding. Proton pump inhibitors are indicated for peptic ulcer disease, but do not control active variceal hemorrhage."
+  },
+  {
+    "question": "A 35-year-old woman presents with chronic, alternating bouts of diarrhea and constipation accompanied by lower abdominal bloating and pain that is consistently relieved by defecation. She notes that her symptoms worsen during periods of high stress. Exhaustive laboratory screens return completely normal results for full blood count, C-reactive protein (CRP), fecal calprotectin, and anti-tissue transglutaminase (anti-tTG) antibodies.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Celiac disease",
+      "B. Crohn's disease",
+      "C. Irritable Bowel Syndrome (IBS)",
+      "D. Microscopic colitis",
+      "E. Small Intestinal Bacterial Overgrowth (SIBO)"
+    ],
+    "answer": "C. Irritable Bowel Syndrome (IBS)",
+    "explanation": "This patient fulfills the Rome criteria for Irritable Bowel Syndrome (IBS), a functional bowel disorder characterized by abdominal pain linked to alterations in bowel habits (diarrhea/constipation) and bloating, in the absolute absence of organic, structural, or biochemical pathology. Normal inflammatory markers (CRP), negative fecal calprotectin (ruling out inflammatory bowel disease), and negative anti-tTG antibodies (ruling out celiac disease) help confirm this non-organic diagnostic presentation."
+  },
+  {
+    "question": "A 19-year-old male student presents to health services with a 3-day history of low-grade fever, anorexia, and right lower quadrant abdominal pain. Over the last 12 hours, the pain has localized to a point one-third of the distance from the anterior superior iliac spine to the umbilicus, and is intensely sharp. On examination, there is marked rebound tenderness and guarding at this spot.",
+    "questionEnd": "What is the underlying mechanical mechanism responsible for this presentation?",
+    "options": [
+      "A. Transmural ulceration and granuloma formation in the terminal ileum",
+      "B. Luminal obstruction of the appendix by a fecolith, leading to ischemia and inflammation",
+      "C. Microperforation of an acquired pulsion diverticulum in the sigmoid colon",
+      "D. Retrograde reflux of pancreatic enzymes causing localized fat necrosis",
+      "E. Autoimmune destruction of the mucosal brush border enzymes"
+    ],
+    "answer": "B. Luminal obstruction of the appendix by a fecolith, leading to ischemia and inflammation",
+    "explanation": "The presentation describes acute appendicitis with localized pain and rebound tenderness at McBurney's point. The primary initiating event in acute appendicitis is almost always structural obstruction of the appendiceal lumen, most frequently by a fecolith, lymphoid hyperplasia, or foreign body. This obstruction increases intraluminal pressure, compromising venous and lymphatic drainage, which leads to bacterial overgrowth, localized ischemia, inflammation, and eventual visceral-to-somatic pain migration."
+  },
+  {
+    "question": "A 47-year-old man presents with severe, burning epigastric pain that worsens 2 to 3 hours after meals and frequently wakes him up during the night. He notes that the pain is temporarily relieved by eating food or taking antacids. A urea breath test returns a positive result.",
+    "questionEnd": "What is the primary triple-therapy eradication regimen recommended by standard guidelines to cure this condition?",
+    "options": [
+      "A. Omeprazole, Amoxicillin, and Metronidazole for 5 days",
+      "B. Omeprazole, Clarithromycin, and Amoxicillin (or Metronidazole) for 7 to 14 days",
+      "C. Ranitidine, Bismuth subsalicylate, and Tetracycline for 21 days",
+      "D. Omeprazole and high-dose Clarithromycin duotherapy for 1 month",
+      "E. Oral Prednisolone, Sulfasalazine, and Amoxicillin for 10 days"
+    ],
+    "answer": "B. Omeprazole, Clarithromycin, and Amoxicillin (or Metronidazole) for 7 to 14 days",
+    "explanation": "The patient has a duodenal peptic ulcer caused by Helicobacter pylori infection, supported by postprandial pain relief and a positive urea breath test. Standard first-line eradication therapy consists of a Proton Pump Inhibitor (PPI) like omeprazole combined with two antibiotics—typically Clarithromycin and Amoxicillin (or Metronidazole if penicillin-allergic)—administered twice daily for 7 to 14 days. However, recent guidelines have shifted the first-line treatment for H. pylori eradication to bismuth quadruple therapy or PCAB (vonoprazan) dual or triple therapy."
+  },
+  {
+    "question": "A 34-year-old woman is investigated for a 1-year history of chronic diarrhea, abdominal bloating, significant weight loss, and iron-deficiency anemia. She also reports an intensely itchy, blistering rash over her elbows and knees. Serological screening reveals high titers of anti-tissue transglutaminase (anti-tTG) IgA antibodies.",
+    "questionEnd": "What pathognomonic histological triad is expected on a duodenal biopsy to confirm the diagnosis?",
+    "options": [
+      "A. Crypt abscesses, non-caseating granulomas, and transmural fissures",
+      "B. Villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes",
+      "C. Caseating granulomas, multinucleated giant cells, and acid-fast bacilli",
+      "D. Mucosal architectural distortion, goblet cell depletion, and superficial ulceration",
+      "E. Periodic acid-Schiff (PAS)-positive macrophages within the lamina propria"
+    ],
+    "answer": "B. Villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes",
+    "explanation": "This patient has celiac disease, supported by chronic malabsorption, iron-deficiency anemia, a positive anti-tTG serology, and a characteristic skin presentation of dermatitis herpetiformis. The gold-standard confirmatory test is an endoscopic duodenal biopsy, which characteristically demonstrates a histological triad of total or subtotal villous atrophy, crypt hyperplasia, and a marked increase in intraepithelial lymphocytes (IELs). Treatment requires strict, lifelong adherence to a gluten-free diet."
+  },
+  {
+    "question": "A 52-year-old overweight male presents to clinic with a 2-year history of severe retrosternal burning pain that worsens after large meals and when lying flat in bed at night. He reports occasional regurgitation of sour, acidic fluid into his mouth. He has no dysphagia, weight loss, or anemia.",
+    "questionEnd": "What is the initial, most appropriate management strategy according to step-down clinical guidelines?",
+    "options": [
+      "A. Schedule an urgent outpatient barium swallow study",
+      "B. Arrange for immediate surgical Nissen fundoplication",
+      "C. Initiate a 4-to-8-week trial of a daily Proton Pump Inhibitor (PPI) plus lifestyle modifications",
+      "D. Perform an urgent diagnostic upper gastrointestinal endoscopy within 48 hours",
+      "E. Prescribe long-term continuous oral steroid therapy"
+    ],
+    "answer": "C. Initiate a 4-to-8-week trial of a daily Proton Pump Inhibitor (PPI) plus lifestyle modifications",
+    "explanation": "The clinical history describes uncomplicated Gastroesophageal Reflux Disease (GERD). In the absence of 'red flag' or alarm symptoms (such as progressive dysphagia, odynophagia, unexplained weight loss, iron-deficiency anemia, or persistent vomiting), guidelines recommend an initial empirical therapeutic trial of a Proton Pump Inhibitor (e.g., Omeprazole 20 mg daily) for 4 to 8 weeks alongside lifestyle modifications (weight loss, elevating the head of the bed, avoiding late-night meals). Endoscopy is reserved for patients over 55 with new symptoms, those with alarm flags, or those refractory to PPI therapy."
+  },
+  {
+    "question": "A 29-year-old healthcare worker undergoing a routine occupational health assessment is screened for Hepatitis B. The serological panel yields the following results:\nHepatitis B Surface Antigen (HBsAg): Negative\nAnti-Hepatitis B Core Total Antibody (Anti-HBc): Positive\nAnti-Hepatitis B Surface Antibody (Anti-HBs): Positive (>100 mIU/mL)\nHepatitis B e-Antigen (HBeAg): Negative",
+    "questionEnd": "According to the serological diagnostic pathways, what is the correct clinical interpretation of this patient's immune profile?",
+    "options": [
+      "A. Susceptible to infection; requires immediate initiation of the 3-dose HBV vaccine series",
+      "B. Acute active Hepatitis B infection with high viral replication rates",
+      "C. Chronic active Hepatitis B infection; requires urgent antiviral therapy with Tenofovir",
+      "D. Immunity due to natural resolved past infection",
+      "E. Immunity due to prior Hepatitis B vaccination alone"
+    ],
+    "answer": "D. Immunity due to natural resolved past infection",
+    "explanation": "The presence of Anti-HBs indicates protection/immunity against the virus. To differentiate between vaccine-induced immunity and immunity from a naturally cleared past infection, the Anti-HBc (core antibody) is utilized. Prior vaccination only exposes the individual to the surface antigen, resulting in an isolated positive Anti-HBs with a negative Anti-HBc. Because this patient is Anti-HBc positive, they must have been exposed to the native core antigen during a natural infection that has since been successfully cleared (confirmed by the negative HBsAg)."
+  },
+  {
+    "question": "A 56-year-old male with a history of liver cirrhosis presents to the emergency department with progressive abdominal distension and discomfort over the past 2 weeks. On physical examination, there is a distinct fluid thrill and shifting dullness. Paracentesis is performed to analyze the ascitic fluid. The serum albumin level is 32 g/L and the ascitic fluid albumin level is 10 g/L.",
+    "questionEnd": "What does this calculated gradient indicate regarding the underlying cause of the ascites?",
+    "options": [
+      "A. A gradient of 22 g/L, confirming portal hypertension",
+      "B. A gradient of 0.31 g/L, indicating peritoneal carcinomatosis",
+      "C. A gradient of 10 g/L, indicating tuberculous peritonitis",
+      "D. A gradient of 42 g/L, confirming acute nephrotic syndrome",
+      "E. A gradient of 2.2 g/L, confirming acute severe pancreatitis"
+    ],
+    "answer": "A. A gradient of 22 g/L, confirming portal hypertension",
+    "explanation": "The Serum-Ascites Albumin Gradient (SAAG) is calculated by subtracting the ascitic fluid albumin concentration from the synchronous serum albumin concentration (SAAG = Serum Albumin - Ascitic Albumin). In this patient, the SAAG is 32 - 10 = 22 g/L. A SAAG gradient >11 g/L indicates that the ascites is driven by increased hydrostatic pressure within the portal venous system (portal hypertension), which is typical of liver cirrhosis, congestive heart failure, or Budd-Chiari syndrome. A gradient < 11 g/L indicates non-portal hypotensive etiologies, such as peritoneal carcinomatosis, tuberculosis, or nephrotic syndrome."
+  },
+  {
+    "question": "A 43-year-old woman is brought to the emergency department with severe, constant epigastric pain that radiates through to her back. The pain began suddenly 6 hours ago after a heavy meal and is partially relieved by sitting up and leaning forward. She has persistent vomiting. On examination, she is tachycardic and has significant epigastric tenderness.",
+    "questionEnd": "Which of the following diagnostic findings is most specific for confirming acute pancreatitis?",
+    "options": [
+      "A. Serum alkaline phosphatase (ALP) level > 4 times the upper limit of normal",
+      "B. A serum lipase or amylase level > 3 times the upper limit of normal",
+      "C. Plain abdominal X-ray showing a 'sentinel loop' of dilated bowel",
+      "D. Leukocytosis with an elevated erythrocyte sedimentation rate (ESR)",
+      "E. Total serum bilirubin concentration exceeding 50 mcmol/L"
+    ],
+    "answer": "B. A serum lipase or amylase level > 3 times the upper limit of normal",
+    "explanation": "Under the international guidelines, a diagnosis of acute pancreatitis requires meeting at least two of the following three criteria: (1) characteristic acute, severe epigastric pain radiating to the back; (2) serum amylase or lipase elevation > 3 times the upper limit of normal; and (3) characteristic findings on cross-sectional abdominal imaging (CT or MRI). Serum lipase is preferred over amylase due to its higher sensitivity and longer diagnostic window, but an elevation > 3 times ULN in either enzyme provides biochemical confirmation."
+  },
+  {
+    "question": "A 50-year-old male with a history of chronic hepatitis B infection undergoes a routine screening abdominal ultrasound. The scan reveals a new, ill-defined 3.5 cm solid hypoechoic nodule within the right hepatic lobe. A follow-up triphasic contrast-enhanced CT scan of the abdomen demonstrates rapid, intense contrast enhancement during the arterial phase, followed by rapid contrast clearance ('washout') during the venous and delayed phases.",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Hepatic hemangioma",
+      "B. Focal nodular hyperplasia",
+      "C. Hepatocellular Carcinoma (HCC)",
+      "D. Pyogenic liver abscess",
+      "E. Metastatic adenocarcinoma"
+    ],
+    "answer": "C. Hepatocellular Carcinoma (HCC)",
+    "explanation": "In a patient with underlying liver cirrhosis or chronic hepatitis B/C infection, a solid hepatic mass displaying the characteristic vascular enhancement pattern of arterial phase hyperenhancement followed by venous or delayed phase portal 'washout' is diagnostic of Hepatocellular Carcinoma (HCC). Due to the high specificity of this contrast-enhanced imaging profile (on CT or MRI), a tissue biopsy is not mandatory for diagnosis and is often avoided to prevent potential tract seeding. Hemangiomas demonstrate peripheral nodular centripetal enhancement, not rapid washout."
+  },
+  {
+    "question": "A 72-year-old woman presents with a 3-day history of worsening left lower quadrant abdominal pain, low-grade fever, and localized constipation. On physical examination, she has significant tenderness, guarding, and rebound tenderness isolated to the left iliac fossa. Laboratory investigations reveal a leukocytosis and elevated C-reactive protein (CRP).",
+    "questionEnd": "What is the diagnostic imaging modality of choice to evaluate this acute condition and rule out localized abscess formation?",
+    "options": [
+      "A. Urgent barium enema study",
+      "B. Contrast-enhanced Computed Tomography (CT) scan of the abdomen and pelvis",
+      "C. Rigid colonoscopy with deep terminal ileum intubation",
+      "D. Transabdominal pelvic ultrasound alone",
+      "E. Magnetic Resonance Cholangiopancreatography (MRCP)"
+    ],
+    "answer": "B. Contrast-enhanced Computed Tomography (CT) scan of the abdomen and pelvis",
+    "explanation": "This patient is presenting with acute diverticulitis, commonly described as a 'left-sided appendicitis' due to its clinical presentation in Western countries. A contrast-enhanced CT scan of the abdomen and pelvis is the gold-standard imaging modality used to confirm the diagnosis, evaluate the severity, and rule out complications like macroperforation, fistula, or localized abscess formation. Colonoscopy and barium enemas are strictly contraindicated during the acute phase of diverticulitis due to the high risk of converting an inflamed diverticulum into a free perforation."
+  },
+  {
+    "question": "A 54-year-old female with type 2 diabetes mellitus, hypertension, and a BMI of 33 kg/m2 is evaluated for persistently elevated liver enzymes found on a routine screening panel. Her alcohol intake is negligible. Laboratory tests show: ALT 72 U/L (Normal <45 U/L) and AST 58 U/L (Normal <35 U/L). Viral hepatitis screens, iron studies, and autoimmune markers are entirely normal. An abdominal ultrasound demonstrates diffuse hyperechogenicity of the liver parenchyma with acoustic attenuation.",
+    "questionEnd": "Under the updated nomenclature and staging system, what is the diagnosis and the primary initial management priority?",
+    "options": [
+      "A. Cryptogenic cirrhosis; arrange for immediate liver transplantation evaluation",
+      "B. Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD); prioritize structured weight loss, optimized glycemic control, and cardiovascular risk reduction",
+      "C. Acute alcoholic hepatitis; prescribe high-dose oral Prednisolone for 28 days",
+      "D. Primary sclerosing cholangitis; initiate lifelong high-dose Ursodeoxycholic acid",
+      "E. Isolated hypertriglyceridemia; prescribe immediate high-dose Fenofibrate monotherapy"
+    ],
+    "answer": "B. Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD); prioritize structured weight loss, optimized glycemic control, and cardiovascular risk reduction",
+    "explanation": "This patient meets the diagnostic parameters for MASLD (formerly NAFLD), which requires evidence of hepatic steatosis (confirmed by the 'bright liver' on ultrasound) alongside at least one cardiometabolic risk factor (obesity, type 2 diabetes, or hypertension) in the absence of significant alcohol intake or other secondary causes of fat accumulation. The core treatment strategy focuses on lifestyle modification to achieve a target weight loss of 7-10% to resolve steatohepatitis, alongside aggressive secondary prevention of cardiometabolic risk, as cardiovascular disease remains the leading cause of mortality in these patients."
+  },
+  {
+    "question": "A 38-year-old man presents with a 2-week history of worsening jaundice, dark urine, and pale stools. Laboratory testing reveals: Total Bilirubin 98 mcmol/L, Alanine Transaminase (ALT) 1,250 U/L (Normal <45 U/L), and Alkaline Phosphatase (ALP) 140 U/L (Normal <120 U/L).",
+    "questionEnd": "What broad category of liver injury and matching primary etiology does this laboratory profile represent?",
+    "options": [
+      "A. Cholestatic pattern, highly suggestive of mechanical common bile duct obstruction",
+      "B. Hepatocellular pattern, highly suggestive of acute viral or toxic hepatic injury",
+      "C. Isolated unconjugated hyperbilirubinemia, highly suggestive of Gilbert's syndrome",
+      "D. Infiltrative pattern, highly suggestive of primary hepatic amyloidosis",
+      "E. Microscopic macrovesicular steatosis, confirming metabolic dysfunction-associated steatohepatitis"
+    ],
+    "answer": "B. Hepatocellular pattern, highly suggestive of acute viral or toxic hepatic injury",
+    "explanation": "This biochemical profile demonstrates a profound, isolated elevation of aminotransferases (ALT is >25 times the upper limit of normal), with only a mild, non-proportional rise in alkaline phosphatase (ALP). This represents a classic 'hepatocellular pattern' of acute liver injury, indicating direct damage to hepatocytes, as seen in acute viral hepatitis (A, B, or E), drug/toxic insults (paracetamol overdose), or ischemic hepatitis ('shock liver'). A cholestatic pattern, by contrast, presents with a primary, disproportionate elevation of ALP and gamma-GT, typical of mechanical biliary obstruction or drug-induced cholestasis."
+  },
+  {
+    "question": "A 55-year-old woman with a history of long-standing, severe gastroesophageal reflux disease (GERD) undergoes a surveillance upper gastrointestinal endoscopy. Biopsies obtained from the distal esophagus reveal that the normal stratified squamous epithelium has been replaced by specialized columnar epithelium with goblet cells (intestinal metaplasia).",
+    "questionEnd": "What is the clinical significance of this finding, and how is it managed?",
+    "options": [
+      "A. It is a benign normal adaptation that requires no further follow-up",
+      "B. It represents Barrett's esophagus, which carries an increased risk for esophageal adenocarcinoma and requires routine endoscopic surveillance",
+      "C. It confirms a low-grade esophageal candidiasis infection requiring oral fluconazole",
+      "D. It represents an emergency pre-cancerous state that dictates immediate surgical esophagectomy",
+      "E. It confirms a high risk for squamous cell carcinoma, requiring radiotherapy"
+    ],
+    "answer": "B. It represents Barrett's esophagus, which carries an increased risk for esophageal adenocarcinoma and requires routine endoscopic surveillance",
+    "explanation": "Replacing the normal stratified squamous epithelium of the distal esophagus with specialized columnar epithelium containing goblet cells defines Barrett's esophagus. Barrett's esophagus is a metaplastic response to chronic acid and bile exposure from long-standing GERD. Its primary clinical significance is that it acts as a pre-malignant lesion, increasing the risk of developing esophageal adenocarcinoma. Management focuses on aggressive acid suppression with PPIs to manage symptoms and routine endoscopic surveillance with protocol biopsies to monitor for dysplasia."
+  },
+  {
+    "question": "A 38-year-old woman presents to the emergency department with a 2-day history of progressive right upper quadrant abdominal pain that radiates to her right shoulder blade. She notes that the pain is constant, severe, and accompanied by a low-grade fever and nausea. On physical examination, there is an abrupt cessation of inspiration when the examiner deeply palpates the right upper quadrant under the costal margin.",
+    "questionEnd": "What is this clinical sign, and what diagnosis does it support?",
+    "options": [
+      "A. Rovsing's sign, supporting acute retrocecal appendicitis",
+      "B. Murphy's sign, supporting acute cholecystitis",
+      "C. Grey Turner's sign, supporting severe hemorrhagic pancreatitis",
+      "D. Carnett's sign, supporting an abdominal wall hematoma",
+      "E. Courvoisier's sign, supporting a malignant pancreatic head mass"
+    ],
+    "answer": "B. Murphy's sign, supporting acute cholecystitis",
+    "explanation": "An abrupt arrest of inspiration during deep palpation of the right upper quadrant under the costal margin is a positive Murphy's sign. This occurs when the inflamed gallbladder wall comes into contact with the examiner's fingers as the diaphragm descends during inspiration. A positive Murphy's sign, combined with localized right upper quadrant pain, fever, and leukocytosis, is highly suggestive of acute cholecystitis, an inflammatory condition typically triggered by a gallstone obstructing the cystic duct."
+  },
+  {
+    "question": "A 60-year-old male with a history of liver cirrhosis secondary to chronic hepatitis C presents to the emergency department with a 2-day history of progressive confusion, slurred speech, and a coarse, flapping tremor of his outstretched hands. He was recently started on high-dose loop diuretics for ascites volume management.",
+    "questionEnd": "What is the primary therapeutic agent used first-line to treat this neurological complication?",
+    "options": [
+      "A. Intravenous Phenytoin load",
+      "B. Intravenous Haloperidol infusion",
+      "C. Oral or rectal Lactulose",
+      "D. High-dose oral Dexamethasone",
+      "E. Continuous intravenous Thiamine infusion"
+    ],
+    "answer": "C. Oral or rectal Lactulose",
+    "explanation": "This patient is presenting with hepatic encephalopathy, a neuropsychiatric complication of advanced liver disease and portal-systemic shunting. It is characterized by cognitive impairment, slurred speech, and asterixis (a coarse, flapping tremor of outstretched hands), often precipitated by diuretics, hypokalemia, infections, or gastrointestinal bleeding. The primary therapeutic goal is to reduce neurotoxic ammonia levels in the blood. Lactulose, a non-absorbable disaccharide, is the first-line treatment; it is metabolized by colonic bacteria into organic acids that acidify the gut lumen, converting ammonia (NH3) into non-absorbable ammonium (NH4+) to trap and eliminate it through osmotic diarrhea."
+  },
+  {
+    "question": "A 29-year-old male presents with chronic, foul-smelling diarrhea that floats in the toilet bowl and is difficult to flush, accompanied by significant weight loss and abdominal bloating. Laboratory evaluation reveals a low serum carotene level and a prolonged prothrombin time (PT) that corrects with parenteral vitamin K administration.",
+    "questionEnd": "What is the primary underlying functional pathophysiology?",
+    "options": [
+      "A. Refractory secretory diarrhea due to a VIPoma tumor",
+      "B. Intestinal malabsorption of dietary fats (steatorrhea) causing fat-soluble vitamin deficiencies",
+      "C. Accelerated colonic transit time due to hyperthyroidism",
+      "D. Osmotic fluid shifts driven by an isolated lactase enzyme deficiency",
+      "E. Chronic mucosal blood loss due to microangiopathic vascular ectasias"
+    ],
+    "answer": "B. Intestinal malabsorption of dietary fats (steatorrhea) causing fat-soluble vitamin deficiencies",
+    "explanation": "The presentation describes steatorrhea—the excretion of abnormal quantities of fat with feces due to reduced intestinal absorption or pancreatic insufficiency. Fat-rich stools are characteristically pale, bulky, foul-smelling, and float in the toilet bowl. Impaired fat absorption leads to deficiencies in the fat-soluble vitamins (A, D, E, and K). Malabsorption of vitamin K impairs the gamma-carboxylation of clotting factors II, VII, IX, and X, which prolongs the prothrombin time (PT) and increases bleeding risks."
+  },
+  {
+    "question": "A 67-year-old male presents to the emergency department with a 24-hour history of severe, cramping generalized abdominal pain, absolute constipation, and persistent, feculent vomiting. On physical examination, his abdomen is markedly distended and tympanic to percussion, with high-pitched, tinkling bowel sounds. A plain abdominal X-ray demonstrates multiple dilated loops of small bowel (> 4 cm) central in location, showing a 'string of pearls' sign and a complete absence of gas in the rectum.",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Acute paralytic ileus",
+      "B. Acute mechanical small bowel obstruction",
+      "C. Chronic toxic megacolon",
+      "D. Acute mesenteric arterial thrombosis",
+      "E. Irritable Bowel Syndrome (IBS)"
+    ],
+    "answer": "B. Acute mechanical small bowel obstruction",
+    "explanation": "The combination of cramping abdominal pain, absolute constipation (no flatus or stool), vomiting, abdominal distension, and high-pitched, tinkling bowel sounds is highly characteristic of acute mechanical small bowel obstruction. Radiographic findings of central dilated loops of small bowel with a 'string of pearls' pattern (reflecting small pockets of gas trapped between valvulae conniventes in a fluid-filled bowel) and an absence of distal colonic gas support this mechanical obstruction profile. Paralytic ileus, by contrast, presents with a silent abdomen (absent bowel sounds) and diffuse gas distribution throughout both the small and large intestines."
+  }
+]
+</script>
+{% endblock %}

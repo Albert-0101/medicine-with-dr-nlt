@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://medicine-with-dr-nlt.onrender.com/sitemap.xml

@@ -1,0 +1,291 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}ECG Picture Test{% endblock %}
+{% block quizHeaderTitle %}ECG Picture Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+    {
+        "question": "An unresponsive 74-year-old female is brought to the resuscitation bay.",
+        "questionEnd": "What is the immediate first-line management step?",
+        "image": "../../../static/Picture1.png",
+        "options": [
+            "A. Synchronized electrical cardioversion at 100J",
+            "B. Immediate unsynchronized high-energy defibrillation",
+            "C. Intravenous push of 1 mg Epinephrine",
+            "D. Intravenous bolus of 300 mg Amiodarone",
+            "E. Endotracheal intubation and mechanical ventilation"
+        ],
+        "answer": "B. Immediate unsynchronized high-energy defibrillation",
+        "explanation": "ECG shows ventricular fibrillation"
+    },
+    {
+        "question": "A 58-year-old man with underlying Diabetes mellitus, Hypertension and CKD, now presenting with breathlessness.",
+        "questionEnd": "What is the ECG Diagnosis?",
+        "image": "../../../static/Picture2.png",
+        "options": [
+            "A. Anterior STEMI",
+            "B. Pulmonary embolism",
+            "C. Hyperkalemia",
+            "D. WPW syndrome",
+            "E. Pericardial effusion"
+        ],
+        "answer": "C. Hyperkalemia",
+        "explanation": ""
+    },
+    {
+        "question": "A 44-year-old female presents with severe dyspnea and hypoxemia.",
+        "questionEnd": "What acute condition does ECG strongly support?",
+        "image": "../../../static/Picture3.png",
+        "options": [
+            "A. Acute Aortic Dissection",
+            "B. Acute Massive Pulmonary Embolism",
+            "C. Acute Constrictive Pericarditis",
+            "D. Anterior Wall Myocardial Infarction",
+            "E. Left Bundle Branch Block"
+        ],
+        "answer": "B. Acute Massive Pulmonary Embolism",
+        "explanation": "S1Q3T3 pattern, tachycardia, partial RBBB"
+    },
+    {
+        "question": "A 71-year-old woman with a history of heart failure presents to triage with severe lightheadedness and palpitations.",
+        "questionEnd": "What is the diagnosis?",
+        "image": "../../../static/Picture4.png",
+        "options": [
+            "A. Supraventricular Tachycardia (SVT)",
+            "B. Ventricular Tachycardia (VT)",
+            "C. Atrial Flutter with 2:1 conduction block",
+            "D. Sinus Tachycardia with Right Bundle Branch Block",
+            "E. Accelerated Idioventricular Rhythm (AIVR)"
+        ],
+        "answer": "B. Ventricular Tachycardia (VT)",
+        "explanation": "Regular Broad Complex Tachycardia"
+    },
+    {
+        "question": "A 29-year-old woman presents with sharp, stabbing retrosternal chest pain.",
+        "questionEnd": "What is the diagnosis?",
+        "image": "../../../static/Picture5.jpg",
+        "options": [
+            "A. Acute Anterolateral STEMI",
+            "B. Acute Pericarditis",
+            "C. Brugada Syndrome Type 1",
+            "D. Left Ventricular Aneurysm",
+            "E. Prinzmetal (Vasospastic) Angina"
+        ],
+        "answer": "B. Acute Pericarditis",
+        "explanation": "Widespread ST elevation with upward concavity"
+    },
+    {
+        "question": "A 49-year-old woman with a history of alcohol abuse and severe nutritional deficiency now presents with syncope.",
+        "questionEnd": "what is the ECG diagnosis?",
+        "image": "../../../static/Picture6.png",
+        "options": [
+            "A. Ventricular tachycardia",
+            "B. Torsades de pointes arrhythmia",
+            "C. Supraventricular tachycardia",
+            "D. Atrial fibrillation with BBB",
+            "E. Preexcited atrial fibrillation"
+        ],
+        "answer": "B. Torsades de pointes arrhythmia",
+        "explanation": "Polymorphic VT"
+    },
+    {
+        "question": "A 69-year-old woman with a history of coronary artery disease presents with chest pain.",
+        "questionEnd": "What is the ECG diagnosis?",
+        "image": "../../../static/Picture7.png",
+        "options": [
+            "A. Acute Right Ventricular Infarction",
+            "B. Benign Early Repolarization variant",
+            "C. Left Main Coronary Artery (LMCA) occlusion or critical multi-vessel disease",
+            "D. Acute Posterior Wall Infarction",
+            "E. Anterior STEMI"
+        ],
+        "answer": "C. Left Main Coronary Artery (LMCA) occlusion or critical multi-vessel disease",
+        "explanation": "Wide spread ST depressions and ST elevation in aVR"
+    },
+    {
+        "question": "A 56-year-old male with a history of severe aortic stenosis presents with cardiac chest pain.",
+        "questionEnd": "What is the ECG diagnosis?",
+        "image": "../../../static/Picture8.png",
+        "options": [
+            "A. Acute Posterior Wall Infarction",
+            "B. Left Ventricular Hypertrophy (LVH) with strain pattern",
+            "C. Acute Anterolateral Subendocardial Ischemia",
+            "D. Right Bundle Branch Block (RBBB)",
+            "E. Acute Pulmonary Hypertension strain"
+        ],
+        "answer": "B. Left Ventricular Hypertrophy (LVH) with strain pattern",
+        "explanation": ""
+    },
+    {
+        "question": "A 59-year-old male presents with continuous chest pain. He is currently completely pain-free during the tracing, and his initial troponin is normal.",
+        "questionEnd": "What is the clinical significance of this finding?",
+        "image": "../../../static/Picture9.png",
+        "options": [
+            "A. It represents a benign normal variant and the patient can be safely discharged",
+            "B. It suggests Wellens' syndrome, indicating critical proximal LAD stenosis",
+            "C. It confirms an acute right ventricular strain pattern",
+            "D. It indicates a benign early repolarization variant",
+            "E. It is diagnostic of acute constrictive pericarditis"
+        ],
+        "answer": "B. It suggests Wellens' syndrome, indicating critical proximal LAD stenosis",
+        "explanation": "Arrow headed T inversion in anterior leads"
+    },
+    {
+        "question": "A 40-year-old male with a history of recurrent palpitations presents to the emergency room. Careful inspection of a previous sinus rhythm ECG reveals a short PR interval of 100 ms and a slurred upstroke of the QRS complex (delta wave).",
+        "questionEnd": "Which medication is strictly contraindicated in his current state?",
+        "image": "../../../static/Picture10.png",
+        "options": [
+            "A. Intravenous Procainamide",
+            "B. Intravenous Ibutilide",
+            "C. Intravenous Verapamil",
+            "D. Intravenous Magnesium Sulfate",
+            "E. Intravenous Amiodarone"
+        ],
+        "answer": "C. Intravenous Verapamil",
+        "explanation": "ECG shows preexcited atrial fibrillation"
+    },
+    {
+        "question": "A 79-year-old nursing home resident is brought to the ED with palpitation and syncope.",
+        "questionEnd": "What is the ECG rhythm?",
+        "image": "../../../static/Picture11.png",
+        "options": [
+            "A. Sinus tachycardia",
+            "B. Supraventricular tachycardia",
+            "C. Ventricular tachycardia",
+            "D. Atrial fibrillation",
+            "E. First-degree heart block"
+        ],
+        "answer": "D. Atrial fibrillation",
+        "explanation": "Irregular narrow complex tachycardia with fibrillatory waves"
+    },
+    {
+        "question": "A 24-year-old male athlete presents following a brief syncopal episode during a competitive soccer match.",
+        "questionEnd": "What condition does this ECG show?",
+        "image": "../../../static/Picture12.png",
+        "options": [
+            "A. Wellens' syndrome",
+            "B. Brugada syndrome",
+            "C. Acute inferolateral STEMI",
+            "D. Arrhythmogenic right ventricular dysplasia",
+            "E. Long QT syndrome type 1"
+        ],
+        "answer": "B. Brugada syndrome",
+        "explanation": ""
+    },
+    {
+        "question": "A 60-year-old male is admitted with an acute inferior wall myocardial infarction.",
+        "questionEnd": "What is the appropriate diagnosis of this ECG?",
+        "image": "../../../static/Picture13.png",
+        "options": [
+            "A. First-degree AV block",
+            "B. Second-degree AV block, Mobitz Type I (Wenckebach)",
+            "C. Second-degree AV block, Mobitz Type II",
+            "D. Third-degree heart block",
+            "E. Sinoatrial node exit block"
+        ],
+        "answer": "C. Second-degree AV block, Mobitz Type II",
+        "explanation": ""
+    },
+    {
+        "question": "A 43-year-old female presents with muscle cramps and weakness.",
+        "questionEnd": "What is the ECG diagnosis?",
+        "image": "../../../static/Picture14.png",
+        "options": [
+            "A. Myocarditis",
+            "B. Hypertrophic obstructive cardiomyopathy",
+            "C. Non-ST elevation myocardia infarct",
+            "D. Hypokalemia",
+            "E. Hypercalcemia"
+        ],
+        "answer": "D. Hypokalemia",
+        "explanation": ""
+    },
+    {
+        "question": "A 75-year-old male with a history of severe chronic obstructive pulmonary disease (COPD) presents with acute worsening of shortness of breath.",
+        "questionEnd": "What is the ECG diagnosis?",
+        "image": "../../../static/Picture15.png",
+        "options": [
+            "A. Atrial fibrillation",
+            "B. Atrial flutter with variable conduction",
+            "C. Multifocal Atrial Tachycardia (MAT)",
+            "D. Paroxysmal Supraventricular Tachycardia (PSVT)",
+            "E. Wandering atrial pacemaker"
+        ],
+        "answer": "C. Multifocal Atrial Tachycardia (MAT)",
+        "explanation": "Wondering pacemaker"
+    },
+    {
+        "question": "A 38-year-old male is brought to the resuscitation bay following a high-speed motor vehicle collision.",
+        "questionEnd": "What condition does this ECG indicate?",
+        "image": "../../../static/Picture16.png",
+        "options": [
+            "A. Acute traumatic aortic rupture",
+            "B. Massive tension pneumothorax",
+            "C. Acute cardiac tamponade",
+            "D. Severe myocardial contusion",
+            "E. Traumatic diaphragmatic hernia"
+        ],
+        "answer": "C. Acute cardiac tamponade",
+        "explanation": "ECG shows electrical alternan"
+    },
+    {
+        "question": "A 65-year-old male presents with chest pain.",
+        "questionEnd": "What is the ECG diagnosis?",
+        "image": "../../../static/Picture17.png",
+        "options": [
+            "A. Acute anteroseptal STEMI",
+            "B. Acute pulmonary embolism",
+            "C. Acute localized pericarditis",
+            "D. Left ventricular hypertrophy with strain",
+            "E. Prinzmetal vasospastic angina"
+        ],
+        "answer": "A. Acute anteroseptal STEMI",
+        "explanation": ""
+    },
+    {
+        "question": "A 55-year-old male with a history of peripheral vascular disease presents to the resuscitation bay in cardiogenic shock.",
+        "questionEnd": "What is the ECG diagnosis?",
+        "image": "../../../static/Picture18.png",
+        "options": [
+            "A. Right bundle branch block",
+            "B. Left bundle branch block",
+            "C. Left anterior fascicular block",
+            "D. Bifascicular block",
+            "E. Nonspecific intraventricular conduction delay"
+        ],
+        "answer": "B. Left bundle branch block",
+        "explanation": ""
+    },
+    {
+        "question": "An 81-year-old woman is brought to the emergency department after losing consciousness at her nursing home.",
+        "questionEnd": "What is the ECG diagnosis?",
+        "image": "../../../static/Picture19.png",
+        "options": [
+            "A. First-degree AV block",
+            "B. Second-degree AV block, Mobitz Type I",
+            "C. Second-degree AV block, Mobitz Type II",
+            "D. Third-degree (complete) AV block",
+            "E. High-grade sinus arrest"
+        ],
+        "answer": "D. Third-degree (complete) AV block",
+        "explanation": ""
+    },
+    {
+        "question": "This is the ECG of a 23-year-old female during medical check-up.",
+        "questionEnd": "What is the ECG diagnosis?",
+        "image": "../../../static/Picture20.png",
+        "options": [
+            "A. Left ventricular hypertrophy",
+            "B. WPW syndrome",
+            "C. Benign early repolarization",
+            "D. Hypertrophic obstructive cardiomyopathy",
+            "E. Myocarditis"
+        ],
+        "answer": "B. WPW syndrome",
+        "explanation": "delta wave, short PR interval, widen QRS"
+    }
+]
+</script>
+{% endblock %}

@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+{% block desc %}With over 10 years of teaching experience in internal medicine and MRCP exams, Dr NLT has helped hundreds of doctors pass their MRCP exams and build strong foundations in internal medicine.{% endblock %}
+{% block title %}Home{% endblock %}
+{% block customCss %}
+    {{ super() }}
+{% endblock %}
+{% block content %}
+
+<div class="container py-5">
+
+    <h1 class="text-center mb-5 fw-bold h2">Lecturer Profile</h1>
+
+    <div class="row justify-content-center align-items-center g-4">
+
+        <!-- Image -->
+        <div class="col-md-4 text-center">
+            <img src="{{ url_for('static', filename='dr.nlt.png') }}"
+                 class="img-fluid rounded-circle shadow"
+                 alt="Dr. Ne Lin Tun"
+                 style="max-width: 220px;">
+        </div>
+
+        <!-- Info -->
+        <div class="col-md-6">
+
+            <div class="card shadow-sm border-0">
+                <div class="card-body p-4">
+
+                    <h4 class="fw-bold mb-3">Dr. Ne Lin Tun</h4>
+
+                    <p class="mb-3">
+                        <strong>Degrees:</strong><br>
+                        M.B.,B.S • M.Med.Sc • Dr.Med.Sc • MRCP UK • FRCP (Edin)
+                    </p>
+
+                    <hr>
+
+                    <p class="mb-0">
+                        <strong>Experience:</strong><br>
+                        With over 10 years of teaching experience in internal medicine and MRCP exams,
+                        Dr NLT has helped hundreds of doctors pass their MRCP exams and build strong
+                        foundations in internal medicine.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
+
+{% block home_active %}active{% endblock %}

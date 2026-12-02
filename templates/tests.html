@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+{% block desc %}Practice medical tests for ECG interpretation, internal medicine, and MRCP exam preparation with Dr. NLT.{% endblock %}
+{% block title %}Practice Tests{% endblock %}
+{% block tests_active %}active{% endblock %}
+{% block customCss %}
+    {{ super() }}
+{% endblock %}
+{% block content %}
+
+<h1 class="text-center mb-4 h2">Practice Tests</h1>
+
+{% macro test_card(endpoint, title, description, color_class) %}
+<div class="col-md-6 col-lg-4">
+    <a href="{{ url_for(endpoint) }}" class="text-decoration-none" aria-label="Take the {{ title }}">
+        <div class="card text-center shadow-sm border-0 h-100">
+            <div class="card-body">
+                <h3 class="{{ color_class }} h5 fw-bold">{{ title }}</h3>
+                <p class="mb-0 text-muted small">{{ description }}</p>
+            </div>
+        </div>
+    </a>
+</div>
+{% endmacro %}
+
+<section class="container mb-5">
+    <h2 class="h4 text-uppercase text-muted border-bottom pb-2 mb-4">ECG</h2>
+    <div class="row justify-content-start g-4">
+        {{ test_card('ecg_theory', 'Theory Test', 'Test your ECG theory knowledge', 'text-warning') }}
+        {{ test_card('ecg_picture', 'Picture Test', 'Interpret ECG images and cases', 'text-warning') }}
+    </div>
+</section>
+
+<section class="container mb-5">
+    <h2 class="h4 text-uppercase text-muted border-bottom pb-2 mb-4">Medicine</h2>
+    <div class="row justify-content-start g-4">
+        {{ test_card('medicine_cvs', 'Cardiovascular', 'Cardiovascular medicine clinical scenarios', 'text-primary') }}
+        {{ test_card('medicine_endocrine', 'Endocrine & Diabetes', 'Diabetes and metabolic endocrine system disorders', 'text-primary') }}
+        {{ test_card('medicine_gi_liver', 'Gastroenterology & Liver', 'Gastrointestinal tract and hepatobiliary pathologies', 'text-primary') }}
+        {{ test_card('medicine_hematology', 'Hematology', 'Blood disorders, anemias, and hematological malignancies', 'text-primary') }}
+        {{ test_card('medicine_infection', 'Infectious Diseases', 'Systemic infections, antimicrobial agents, and tropical medicine', 'text-primary') }}
+        {{ test_card('medicine_neurology', 'Neurology', 'Central and peripheral nervous system clinical cases', 'text-primary') }}
+        {{ test_card('medicine_renal_fluid_electrolytes', 'Renal & Electrolytes', 'Kidney diseases, acid-base balance, and fluid states', 'text-primary') }}
+        {{ test_card('medicine_respiration', 'Respiration', 'Pulmonary diseases, lung function, and thoracic disorders', 'text-primary') }}
+        {{ test_card('medicine_rheumatology', 'Rheumatology', 'Rheumatology and musculoskeletal cases', 'text-primary') }}
+        {{ test_card('medicine_miscellaneous', 'Miscellaneous', 'General medicine topics, multi-system issues, and updates', 'text-primary') }}
+    </div>
+</section>
+
+<section class="container mb-5">
+    <h2 class="h4 text-uppercase text-muted border-bottom pb-2 mb-4">MRCP</h2>
+    <div class="row justify-content-start g-4">
+        {{ test_card('mrcp_clinical_sciences', 'Clinical Sciences (MRCP)', 'Core scientific principles relevant to clinical practice', 'text-success') }}
+        {{ test_card('mrcp_cvs', 'Cardiology (MRCP)', 'Advanced cardiology single-best-answer problems', 'text-success') }}
+        {{ test_card('mrcp_endocrine_and_dm', 'Endocrine & Diabetes (MRCP)', 'Hormonal syndromes and critical care diabetes profiles', 'text-success') }}
+        {{ test_card('mrcp_gi_liver', 'Gastroenterology & Liver (MRCP)', 'Complex GI, luminal, and hepatology board questions', 'text-success') }}
+        {{ test_card('mrcp_hematology', 'Hematology (MRCP)', 'Advanced hematology and transfusion medicine blueprints', 'text-success') }}
+        {{ test_card('mrcp_infection', 'Infectious Diseases (MRCP)', 'High-yield systemic pathogens and therapeutic lines', 'text-success') }}
+        {{ test_card('mrcp_neurology', 'Neurology (MRCP)', 'Localization drills and chronic neurological disorders', 'text-success') }}
+        {{ test_card('mrcp_renal_electrolytes', 'Renal and Electrolytes (MRCP)', 'Nephrology modules, clearance filters, and dynamic runs', 'text-success') }}
+        {{ test_card('mrcp_respiration', 'Respiratory (MRCP)', 'Advanced critical pulmonology and sleep study profiles', 'text-success') }}
+        {{ test_card('mrcp_rheumatology', 'Rheumatology (MRCP)', 'Connective tissue disease profiles and immunology', 'text-success') }}
+        {{ test_card('mrcp_specialities', 'Specialities (MRCP)', 'Specialty topics across the MRCP syllabus', 'text-success') }}
+    </div>
+</section>
+
+{% endblock %}

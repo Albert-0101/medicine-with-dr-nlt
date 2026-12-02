@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}Medicine CVS Test{% endblock %}
+{% block quizHeaderTitle %}Medicine CVS Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 62-year-old man presents to the emergency department with severe, crushing central chest pain radiating to his left arm for the past 45 minutes. The ECG reveals 3 mm ST-segment elevation in leads V1, V2, V3, and V4. Which coronary artery is most likely occluded?",
+    "questionEnd": "Which coronary artery is most likely occluded?",
+    "options": [
+      "A. Right coronary artery",
+      "B. Left anterior descending artery",
+      "C. Left circumflex artery",
+      "D. Left main coronary artery",
+      "E. Posterior descending artery"
+    ],
+    "answer": "B. Left anterior descending artery",
+    "explanation": "Leads V1–V4 view the anterior wall and septum, which are supplied by the LAD."
+  },
+  {
+    "question": "A 45-year-old woman is brought in with severe shortness of breath and pleuritic chest pain following a long-haul flight. She is tachycardic at 120 bpm and hypoxic. The ECG shows a prominent S wave in lead I, a Q wave in lead III, and T-wave inversion in lead III.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Acute pericarditis",
+      "B. Acute pulmonary embolism",
+      "C. Inferior myocardial infarction",
+      "D. Aortic dissection",
+      "E. Left bundle branch block"
+    ],
+    "answer": "B. Acute pulmonary embolism",
+    "explanation": "S1Q3T3 (S wave in I, Q wave in III, T inversion in III) signals acute right ventricular strain."
+  },
+  {
+    "question": "An 82-year-old man is brought to the resuscitation bay after syncopizing at home. He is alert but lethargic, with a blood pressure of 85/50 mmHg. The ECG shows a regular ventricular rate of 32 bpm and an independent atrial rate of 90 bpm, with no association between P waves and QRS complexes.",
+    "questionEnd": "What is the immediate definitive management strategy?",
+    "options": [
+      "A. Intravenous amiodarone bolus",
+      "B. Synchronized electrical cardioversion",
+      "C. Transcutaneous pacing",
+      "D. Intravenous beta-blocker administration",
+      "E. Carotid sinus massage"
+    ],
+    "answer": "C. Transcutaneous pacing",
+    "explanation": "Symptomatic third-degree AV block with hemodynamic instability requires immediate pacing."
+  },
+  {
+    "question": "A 55-year-old patient with known end-stage renal disease misses two consecutive hemodialysis sessions and presents with severe generalized weakness. The ECG reveals a regular rhythm, absent P waves, markedly widened QRS complexes (160 ms) that blend directly into tall, peaked T waves, creating a sinusoidal appearance.",
+    "questionEnd": "What is the immediate first-line medical therapy?",
+    "options": [
+      "A. Intravenous insulin and dextrose",
+      "B. Intravenous calcium gluconate",
+      "C. Nebulized salbutamol",
+      "D. Intravenous sodium bicarbonate",
+      "E. Immediate loop diuretic administration"
+    ],
+    "answer": "B. Intravenous calcium gluconate",
+    "explanation": "Calcium stabilizes the cardiac membrane instantly in sinusoidal hyperkalemia to prevent VF."
+  },
+  {
+    "question": "A 28-year-old male presents with sudden-onset palpitations and lightheadedness. His blood pressure is 115/75 mmHg. The ECG shows a regular, narrow-complex tachycardia at a rate of 180 bpm with no visible P waves. After vagal maneuvers fail, what is the next step in management?",
+    "questionEnd": "After vagal maneuvers fail, what is the next step in management?",
+    "options": [
+      "A. Intravenous adenosine 6 mg rapid push",
+      "B. Intravenous digoxin injection",
+      "C. Unsynchronized cardiac defibrillation",
+      "D. Intravenous amiodarone infusion",
+      "E. Oral verapamil tablet"
+    ],
+    "answer": "A. Intravenous adenosine 6 mg rapid push",
+    "explanation": "First-line chemical treatment to break stable, narrow-complex re-entrant SVT."
+  },
+  {
+    "question": "A 70-year-old woman with a history of hypertension presents with severe chest pain. The emergency ECG displays widespread, horizontal or downsloping ST-segment depression (>2 mm) in leads I, II, III, aVF, and V3–V6, along with a 1.5 mm ST-segment elevation in lead aVR.",
+    "questionEnd": "What pathology should be highly suspected?",
+    "options": [
+      "A. Acute localized pericarditis",
+      "B. Right ventricular infarction",
+      "C. Left main coronary artery occlusion or severe multi-vessel disease",
+      "D. Early repolarization variant",
+      "E. Acute pulmonary embolism"
+    ],
+    "answer": "C. Left main coronary artery occlusion or severe multi-vessel disease",
+    "explanation": "Widespread horizontal ST depression with reciprocal ST elevation in aVR indicates LMCA disease."
+  },
+  {
+    "question": "A 68-year-old male is brought to the ED by paramedics during an episode of crushing chest pain. He is clammy and diaphoretic. The ECG demonstrates a newly discovered Left Bundle Branch Block (LBBB). He has no prior ECGs available.",
+    "questionEnd": "How should this clinical scenario be managed?",
+    "options": [
+      "A. Discharge home with an outpatient cardiology appointment",
+      "B. Activate the cardiac catheterization lab for immediate reperfusion",
+      "C. Order serial troponins and place the patient in an observation ward",
+      "D. Administer a dose of oral antacids and reassess in one hour",
+      "E. Perform an urgent CT pulmonary angiogram"
+    ],
+    "answer": "B. Activate the cardiac catheterization lab for immediate reperfusion",
+    "explanation": "A new or presumably new LBBB in the setting of ischemic chest pain is a STEMI equivalent."
+  },
+  {
+    "question": "A 50-year-old chronic alcoholic is admitted with severe vomiting and diarrhea. The ECG shows a prolonged QTc interval of 520 ms. Suddenly, the cardiac monitor alerts to a rapid, irregular, wide-complex tachycardia where the QRS complexes appear to twist continuously around the baseline.",
+    "questionEnd": "What is the initial drug of choice if the patient maintains a pulse?",
+    "options": [
+      "A. Intravenous amiodarone infusion",
+      "B. Intravenous magnesium sulfate",
+      "C. Intravenous metoprolol bolus",
+      "D. Intravenous verapamil push",
+      "E. Intravenous adenosine"
+    ],
+    "answer": "B. Intravenous magnesium sulfate",
+    "explanation": "Magnesium is the definitive first-line therapy to terminate stable Torsades de Pointes."
+  },
+  {
+    "question": "A 34-year-old female presents to triage complaining of sharp, retrosternal chest pain that worsens when she lies flat on her back and improves substantially when she leans forward. The ECG shows widespread concave ST-segment elevation across leads I, II, aVL, and V2–V6, along with PR-segment depression in lead II and PR-segment elevation in lead aVR.",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Acute anterolateral STEMI",
+      "B. Acute pericarditis",
+      "C. Brugada syndrome",
+      "D. Left ventricular aneurysm",
+      "E. Prinzmetal (variant) angina"
+    ],
+    "answer": "B. Acute pericarditis",
+    "explanation": "Diffuse concave ST elevation combined with PR depression in lead II is highly diagnostic."
+  },
+  {
+    "question": "An emergency department patient suddenly loses consciousness. The cardiac monitor displays a chaotic, rapid, completely irregular, and disorganized wavy baseline with no identifiable P waves, QRS complexes, or T waves. The patient is pulseless.",
+    "questionEnd": "What is the immediate next step in management?",
+    "options": [
+      "A. Administer a 1 mg dose of intravenous epinephrine",
+      "B. Perform synchronized electrical cardioversion",
+      "C. Deliver an immediate unsynchronized shock (defibrillation)",
+      "D. Inject a 300 mg bolus of intravenous amiodarone",
+      "E. Obtain an urgent portable chest X-ray"
+    ],
+    "answer": "C. Deliver an immediate unsynchronized shock (defibrillation)",
+    "explanation": "Ventricular fibrillation is a non-perfusing, chaotic rhythm that requires immediate defibrillation."
+  },
+  {
+    "question": "A 74-year-old male with a history of severe aortic stenosis presents with chest pain. His ECG shows deep ST-segment depressions with asymmetrical, inverted T waves in leads I, aVL, V5, and V6, alongside massive R waves in the same leads (R in V5 + S in V1 > 35 mm).",
+    "questionEnd": "What is the structural cause of these ECG changes?",
+    "options": [
+      "A. Acute posterior myocardial infarction",
+      "B. Left ventricular hypertrophy (LVH) with strain pattern",
+      "C. Acute anterolateral ischemia",
+      "D. Right bundle branch block",
+      "E. Digitalis toxicity effect"
+    ],
+    "answer": "B. Left ventricular hypertrophy (LVH) with strain pattern",
+    "explanation": "High lateral voltages matching Sokolow-Lyon with asymmetric ST/T depression indicate strain."
+  },
+  {
+    "question": "A 58-year-old male presents with continuous chest pain. His ECG demonstrates deep, symmetrical T-wave inversions across leads V2, V3, and V4. He is currently pain-free during the tracing, and his initial troponin is normal.",
+    "questionEnd": "What is the clinical significance of this finding?",
+    "options": [
+      "A. It is a benign normal variant and the patient can be safely discharged",
+      "B. It suggests Wellens' syndrome, indicating critical proximal LAD stenosis",
+      "C. It confirms an acute right ventricular strain pattern",
+      "D. It indicates a benign early repolarization variant",
+      "E. It is diagnostic of acute constrictive pericarditis"
+    ],
+    "answer": "B. It suggests Wellens' syndrome, indicating critical proximal LAD stenosis",
+    "explanation": "Deep, symmetric anterior T-wave inversions while pain-free warn of impending proximal LAD occlusion."
+  },
+  {
+    "question": "A 40-year-old male with a history of recurrent palpitations presents to the emergency room in an irregular, wide-complex tachycardia at a rate of 190 bpm. Careful inspection of a previous sinus rhythm ECG reveals a PR interval of 100 ms and a delta wave.",
+    "questionEnd": "Which medication is strictly contraindicated in his current state?",
+    "options": [
+      "A. Intravenous procainamide",
+      "B. Intravenous ibutilide",
+      "C. Intravenous verapamil",
+      "D. Intravenous magnesium sulfate",
+      "E. Intravenous amiodarone"
+    ],
+    "answer": "C. Intravenous verapamil",
+    "explanation": "AV node blockers are strictly contraindicated in WPW with AF; they accelerate accessory pathway conduction."
+  },
+  {
+    "question": "An emergency department patient with severe hypothermia (core body temperature of 29°C) is placed on a cardiac monitor.",
+    "questionEnd": "Which specific electrocardiographic feature is most likely to be seen on their trace?",
+    "options": [
+      "A. Delta wave",
+      "B. Osborn (J) wave",
+      "C. Epsilon wave",
+      "D. U wave",
+      "E. Biphasic P wave"
+    ],
+    "answer": "B. Osborn (J) wave",
+    "explanation": "A positive deflection or 'hump' at the J-point is highly characteristic of hypothermia (<30°C)."
+  },
+  {
+    "question": "A 64-year-old male presents with atypical chest discomfort. The ECG shows 1 mm ST-segment depression in leads V1, V2, and V3, along with tall, prominent R waves and upright T waves in those same anterior leads.",
+    "questionEnd": "What is the next most appropriate step to confirm the suspected diagnosis?",
+    "options": [
+      "A. Perform a baseline exercise stress test",
+      "B. Obtain posterior leads V7, V8, and V9",
+      "C. Reassure the patient that the findings represent normal right ventricular dominance",
+      "D. Administer high-dose intravenous beta-blockers immediately",
+      "E. Order an urgent ventilation-perfusion scan"
+    ],
+    "answer": "B. Obtain posterior leads V7, V8, and V9",
+    "explanation": "ST depressions and tall R waves in V1–V3 represent reciprocal changes of an acute posterior STEMI."
+  },
+  {
+    "question": "A 79-year-old nursing home resident is brought to the ED after being found unresponsive. The ECG demonstrates a regular, broad-complex rhythm at 38 bpm. No P waves are seen. The QRS duration is 150 ms.",
+    "questionEnd": "This pattern most likely represents which type of escape rhythm?",
+    "options": [
+      "A. Sinus bradycardia",
+      "B. Junctional escape rhythm",
+      "C. Ventricular escape rhythm",
+      "D. Atrial fibrillation with rapid ventricular response",
+      "E. First-degree heart block"
+    ],
+    "answer": "C. Ventricular escape rhythm",
+    "explanation": "A very slow (<40 bpm), wide, and bizarre QRS rhythm lacking P waves indicates a ventricular origin."
+  },
+  {
+    "question": "A 52-year-old patient with a history of heart failure presents with severe palpitations. The ECG demonstrates a rapid, regular, wide-complex tachycardia at 160 bpm. No clear P waves are visible. Fusion beats and capture beats are noted occasionally on the rhythm strip.",
+    "questionEnd": "What is the correct interpretation?",
+    "options": [
+      "A. Supraventricular tachycardia with aberrant conduction",
+      "B. Ventricular tachycardia",
+      "C. Atrial flutter with 2:1 block",
+      "D. Sinus tachycardia with right bundle branch block",
+      "E. Accelerated idioventricular rhythm"
+    ],
+    "answer": "B. Ventricular tachycardia",
+    "explanation": "The presence of capture and fusion beats confirms AV dissociation during a wide-complex tachycardia."
+  },
+  {
+    "question": "A 24-year-old male athlete presents following a brief syncopal episode during a competitive soccer match. His family history is notable for the sudden death of his uncle at age 30. The ECG reveals a normal sinus rhythm with a coved ST-segment elevation (>2 mm) followed by a negative T wave in leads V1 and V2.",
+    "questionEnd": "What condition does this match?",
+    "options": [
+      "A. Wellens' syndrome",
+      "B. Brugada syndrome (Type 1)",
+      "C. Acute inferolateral STEMI",
+      "D. Arrhythmogenic right ventricular dysplasia",
+      "E. Long QT syndrome type 1"
+    ],
+    "answer": "B. Brugada syndrome (Type 1)",
+    "explanation": "Coved ST elevation >2 mm ending in an inverted T wave in V1–V2 carries a high risk of sudden death."
+  },
+  {
+    "question": "A 60-year-old male is admitted with an acute inferior wall myocardial infarction. While monitoring him, you note a progressive lengthening of the PR interval over four beats until a P wave occurs without an associated QRS complex. The cycle then repeats.",
+    "questionEnd": "What is the appropriate classification of this conduction block?",
+    "options": [
+      "A. First-degree AV block",
+      "B. Second-degree AV block, Mobitz Type I (Wenckebach)",
+      "C. Second-degree AV block, Mobitz Type II",
+      "D. Third-degree heart block",
+      "E. Sinoatrial node exit block"
+    ],
+    "answer": "B. Second-degree AV block, Mobitz Type I (Wenckebach)",
+    "explanation": "Progressive PR interval lengthening culminating in a single dropped QRS complex (Wenckebach)."
+  },
+  {
+    "question": "A 43-year-old female presents with severe generalized weakness and muscle cramps. The ECG reveals flat T waves, minor ST depression, and the appearance of prominent positive waves immediately following the T waves in the precordial leads.",
+    "questionEnd": "What electrolyte abnormality fits this description?",
+    "options": [
+      "A. Hyperkalemia",
+      "B. Hypokalemia",
+      "C. Hypercalcemia",
+      "D. Hypocalcemia",
+      "E. Hypermagnesemia"
+    ],
+    "answer": "B. Hypokalemia",
+    "explanation": "Flattened T waves, mild ST depression, and prominent U waves indicate low potassium."
+  }
+]
+</script>
+{% endblock %}

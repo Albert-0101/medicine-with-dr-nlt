@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}MRCP Renal Electrolytes Test{% endblock %}
+{% block quizHeaderTitle %}MRCP Renal Electrolytes Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+[
+  {
+    "question": "A patient develops acute kidney injury after receiving intravenous contrast during a CT scan.",
+    "questionEnd": "What is the most likely underlying cause?",
+    "options": [
+      "A. Acute tubular necrosis",
+      "B. Glomerulonephritis",
+      "C. Renal artery stenosis",
+      "D. Obstructive uropathy",
+      "E. Polycystic kidney disease"
+    ],
+    "answer": "A. Acute tubular necrosis",
+    "explanation": "Contrast-induced nephropathy results from direct toxic insults to the renal tubular epithelial cells and induced medullary ischemia, characteristically precipitating acute tubular necrosis (ATN)."
+  },
+  {
+    "question": "A 54-year-old man is admitted with a severe headache, nausea, and confusion. He has a history of small-cell lung carcinoma currently undergoing active chemotherapy. On examination, he is euvolaemic with no peripheral edema or signs of dehydration. Blood pressure is 118/74 mmHg. Investigations show: Sodium: 110 mmol/L, Serum osmolality: 230 mOsm/kg, Urine sodium: 72 mmol/L, Urine osmolality: 610 mOsm/kg.",
+    "questionEnd": "What is the most appropriate immediate management?",
+    "options": [
+      "A. Strict fluid restriction alone",
+      "B. 0.9% normal saline infusion",
+      "C. Hypertonic 3% saline infusion",
+      "D. Oral sodium chloride tablets",
+      "E. Immediate initiation of Tolvaptan"
+    ],
+    "answer": "C. Hypertonic 3% saline infusion",
+    "explanation": "Severe, profoundly symptomatic hyponatremia (Sodium less than 120 mmol/L with central nervous system manifestations like confusion or seizures) is a medical emergency. Immediate treatment requires a controlled infusion of hypertonic (3%) saline to raise serum sodium levels quickly enough to reverse cerebral edema, while strictly avoiding overcorrection (greater than 8–10 mmol/L in 24 hours) to prevent central pontine myelinolysis."
+  },
+  {
+    "question": "A 45-year-old man presents with gross haematuria, mild proteinuria, and red cell casts on urine microscopy.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Nephrotic syndrome",
+      "B. Glomerulonephritis",
+      "C. Acute pyelonephritis",
+      "D. Renal colic",
+      "E. Acute interstitial nephritis"
+    ],
+    "answer": "B. Glomerulonephritis",
+    "explanation": "Red blood cell (RBC) casts are highly specific pathognomonic findings for structural glomerular bleeding, successfully distinguishing glomerulonephritis from lower urinary tract causes of hematuria."
+  },
+  {
+    "question": "A 58-year-old man with type 2 diabetes mellitus for 18 years attends routine follow-up. He has a history of hypertension and background diabetic retinopathy. He is currently on metformin, gliclazide, and ramipril. Recent blood results show: HbA1c 72 mmol/mol (8.7%), Serum creatinine 146 µmol/L (previously 110 µmol/L 1 year ago), eGFR 42 mL/min/1.73 m². Urine albumin-creatinine ratio (ACR) is 85 mg/mmol (persistently elevated on repeat testing). Blood pressure today is 146/88 mmHg.",
+    "questionEnd": "What is the most appropriate next step in management?",
+    "options": [
+      "A. Stop metformin immediately",
+      "B. Add spironolactone",
+      "C. Increase ACE inhibitor dose / optimise renin–angiotensin blockade",
+      "D. Start immediate dialysis planning",
+      "E. Start immunosuppressive therapy"
+    ],
+    "answer": "C. Increase ACE inhibitor dose / optimise renin–angiotensin blockade",
+    "explanation": "This is progressive diabetic nephropathy with albuminuria. Key management priorities include maximizing the ACE inhibitor (or ARB) dose unless contraindicated, ensuring tight blood pressure control (<130/80 mmHg if proteinuric CKD), and optimizing potassium and renal function monitoring after titration."
+  },
+  {
+    "question": "A patient has a known diagnosis of renal tubular acidosis (RTA) type 1.",
+    "questionEnd": "What is the key laboratory abnormality associated with this condition?",
+    "options": [
+      "A. Hyperkalaemia",
+      "B. Hypokalaemia",
+      "C. Hypercalcaemia",
+      "D. Hyperphosphataemia",
+      "E. Metabolic alkalosis"
+    ],
+    "answer": "B. Hypokalaemia",
+    "explanation": "Type 1 (distal) RTA is caused by a failure of the distal intercalated cells to secrete H+ ions, resulting in a hyperchloremic normal anion gap metabolic acidosis. This failure promotes downstream potassium wasting, resulting in pronounced hypokalemia."
+  },
+  {
+    "question": "A 33-year-old man presents with sudden-onset, severe left-sided flank pain radiating to his groin. He has microscopic haematuria on an emergency urine dipstick. He is completely afebrile and clinically stable. A non-contrast CT KUB confirms a 4 mm distal ureteric stone with no evidence of hydronephrosis. His renal function is baseline and pain settles with NSAIDs.",
+    "questionEnd": "What is the most appropriate management path?",
+    "options": [
+      "A. Urgent retrograde ureteric stenting",
+      "B. Extracorporeal shock wave lithotripsy (ESWL)",
+      "C. Conservative management with hydration and analgesia",
+      "D. Emergency partial nephrectomy",
+      "E. Broad-spectrum antibiotics and inpatient admission"
+    ],
+    "answer": "C. Conservative management with hydration and analgesia",
+    "explanation": "Small distal ureteric stones smaller than 5 mm carry an exceptionally high rate of spontaneous passage. In an afebrile, clinically stable patient with well-controlled pain and no signs of high-grade upper tract obstruction, outpatient conservative management is standard care."
+  },
+  {
+    "question": "A patient presents with polyuria passing 6 litres of urine per day. Serum sodium is elevated at 150 mmol/L. The baseline urine osmolality is low and shows no significant rise following the administration of exogenous desmopressin (DDAVP).",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Central diabetes insipidus",
+      "B. Nephrogenic diabetes insipidus",
+      "C. Syndrome of Inappropriate ADH (SIADH)",
+      "D. Uncontrolled diabetes mellitus",
+      "E. Primary polydipsia"
+    ],
+    "answer": "B. Nephrogenic diabetes insipidus",
+    "explanation": "A failure of the kidneys to concentrate urine despite the administration of desmopressin signals peripheral tissue resistance to antidiuretic hormone (ADH), confirming a diagnosis of nephrogenic diabetes insipidus."
+  },
+  {
+    "question": "A 62-year-old man with chronic kidney disease (CKD) stage 4 is reviewed in the renal outpatient clinic. He complains of progressive fatigue, lethargy, and reduced exercise tolerance. Blood results show: Hb: 86 g/L, MCV: Normal, Ferritin: Normal, Transferrin saturation: Borderline normal. He has no evidence of active internal or external hemorrhage.",
+    "questionEnd": "What is the most appropriate management?",
+    "options": [
+      "A. High-dose oral iron therapy",
+      "B. Packed red cell blood transfusion",
+      "C. Erythropoiesis-stimulating agent (ESA)",
+      "D. Intramuscular Vitamin B12 injections",
+      "E. Oral folic acid supplementation"
+    ],
+    "answer": "C. Erythropoiesis-stimulating agent (ESA)",
+    "explanation": "Anemia in advanced CKD is primarily driven by a functional deficiency in erythropoietin (EPO) production by the peritubular capillary endothelial cells of the kidney. Once absolute iron deficiency is ruled out (demonstrated by normal ferritin stores), treatment with an ESA is the correct path."
+  },
+  {
+    "question": "A patient is diagnosed with nephrotic syndrome secondary to biopsy-proven membranous nephropathy.",
+    "questionEnd": "What is the most common underlying secondary trigger in adults?",
+    "options": [
+      "A. Diabetes mellitus",
+      "B. Systemic lupus erythematosus (SLE)",
+      "C. Underlying malignancy",
+      "D. Chronic hepatitis B infection",
+      "E. Essential hypertension"
+    ],
+    "answer": "C. Underlying malignancy",
+    "explanation": "While diabetes is the most common overall cause of nephrotic syndrome broadly, when looking specifically at membranous nephropathy in an adult, underlying solid organ malignancies (lung, colon, stomach) are the most common secondary triggers and require targeted screening."
+  },
+  {
+    "question": "A 40-year-old woman presents with sudden onset fever, dysuria, and severe right-sided flank pain. She is actively vomiting and unable to tolerate oral fluids or analgesics. Examination reveals a temperature of 38.9°C and significant right renal angle tenderness. A urine dipstick is positive for nitrites and leukocytes. Blood results confirm an elevated white cell count (WCC) and elevated CRP.",
+    "questionEnd": "What is the most appropriate management?",
+    "options": [
+      "A. Oral nitrofurantoin course at home",
+      "B. Oral trimethoprim course at home",
+      "C. Intravenous antibiotics and inpatient admission",
+      "D. A single stat dose of oral fosfomycin",
+      "E. Discharge home with high-dose anti-emetics and oral analgesia"
+    ],
+    "answer": "C. Intravenous antibiotics and inpatient admission",
+    "explanation": "This patient presents with acute pyelonephritis complicated by systemic signs of sepsis and an inability to tolerate oral medications due to intractable vomiting. Inpatient admission for empirical intravenous antibiotics is required to prevent urosepsis."
+  },
+  {
+    "question": "A 65-year-standing history of hypertension presents with a 2-month history of worsening lethargy and bilateral ankle swelling. Blood tests reveal: Urea: 18 mmol/L, Creatinine: 320 µmol/L, Potassium: 5.8 mmol/L, eGFR: 18 mL/min. Urinalysis: Proteinuria (++).",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Acute interstitial nephritis",
+      "B. Chronic kidney disease",
+      "C. Acute kidney injury",
+      "D. Nephrotic syndrome",
+      "E. Polycystic kidney disease"
+    ],
+    "answer": "B. Chronic kidney disease",
+    "explanation": "The combination of a chronically reduced eGFR (18 mL/min, staging as CKD G4), moderate proteinuria, and long-standing hypertension in an older patient points to chronic kidney disease. Acute kidney injury typically involves a rapid, abrupt rise in creatinine over days."
+  },
+  {
+    "question": "A patient has known renal artery stenosis.",
+    "questionEnd": "Which of the following laboratory and endocrine profiles would you expect to find?",
+    "options": [
+      "A. High renin, high aldosterone",
+      "B. Low renin, low aldosterone",
+      "C. High aldosterone, low renin",
+      "D. Low potassium, low renin",
+      "E. High sodium, low aldosterone"
+    ],
+    "answer": "A. High renin, high aldosterone",
+    "explanation": "Renal artery stenosis reduces perfusion pressure to the affected kidney. This is sensed by the juxtaglomerular apparatus, triggering an overproduction of renin, which drives downstream production of angiotensin II and aldosterone (secondary hyperaldosteronism)."
+  },
+  {
+    "question": "A patient presents with persistent generalized edema, hypoalbuminemia, and a 24-hour urinary protein excretion quantitated at 4.2 g/day.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Nephritic syndrome",
+      "B. Nephrotic syndrome",
+      "C. Acute pyelonephritis",
+      "D. Acute kidney injury",
+      "E. Renal tubular acidosis"
+    ],
+    "answer": "B. Nephrotic syndrome",
+    "explanation": "The diagnostic triad defining nephrotic syndrome consists of heavy proteinuria (greater than 3.5 g/24 hours), hypoalbuminemia (less than 30 g/L), and generalized peripheral edema."
+  },
+  {
+    "question": "A 58-year-old man develops an acute kidney injury 4 days after starting a course of antibiotics for community-acquired pneumonia. He develops a low-grade fever, a generalized maculopapular rash, and peripheral blood eosinophilia. Urinalysis shows white cell casts and mild proteinuria.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Acute tubular necrosis",
+      "B. Acute interstitial nephritis",
+      "C. Post-renal obstruction",
+      "D. Rapidly progressive glomerulonephritis",
+      "E. Renal infarction"
+    ],
+    "answer": "B. Acute interstitial nephritis",
+    "explanation": "This case demonstrates the classic drug-induced hypersensitivity triad of acute interstitial nephritis (AIN): fever, rash, and eosinophilia following medication exposure. The presence of sterile pyuria and white blood cell casts further differentiates AIN from acute tubular necrosis."
+  },
+  {
+    "question": "A patient has a urinary tract obstruction.",
+    "questionEnd": "What is the most common anatomical cause of this condition in elderly men?",
+    "options": [
+      "A. Bladder transitional cell carcinoma",
+      "B. Benign prostatic enlargement",
+      "C. Nephrolithiasis",
+      "D. Ureteric stricture disease",
+      "E. Neurogenic bladder"
+    ],
+    "answer": "B. Benign prostatic enlargement",
+    "explanation": "Benign prostatic hyperplasia (BPH) is the single most common cause of bladder outlet obstruction and post-renal acute kidney injury in the aging male population."
+  },
+  {
+    "question": "A 65-year-old man with known chronic kidney disease presents to the clinic complaining of generalized pruritus, deep bone pain, and progressive muscle weakness. Blood tests reveal: Adjusted Calcium: Low, Phosphate: High, Parathyroid Hormone (PTH): Elevated.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Primary hyperparathyroidism",
+      "B. Secondary hyperparathyroidism",
+      "C. Malignancy-associated hypercalcemia",
+      "D. Vitamin D toxicity",
+      "E. Renal sarcoidosis"
+    ],
+    "answer": "B. Secondary hyperparathyroidism",
+    "explanation": "In chronic kidney disease, a drop in phosphate clearance leads to hyperphosphatemia, and a drop in 1-alpha-hydroxylase activity leads to low active Vitamin D. The resulting hypocalcemia chronically stimulates the parathyroid glands to hypersecrete PTH, defining secondary hyperparathyroidism."
+  },
+  {
+    "question": "A 29-year-old woman attends the renal clinic for evaluation of incidental renal cysts found on ultrasound performed during investigation for abdominal discomfort. She has a strong family history of “kidney failure” in her father and paternal uncle, both of whom required dialysis in their 50s. She is currently asymptomatic with normal blood pressure. Urinalysis shows trace protein but no haematuria. Serum creatinine is 88 µmol/L. Ultrasound report shows: Bilateral enlarged kidneys, Multiple cysts in both kidneys of varying sizes, Few hepatic cysts also noted.",
+    "questionEnd": "What is the most appropriate next step in management?",
+    "options": [
+      "A. Renal biopsy to confirm diagnosis",
+      "B. Genetic testing for PKD1/PKD2 mutation",
+      "C. Reassurance and repeat ultrasound in 5 years",
+      "D. Immediate start of ACE inhibitor",
+      "E. CT intravenous pyelogram"
+    ],
+    "answer": "B. Genetic testing for PKD1/PKD2 mutation",
+    "explanation": "This is Autosomal Dominant Polycystic Kidney Disease (ADPKD), supported by bilateral enlarged cystic kidneys, a positive family history, and hepatic cysts. Genetic testing for PKD1/PKD2 mutations is highly useful when imaging is uncertain, in young patients, or for family planning and transplant donor assessments."
+  },
+  {
+    "question": "A 60-year-old man is admitted to the emergency department with severe hyperkalaemia (Potassium 6.8 mmol/L). An urgent ECG demonstrates tall, peaked T waves and widening of the QRS complex. He is oliguric with a known acute kidney injury.",
+    "questionEnd": "What is the most appropriate immediate management step?",
+    "options": [
+      "A. Oral calcium resonium resin",
+      "B. Intravenous calcium gluconate",
+      "C. Nebulised salbutamol therapy alone",
+      "D. High-dose oral furosemide",
+      "E. Urgent transfer for emergent dialysis without medical stabilization"
+    ],
+    "answer": "B. Intravenous calcium gluconate",
+    "explanation": "In severe hyperkalemia associated with ECG abnormalities, the absolute first priority is stabilization of the cardiac myocyte membrane to prevent severe ventricular arrhythmias. This is achieved via intravenous calcium gluconate (or calcium chloride)."
+  },
+  {
+    "question": "A 74-year-old man is admitted with a 4-day history of worsening confusion and reduced fluid intake. His history includes hypertension and osteoarthritis, for which he has been taking high-dose ibuprofen regularly over the past week. He also takes regular ramipril and bendroflumethiazide. On examination, he has dry mucous membranes, decreased skin turgor, a blood pressure of 92/58 mmHg, and a heart rate of 104 bpm. Initial blood results show: Urea: 21.4 mmol/L, Creatinine: 218 µmol/L (Baseline: 96 µmol/L), Potassium: 5.5 mmol/L. Urinalysis is completely clear of blood or protein. A renal ultrasound is normal. Despite 12 hours of fluid resuscitation with intravenous normal saline, his urine output remains low at less than 0.3 mL/kg/hour.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Pre-renal acute kidney injury",
+      "B. Acute tubular necrosis secondary to prolonged ischemia",
+      "C. Post-renal tract obstruction",
+      "D. Acute interstitial nephritis due to NSAID use",
+      "E. Rapidly progressive glomerulonephritis"
+    ],
+    "answer": "B. Acute tubular necrosis secondary to prolonged ischemia",
+    "explanation": "This patient suffered an initial functional pre-renal insult brought on by dehydration and a classic \"triple whammy\" drug interaction (diuretic volume loss + NSAID afferent vasoconstriction + ACE inhibitor efferent vasodilation). However, the failure of his oliguria and renal parameters to resolve following 12 hours of volume replacement confirms that prolonged hypoperfusion has caused structural damage, transitioning into ischemic acute tubular necrosis (ATN)."
+  },
+  {
+    "question": "A 69-year-old woman with a background of type 2 diabetes mellitus and hypertension is admitted with generalized weakness following a diarrheal illness. Her home medications include ramipril, metformin, and furosemide. Investigations reveal: Arterial Blood Gas (ABG) pH: 7.22, Serum Bicarbonate (HCO3): 12 mmol/L (Low), Serum Anion Gap: 24 mmol/L (Significantly Elevated).",
+    "questionEnd": "What is the most likely cause of her metabolic acidosis?",
+    "options": [
+      "A. Severe secretory infectious diarrhoea",
+      "B. Proximal renal tubular acidosis",
+      "C. Diabetic ketoacidosis or concurrent lactic acidosis",
+      "D. Persistent vomiting",
+      "E. Compensated alveolar hyperventilation"
+    ],
+    "answer": "C. Diabetic ketoacidosis or concurrent lactic acidosis",
+    "explanation": "A high anion gap metabolic acidosis (HAGMA) indicates the abnormal accumulation of unmeasured organic acids in the plasma (such as ketones in DKA, or lactate in tissue hypoperfusion/metformin accumulation). Normal gastrointestinal bicarbonate losses from diarrhea or renal losses from RTA result in a normal anion gap (hyperchloremic) metabolic acidosis instead."
+  }
+]
+</script>
+{% endblock %}

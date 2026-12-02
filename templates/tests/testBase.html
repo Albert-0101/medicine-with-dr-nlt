@@ -1,0 +1,437 @@
+{% extends 'base.html' %}
+
+{% block title %}{% block quizTitle %}Medical Examination Portal{% endblock %}{% endblock %}
+
+{% block customCss %}
+<style>
+    /* 🎨 Structural Grid Dashboard Layout Blueprint */
+    .container-wrapper {
+        display: flex;
+        max-width: 1200px;
+        margin: 20px auto;
+        background-color: var(--bg-card, #ffffff);
+        border-radius: 8px;
+        box-shadow: 0 0 10px var(--shadow-color, rgba(0,0,0,0.1));
+        overflow: hidden;
+        transition: background-color 0.3s;
+        color: var(--text-default, #333333);
+    }
+
+    .main-content {
+        flex: 3;
+        padding: 20px;
+    }
+
+    .sidebar {
+        flex: 1;
+        background-color: var(--bg-sidebar, #f9f9f9);
+        padding: 15px;
+        border-left: 1px solid var(--border-color, #dddddd);
+        transition: background-color 0.3s, border-color 0.3s;
+    }
+
+    h1 {
+        text-align: center;
+        color: #3498db;
+        margin-bottom: 30px;
+    }
+
+    .quiz-header {
+        margin-bottom: 20px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid var(--border-color, #dddddd);
+    }
+
+    .progress-container {
+        width: 100%;
+        background-color: var(--border-color, #eeeeee);
+        border-radius: 5px;
+        margin-bottom: 20px;
+    }
+
+    .progress-bar {
+        height: 10px;
+        background-color: #3498db;
+        border-radius: 5px;
+        width: 0%;
+        transition: width 0.3s;
+    }
+
+    .timer {
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 1.2em;
+    }
+
+    /* 📝 Workspace Containers */
+    .question-container {
+        margin-bottom: 30px;
+        padding: 15px;
+        border: 1px solid var(--border-color, #dddddd);
+        border-radius: 5px;
+        background-color: var(--bg-card, #ffffff);
+        transition: background-color 0.3s, border-color 0.3s;
+    }
+
+    .question-number {
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: #3498db;
+        font-size: 1.2em;
+    }
+
+    .question-text {
+        margin-bottom: 15px;
+        line-height: 1.5;
+    }
+
+    .question-end {
+        margin-top: 10px;
+        font-style: normal;
+        color: var(--text-muted, #777777);
+    }
+
+    .options {
+        margin-left: 20px;
+    }
+
+    .option {
+        margin-bottom: 8px;
+        padding: 10px;
+        border: 1px solid var(--border-color, #eeeeee);
+        border-radius: 4px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+        position: relative;
+        padding-left: 40px;
+    }
+
+    .option:hover {
+        background-color: rgba(52, 152, 219, 0.1);
+    }
+
+    .option input {
+        position: absolute;
+        left: 15px;
+        top: 13px;
+    }
+
+    .option.selected {
+        background-color: rgba(52, 152, 219, 0.15);
+        border-left: 4px solid #3498db;
+    }
+
+    .controls {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+    }
+
+    button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 4px;
+        background-color: #3498db;
+        color: white;
+        cursor: pointer;
+        font-weight: 600;
+    }
+
+    button:disabled {
+        background-color: var(--border-color, #cccccc);
+        cursor: not-allowed;
+    }
+
+    /* 🗂️ Navigation & Sidebar Components */
+    .quiz-info {
+        margin-bottom: 20px;
+        padding: 10px;
+        background-color: rgba(52, 152, 219, 0.05);
+        border-radius: 4px;
+        line-height: 1.6;
+    }
+
+    .nav-box { margin-bottom: 20px; }
+
+    .nav-title {
+        font-weight: bold;
+        margin-bottom: 10px;
+        padding-bottom: 5px;
+        border-bottom: 1px solid var(--border-color, #dddddd);
+    }
+
+    .nav-buttons {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 5px;
+    }
+
+    .nav-button {
+        padding: 8px 5px;
+        text-align: center;
+        background-color: var(--border-color, #e0e0e0);
+        border-radius: 3px;
+        cursor: pointer;
+        font-size: 0.9em;
+        transition: background-color 0.2s;
+    }
+
+    .nav-button.current { background-color: #3498db !important; color: white; }
+    .nav-button.answered { background-color: rgba(46, 204, 113, 0.3); }
+    .nav-button.flagged { background-color: #f39c12 !important; color: white; }
+
+    .results-container {
+        display: none;
+        margin-top: 20px;
+        padding: 20px;
+        background-color: var(--bg-card, #ffffff);
+        border-radius: 5px;
+    }
+
+    @media (max-width: 768px) {
+        .container-wrapper { flex-direction: column; }
+        .sidebar { border-left: none; border-top: 1px solid var(--border-color); }
+    }
+</style>
+{% block specializedQuizStyles %}{% endblock %}
+{% endblock %}
+
+{% block content %}
+<div class="container-wrapper">
+    <div class="main-content">
+        <h1>{{ self.quizTitle() }}</h1>
+                
+        <div class="quiz-header">
+            <div class="progress-container"><div class="progress-bar" id="progressBar"></div></div>
+            <div class="timer" id="timer">Time Remaining: --:--:--</div>
+        </div>
+                
+        <div id="quizContainer">
+            <div class="question-container">
+                <div class="question-number" id="questionNumber">Question --</div>
+                <div class="question-text" id="questionText">Loading assessment configuration...</div>
+                <div class="question-end" id="questionEnd"></div>
+                <img class="question-image img-fluid" id="questionImage"></img>
+                <div class="options" id="optionsContainer"></div>
+            </div>
+            
+            <div class="controls">
+                <button id="prevButton" disabled>Previous</button>
+                <button id="flagButton">Flag Question</button>
+                <button id="nextButton">Next</button>
+            </div>
+        </div>
+                
+        <div class="results-container" id="resultsContainer">
+            <div id="resultsSummary"></div>
+            <div id="resultsDetails"></div>
+        </div>
+    </div>
+            
+    <div class="sidebar">
+        <div class="quiz-info">
+            <div>Total questions: <span id="totalQuestions">0</span></div>
+            <div>Answered: <span id="answeredCount">0</span></div>
+            <div>Time Allowed: <span id="timeAllowed">2:00:00</span></div>
+        </div>
+
+        <div class="nav-box">
+            <div class="nav-title">Quiz Dashboard Grid</div>
+            <div class="nav-buttons" id="navButtons"></div>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <button id="submitButton" style="width:100%;" class="bg-success">Submit Test</button>
+        </div>
+    </div>
+</div>
+
+{% block quizQuestionDataset %}{% endblock %}{% endblock %}
+
+{% block customJs %}
+<script>
+    let questions = [];
+    try {
+        const rawJsonContent = document.getElementById("quiz-data-carrier").textContent;
+        questions = JSON.parse(rawJsonContent || "[]");
+    } catch(err) {
+        console.error("Data pipeline formatting structure error:", err);
+    }
+    
+    let currentQuestionIndex = 0;
+    let userAnswers = new Array(questions.length).fill(null);
+    let flaggedQuestions = new Array(questions.length).fill(false);
+    let timeRemaining = 2 * 60 * 60; 
+    let timerInterval;
+
+    document.addEventListener("DOMContentLoaded", () => {
+        if (!questions || questions.length === 0) {
+            document.getElementById("questionText").textContent = "Error: Question dataset package could not be read.";
+            return;
+        }
+
+        document.getElementById("totalQuestions").textContent = questions.length;
+        initNavigationButtons();
+        loadQuestion(0);
+        startTimer();
+
+        document.getElementById("prevButton").addEventListener("click", () => navigateQuestion(-1));
+        document.getElementById("nextButton").addEventListener("click", () => navigateQuestion(1));
+        document.getElementById("flagButton").addEventListener("click", toggleFlagCurrentQuestion);
+        document.getElementById("submitButton").addEventListener("click", terminateAndCalculateQuiz);
+    });
+
+    function initNavigationButtons() {
+        const container = document.getElementById("navButtons");
+        container.innerHTML = "";
+        questions.forEach((_, index) => {
+            const btn = document.createElement("div");
+            btn.className = "nav-button";
+            btn.id = `navBtn_${index}`;
+            btn.textContent = index + 1;
+            btn.addEventListener("click", () => loadQuestion(index));
+            container.appendChild(btn);
+        });
+    }
+
+    function loadQuestion(index) {
+        currentQuestionIndex = index;
+        const item = questions[index];
+
+        questions.forEach((_, idx) => {
+            const btn = document.getElementById(`navBtn_${idx}`);
+            if (!btn) return;
+            
+            btn.className = "nav-button";
+            if (idx === currentQuestionIndex) {
+                btn.classList.add("current");
+            } else if (flaggedQuestions[idx]) {
+                btn.classList.add("flagged");
+            } else if (userAnswers[idx] !== null) {
+                btn.classList.add("answered");
+            }
+        });
+
+        document.getElementById("questionNumber").textContent = `Question ${index + 1} of ${questions.length}`;
+        document.getElementById("questionText").textContent = item.question;
+        document.getElementById("questionEnd").textContent = item.questionEnd || "";
+
+        const questionImageEl = document.getElementById("questionImage");
+        if (item.image && questionImageEl) {
+            questionImageEl.src = item.image;
+            questionImageEl.style.display = "block";
+        } else if (questionImageEl) {
+            questionImageEl.src = "";
+            questionImageEl.style.display = "none";
+        }
+
+        document.getElementById("prevButton").disabled = (index === 0);
+        document.getElementById("nextButton").disabled = (index === questions.length - 1);
+        document.getElementById("flagButton").textContent = flaggedQuestions[index] ? "Unflag Question" : "Flag Question";
+
+        const optionsBox = document.getElementById("optionsContainer");
+        optionsBox.innerHTML = "";
+        
+        item.options.forEach(opt => {
+            const wrapper = document.createElement("div");
+            wrapper.className = "option";
+            if (userAnswers[index] === opt) wrapper.classList.add("selected");
+
+            const radio = document.createElement("input");
+            radio.type = "radio";
+            radio.name = `q_${index}`;
+            radio.value = opt;
+            radio.checked = (userAnswers[index] === opt);
+
+            wrapper.appendChild(radio);
+            wrapper.appendChild(document.createTextNode(opt));
+
+            wrapper.addEventListener("click", () => {
+                radio.checked = true;
+                userAnswers[index] = opt;
+                updateStatsCounter();
+                loadQuestion(index);
+            });
+            optionsBox.appendChild(wrapper);
+        });
+
+        updateProgressBar();
+    }
+
+    function navigateQuestion(direction) {
+        let nextIdx = currentQuestionIndex + direction;
+        if (nextIdx >= 0 && nextIdx < questions.length) loadQuestion(nextIdx);
+    }
+
+    function toggleFlagCurrentQuestion() {
+        flaggedQuestions[currentQuestionIndex] = !flaggedQuestions[currentQuestionIndex];
+        loadQuestion(currentQuestionIndex);
+    }
+
+    function updateStatsCounter() {
+        document.getElementById("answeredCount").textContent = userAnswers.filter(ans => ans !== null).length;
+    }
+
+    function updateProgressBar() {
+        const answeredCount = userAnswers.filter(ans => ans !== null).length;
+        document.getElementById("progressBar").style.width = `${(answeredCount / questions.length) * 100}%`;
+    }
+
+    function startTimer() {
+        timerInterval = setInterval(() => {
+            if (timeRemaining <= 0) {
+                clearInterval(timerInterval);
+                terminateAndCalculateQuiz();
+                return;
+            }
+            timeRemaining--;
+            let hours = Math.floor(timeRemaining / 3600);
+            let minutes = Math.floor((timeRemaining % 3600) / 60);
+            let seconds = timeRemaining % 60;
+            
+            document.getElementById("timer").textContent = 
+                `Time Remaining: ${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+        }, 1000);
+    }
+
+    function terminateAndCalculateQuiz() {
+        confirm("Are you sure you want to submit this test?")
+        clearInterval(timerInterval);
+        document.getElementById("quizContainer").style.display = "none";
+        
+        let score = 0;
+        const detailsBox = document.getElementById("resultsDetails");
+        detailsBox.innerHTML = "";
+
+        questions.forEach((item, index) => {
+            const isCorrect = userAnswers[index] === item.answer;
+            if (isCorrect) score++;
+
+            const reviewNode = document.createElement("div");
+            reviewNode.className = `question-container`;
+            reviewNode.style.borderLeft = isCorrect ? "5px solid #2ecc71" : "5px solid #e74c3c";
+            
+            reviewNode.innerHTML = `
+                <p><strong>Question ${index + 1}:</strong> ${item.question}</p>
+                <p>Your Answer: <span style="color:${isCorrect ? '#2ecc71' : '#e74c3c'}">${userAnswers[index] || 'Skipped'}</span></p>
+                ${!isCorrect ? `<p style="color:#2ecc71">Correct Answer: ${item.answer}</p>` : ''}
+                <p style="font-size:0.9em; font-style:italic; opacity:0.8; margin-top:5px;"><strong>Explanation:</strong> ${item.explanation}</p>
+            `;
+            detailsBox.appendChild(reviewNode);
+        });
+
+        const summary = document.getElementById("resultsSummary");
+        summary.innerHTML = `
+            <div style="text-align:center; margin-bottom:30px;">
+                <h2>Quiz Complete!</h2>
+                <p style="font-size:1.4em;">Your Score: <strong>${score} / ${questions.length}</strong> (${((score/questions.length)*100).toFixed(1)}%)</p>
+            </div>
+            <hr style="border:none; border-top:1px solid var(--border-color); margin-bottom:20px;">
+            <h3>Review Answers:</h3>
+        `;
+        document.getElementById("resultsContainer").style.display = "block";
+    }
+</script>
+{% block additionalQuizScripts %}{% endblock %}
+{% endblock %}

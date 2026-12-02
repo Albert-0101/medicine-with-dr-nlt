@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}MRCP Rheumatology Test{% endblock %}
+{% block quizHeaderTitle %}MRCP Rheumatology Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 46-year-old woman attends her GP with a 6-month history of progressive pain and stiffness in both hands. She reports that symptoms are worst in the morning and can last up to 2 hours before improving slightly with movement. She has difficulty opening jars and typing at work. She has no psoriasis, no back pain, and no bowel symptoms. There is no history of gout or previous joint disease. She is a non-smoker. On examination, there is symmetrical swelling and tenderness of the metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints bilaterally. Both wrists are also mildly swollen. There are no subcutaneous nodules. Investigations: ESR: 52 mm/hr, CRP: 28 mg/L, Rheumatoid factor: Positive, Anti-CCP: Strongly positive. Hand X-ray: Periarticular osteopenia, no erosions.",
+    "questionEnd": "What is the most appropriate initial disease-modifying treatment?",
+    "options": [
+      "A. Hydroxychloroquine",
+      "B. Methotrexate",
+      "C. Sulfasalazine",
+      "D. Prednisolone long-term monotherapy",
+      "E. Azathioprine"
+    ],
+    "answer": "B. Methotrexate",
+    "explanation": "This patient has early, highly active Rheumatoid Arthritis (RA). The presence of high-titer anti-CCP antibodies is a strong predictor for severe, erosive disease progression. Guidelines indicate that oral methotrexate is the first-line Conventional Synthetic DMARD (csDMARD) of choice, often combined with a short bridging course of corticosteroids to control symptoms until the DMARD takes effect. Hydroxychloroquine is generally reserved for mild, non-erosive disease or if methotrexate is strictly contraindicated."
+  },
+  {
+    "question": "A 70-year-old woman presents with worsening mechanical pain in her distal interphalangeal (DIP) joints. She reports that the pain characteristically worsens after long periods of activity and improves significantly with rest. Examination reveals prominent bony enlargements over the dorsolateral aspects of the DIP joints.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Rheumatoid arthritis",
+      "B. Osteoarthritis",
+      "C. Psoriatic arthritis",
+      "D. Chronic tophaceous gout",
+      "E. Systemic lupus erythematosus"
+    ],
+    "answer": "B. Osteoarthritis",
+    "explanation": "This is a classic textbook presentation of nodal hand osteoarthritis (OA). Key distinguishing factors include mechanical pain patterns (worse with activity, better with rest), minimal early morning stiffness lasting less than 30 minutes, and the pathognomonic presence of Heberden's nodes (bony overgrowths at the DIP joints). In contrast, Rheumatoid Arthritis characteristically spares the DIP joints."
+  },
+  {
+    "question": "A 68-year-old man is referred to the urgent rheumatology clinic with a 4-month history of increasing fatigue, unexplained weight loss, and night sweats. He reports new-onset, severe right-sided temporal headaches and profound discomfort when chewing solid food, which he describes as a \"jaw ache\" that resolves completely with rest. On examination, his right temporal artery is prominent, exquisitely tender, and non-pulsatile. He has an associated reduction in visual acuity in the right eye. Fundoscopy reveals a pale, swollen optic disc. Investigations: ESR: 102 mm/hr, CRP: 86 mg/L, Full blood count: Normocytic, normochromic anaemia.",
+    "questionEnd": "What is the most appropriate immediate management?",
+    "options": [
+      "A. Arrange an urgent temporal artery biopsy before initiating any therapy",
+      "B. Start high-dose oral or intravenous corticosteroids immediately",
+      "C. Initial trial of low-dose NSAIDs and schedule outpatient review",
+      "D. Commence oral Methotrexate and request an outpatient ultrasound of the temporal arteries",
+      "E. Await magnetic resonance angiogram (MRA) confirmation before initiating treatment"
+    ],
+    "answer": "B. Start high-dose oral or intravenous corticosteroids immediately",
+    "explanation": "This case represents a classic presentation of Giant Cell Arteritis (GCA) / Temporal Arteritis with established jaw claudication and dangerous ophthalmic involvement (anterior ischemic optic neuropathy), which constitutes a medical emergency. To prevent irreversible, bilateral blindness, high-dose systemic corticosteroid therapy must be started immediately based on clinical suspicion alone. Biopsy or vascular imaging should be arranged later but must never delay the initiation of sight-saving steroid therapy."
+  },
+  {
+    "question": "A 48-year-old woman presents with a 12-month history of diffuse bone pain, progressive difficulty climbing stairs, and increasing fatigue. She reports that she has become increasingly unsteady when walking and struggles to rise from a low chair. She follows a strict vegan diet and rarely goes outdoors. There is no history of inflammatory arthritis. Investigations show: Corrected calcium: 2.02 mmol/L (low), Phosphate: 0.65 mmol/L (low), Alkaline phosphatase: 420 IU/L (markedly elevated), Parathyroid hormone: elevated, 25-hydroxyvitamin D: 12 nmol/L (severely low).",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Osteoporosis",
+      "B. Osteomalacia secondary to vitamin D deficiency",
+      "C. Polymyalgia rheumatica",
+      "D. Multiple myeloma",
+      "E. Primary hyperparathyroidism"
+    ],
+    "answer": "B. Osteomalacia secondary to vitamin D deficiency",
+    "explanation": "This is a classic presentation of osteomalacia caused by severe vitamin D deficiency. Typical features include diffuse bone pain, proximal muscle weakness, a waddling gait, and a biochemical profile displaying low vitamin D, low calcium, low phosphate, elevated ALP, and secondary hyperparathyroidism."
+  },
+  {
+    "question": "A 45-year-old woman presents with a 6-month history of progressive shortness of breath on exertion and a persistent dry cough. She has a history of severe Raynaud's phenomenon and progressive tightening of the skin over her fingers and forearms. On examination, there is marked sclerodactyly and multiple facial telangiectasias. A High-Resolution CT (HRCT) scan of the chest demonstrates interstitial lung disease (ILD) with a bilateral basal ground-glass pattern. Pulmonary function tests show a restrictive defect with a significantly reduced DLCO.",
+    "questionEnd": "What is the most appropriate first-line disease-modifying treatment?",
+    "options": [
+      "A. Cyclophosphamide or Mycophenolate Mofetil",
+      "B. High-dose Methotrexate",
+      "C. Non-steroidal anti-inflammatory drugs (NSAIDs)",
+      "D. Hydroxychloroquine",
+      "E. Colchicine"
+    ],
+    "answer": "A. Cyclophosphamide or Mycophenolate Mofetil",
+    "explanation": "Systemic Sclerosis (Scleroderma) complicated by progressive interstitial lung disease (ILD) constitutes severe, organ-threatening disease. Current management guidelines recommend induction immunosuppression with either intravenous cyclophosphamide or oral mycophenolate mofetil to stabilize and protect lung function. Methotrexate is useful for the cutaneous manifestations of systemic sclerosis but has no efficacy against internal visceral organ fibrosis like ILD."
+  },
+  {
+    "question": "A 30-year-old man develops an acute, painful asymmetric oligoarthritis affecting his right knee and left ankle, alongside painful urination and bilateral conjunctival injection. These symptoms began roughly two weeks after a severe diarrheal illness.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Reactive arthritis",
+      "B. Rheumatoid arthritis",
+      "C. Psoriatic arthritis",
+      "D. Acute gouty arthritis",
+      "E. Hyperacute septic arthritis"
+    ],
+    "answer": "A. Reactive arthritis",
+    "explanation": "This case describes the triad of Reactive Arthritis (formerly known as Reiter's syndrome): asymmetric arthritis, non-gonococcal urethritis, and conjunctivitis. It classically develops 1 to 4 weeks following a gastrointestinal infection (e.g., Campylobacter, Salmonella, Shigella) or a genitourinary infection (Chlamydia trachomatis)."
+  },
+  {
+    "question": "A 33-year-old man presents with a long history of chronic low back pain and morning stiffness that improves with exercise. He also reports alternating, deep buttock pain. On examination, he has reduced lumbar spinal flexion in all planes and a reduced chest expansion measured at 1.8 cm. A pelvic plain film demonstrates bilateral, symmetrical grade 3 sacroiliitis. He is HLA-B27 positive. He has previously completed separate, optimization trials of two different non-steroidal anti-inflammatory drugs (NSAIDs) at maximum tolerated doses with only minimal, partial relief of his axial symptoms.",
+    "questionEnd": "What is the most appropriate next step in management?",
+    "options": [
+      "A. Add oral Methotrexate to his current regime",
+      "B. Initiate a Tumour Necrosis Factor (TNF)-alpha inhibitor (biologic therapy)",
+      "C. Start pulsed intravenous Cyclophosphamide",
+      "D. Commence long-term, high-dose oral Prednisolone",
+      "E. Prescribe a prolonged course of broad-spectrum oral antibiotics"
+    ],
+    "answer": "B. Initiate a Tumour Necrosis Factor (TNF)-alpha inhibitor (biologic therapy)",
+    "explanation": "In patients with active axial spondyloarthritis / Ankylosing Spondylitis who fail to respond adequately to first-line therapy with at least two different NSAIDs, the escalation pathway requires the initiation of a biologic agent, typically a TNF-alpha inhibitor (e.g., adalimumab, etanercept) or an IL-17 inhibitor. Conventional synthetic DMARDs like methotrexate or sulfasalazine are highly effective for peripheral joint disease but have no clinical efficacy for pure axial (spinal) inflammation."
+  },
+  {
+    "question": "Synovial fluid is obtained from a swollen, erythematous first metatarsophalangeal (MTP) joint via needle aspiration. Polarized light microscopy analysis demonstrates the presence of numerous needle-shaped crystals that exhibit strong negative birefringence.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Gout",
+      "B. Pseudogout",
+      "C. Septic arthritis",
+      "D. Rheumatoid arthritis",
+      "E. Erosive osteoarthritis"
+    ],
+    "answer": "A. Gout",
+    "explanation": "The microscopic visualization of needle-shaped, strongly negatively birefringent monosodium urate (MSU) crystals within synovial fluid provides the absolute definitive diagnosis for acute gouty arthritis."
+  },
+  {
+    "question": "A 52-year-old woman presents with painful swelling of the small joints of her hands and wrists. She also reports a distressing 12-month history of dry eyes (keratoconjunctivitis sicca) and a dry mouth (xerostomia), requiring constant water sips. She has a documented background of Hashimoto's thyroiditis. Blood tests reveal: Rheumatoid Factor (RF): Positive, Anti-CCP: Positive, Anti-Ro (SSA): Positive.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Primary Rheumatoid arthritis alone",
+      "B. Primary Sjögren’s syndrome alone",
+      "C. Secondary Sjögren’s syndrome associated with RA",
+      "D. Systemic lupus erythematosus (SLE)",
+      "E. Limited cutaneous systemic sclerosis"
+    ],
+    "answer": "C. Secondary Sjögren’s syndrome associated with RA",
+    "explanation": "Sjögren's syndrome can occur as an isolated primary disorder or as a secondary feature alongside other systemic autoimmune diseases. When a patient fulfills classification criteria for Rheumatoid Arthritis (symmetrical small joint erosive arthritis with RF and anti-CCP positivity) and subsequently develops secondary exocrine gland hypofunction (sicca symptoms) accompanied by anti-Ro antibodies, it is diagnosed as secondary Sjögren's syndrome."
+  },
+  {
+    "question": "A 72-year-old woman is referred to the metabolic bone clinic following a low-trauma fracture of the distal radius sustained after tripping on a carpet at home. She underwent menopause at the age of 45 years and has a history of rheumatoid arthritis treated intermittently with oral prednisolone over the past 10 years. She is a lifelong non-smoker and drinks alcohol occasionally. She reports a gradual reduction in height over recent years but denies significant back pain. Examination is unremarkable apart from mild thoracic kyphosis. Investigations show: Haemoglobin: 128 g/L, Corrected calcium: 2.34 mmol/L, Phosphate: 1.1 mmol/L, Alkaline phosphatase: 92 IU/L (normal), 25-hydroxyvitamin D: 68 nmol/L, eGFR: 72 mL/min/1.73m². DEXA scan demonstrates: Lumbar spine T-score: –2.8, Total hip T-score: –2.5.",
+    "questionEnd": "What is the most appropriate long-term management?",
+    "options": [
+      "A. Calcium supplementation alone",
+      "B. Vitamin D supplementation alone",
+      "C. Oral bisphosphonate therapy",
+      "D. Calcitriol therapy",
+      "E. Observation with repeat DEXA scan in 2 years"
+    ],
+    "answer": "C. Oral bisphosphonate therapy",
+    "explanation": "This patient has established osteoporosis supported by a fragility fracture and DEXA T-scores ≤ –2.5, alongside significant secondary risk factors (early menopause, rheumatoid arthritis, chronic corticosteroid exposure). First-line treatment consists of an oral bisphosphonate (such as alendronic acid) coupled with adequate calcium and vitamin D intake."
+  },
+  {
+    "question": "A 60-year-old man presents to the acute medical unit with rapid-onset, severe pain, swelling, and warmth in his left knee. He is febrile and unable to bear weight. On aspiration of the joint, microscopic analysis of the synovial fluid reveals the presence of numerous positively birefringent, rhomboid-shaped crystals.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Acute gouty monoarthritis",
+      "B. Pseudogout (Calcium Pyrophosphate Deposition disease)",
+      "C. Hyperacute bacterial septic arthritis",
+      "D. Post-dysenteric reactive arthritis",
+      "E. Acute osteoarthritic joint flare"
+    ],
+    "answer": "B. Pseudogout (Calcium Pyrophosphate Deposition disease)",
+    "explanation": "Pseudogout, or Calcium Pyrophosphate Deposition (CPPD) disease, classically presents as an acute monoarthritis of a large joint (most frequently the knee) in elderly patients. It is definitively identified by finding rhomboid-shaped, weakly positively birefringent crystals under polarized light, distinguishing it from the needle-shaped, negatively birefringent crystals of gout."
+  },
+  {
+    "question": "A patient with a known history of severe ankylosing spondylitis presents to the emergency eye clinic with sudden-onset, painful red eye accompanied by marked photophobia and blurred vision.",
+    "questionEnd": "What is the most likely ocular diagnosis?",
+    "options": [
+      "A. Acute purulent conjunctivitis",
+      "B. Acute anterior uveitis",
+      "C. Primary acute angle-closure glaucoma",
+      "D. Retrobulbar optic neuritis",
+      "E. Necrotizing anterior scleritis"
+    ],
+    "answer": "B. Acute anterior uveitis",
+    "explanation": "Acute anterior uveitis (iritis) is the most common extra-articular clinical manifestation of the HLA-B27 associated seronegative spondyloarthropathies, affecting up to 30-40% of patients with Ankylosing Spondylitis over their lifetime."
+  },
+  {
+    "question": "A 28-year-old woman presents with recurrent oral aphthous ulcers, a photosensitive malar rash, and pleuritic chest pain. She has recently noticed that her urine has become noticeably frothy. Investigations: Antinuclear Antibodies (ANA): Positive (high titer), Anti-dsDNA: Strongly positive, Serum Complement (C3/C4): Severely reduced, Urine Protein-to-Creatinine Ratio (PCR): Significantly elevated.",
+    "questionEnd": "What is the most appropriate next step in her clinical management?",
+    "options": [
+      "A. Initiate high-dose oral NSAID therapy alone",
+      "B. Start hydroxychloroquine and arrange renal biopsy",
+      "C. Immediately start intravenous Cyclophosphamide without delaying for structural investigations",
+      "D. Initiate empirical broad-spectrum antibiotic coverage for suspected urosepsis",
+      "E. Start long-term Methotrexate monotherapy"
+    ],
+    "answer": "B. Start hydroxychloroquine and arrange renal biopsy",
+    "explanation": "This patient presents with systemic lupus erythematosus (SLE) complicated by suspected active lupus nephritis (indicated by frothy urine and significant proteinuria in the setting of low complements and anti-dsDNA). All patients with SLE should be started on hydroxychloroquine as a baseline therapy. However, because the exact histopathological class of lupus nephritis determines the specific choice of heavy immunosuppression (e.g., mycophenolate vs. cyclophosphamide), a renal biopsy is a critical next step to guide management safely."
+  },
+  {
+    "question": "A 60-year-old man with a 15-year history of severe ankylosing spondylitis undergoes routine imaging. A spinal radiograph demonstrates universal fusion of the vertebral bodies, creating a structural appearance classically referred to as a “bamboo spine.”",
+    "questionEnd": "What is the primary underlying pathological cause of this radiographic finding?",
+    "options": [
+      "A. Hyperplastic osteophyte formation",
+      "B. Marginal syndesmophyte formation",
+      "C. Osteoblastic bone metastases",
+      "D. Central intervertebral disc herniation",
+      "E. Severe diffuse senile osteoporosis"
+    ],
+    "answer": "B. Marginal syndesmophyte formation",
+    "explanation": "The \"bamboo spine\" look seen in long-standing Ankylosing Spondylitis results from chronic enthesitis. This inflammation drives outer calcification of the intervertebral discs, leading to thin, vertical, bony bridges called syndesmophytes that fuse adjacent vertebrae."
+  },
+  {
+    "question": "A 63-year-old woman presents with progressive proximal muscle weakness over a 3-month period. She reports major difficulty rising from low chairs and climbing stairs. She has no skin rashes, no joint swelling, and no sensory deficits. Examination reveals symmetrical proximal muscle weakness with completely preserved deep tendon reflexes. Investigations: Creatine Kinase (CK): 3,200 IU/L (markedly elevated), ESR: Mildly elevated, Electromyography (EMG): Classic myopathic potentials.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Polymyalgia rheumatica",
+      "B. Dermatomyositis",
+      "C. Polymyositis",
+      "D. Myasthenia gravis",
+      "E. Fibromyalgia syndrome"
+    ],
+    "answer": "C. Polymyositis",
+    "explanation": "The combination of subacute, progressive, symmetrical proximal muscle weakness and highly elevated muscle enzymes (CK) in the absence of sensory signs or an associated cutaneous rash is diagnostic of polymyositis. Dermatomyositis presents with near-identical myopathy but is distinguished by classic cutaneous findings like Gottron's papules or a heliotrope rash around the eyelids."
+  },
+  {
+    "question": "A 55-year-old man presents to his physician with a 3-week history of painful erythematous nodules located over both shins, accompanied by a low-grade fever, dry cough, and mild dyspnea. A routine chest radiograph reveals prominent, bilateral hilar lymphadenopathy. Blood tests show an elevated serum Angiotensin-Converting Enzyme (ACE) level.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Primary Pulmonary Tuberculosis",
+      "B. Sarcoidosis",
+      "C. Hodgkin's Lymphoma",
+      "D. Behçet’s disease",
+      "E. Granulomatosis with Polyangiitis (GPA)"
+    ],
+    "answer": "B. Sarcoidosis",
+    "explanation": "The combination of erythema nodosum (painful nodules on the shins), bilateral hilar lymphadenopathy on chest X-ray, and systemic symptoms is known as Löfgren's syndrome, a highly specific acute presentation of sarcoidosis. Elevated serum ACE levels further support the diagnosis."
+  },
+  {
+    "question": "A 72-year-old woman presents with a 2-month history of severe bilateral shoulder and hip girdle pain accompanied by intense stiffness, which is worst in the morning and lasts for up to 2 hours. She notes great difficulty combing her hair and rising from bed. There is no true anatomical muscle weakness on isolated formal testing, though her range of movement is limited by pain. Investigations: ESR: 92 mm/hr, CRP: Elevated, Creatine Kinase (CK): Normal.",
+    "questionEnd": "What is the most appropriate initial treatment?",
+    "options": [
+      "A. Initiate high-dose oral Methotrexate",
+      "B. Prescribe maximum-dose oral NSAIDs",
+      "C. Commmence low-dose oral corticosteroids (e.g., Prednisolone 15 mg daily)",
+      "D. Start pulsed intravenous Cyclophosphamide",
+      "E. Initiate broad-spectrum intravenous antibiotic therapy"
+    ],
+    "answer": "C. Commmence low-dose oral corticosteroids (e.g., Prednisolone 15 mg daily)",
+    "explanation": "This case represents a classic presentation of Polymyalgia Rheumatica (PMR), characterized by proximal girdle pain and stiffness rather than true muscle weakness, an elevated ESR, and a normal creatine kinase (which excludes myositis). PMR displays an elegant, rapid therapeutic response to low-dose oral corticosteroids (typically 15 mg of prednisolone daily), which serves both as definitive treatment and diagnostic confirmation."
+  },
+  {
+    "question": "A 40-year-old man presents with a history of recurrent, painful oral aphthous ulcers, painful scrotal ulcers, and recurrent episodes of acute, painful anterior uveitis. On examination of his lower extremities, he is noted to have multiple tender, nodular erythema nodosum-like lesions. He is found to be positive for the HLA-B51 allele.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Post-infectious reactive arthritis",
+      "B. Behçet’s disease",
+      "C. Systemic lupus erythematosus",
+      "D. Pulmonary sarcoidosis",
+      "E. Psoriatic arthritis"
+    ],
+    "answer": "B. Behçet’s disease",
+    "explanation": "Behçet's disease is a systemic, multi-system inflammatory vasculitis classically characterized by the triad of recurrent, painful oral ulcers, genital ulcers, and ocular inflammation (uveitis). It also commonly presents with cutaneous features like erythema nodosum or acneiform lesions, and has a well-documented genetic association with the HLA-B51 allele."
+  },
+  {
+    "question": "A 51-year-old woman presents with severe Raynaud's phenomenon, progressive tightening and hardening of the skin strictly limited to her fingers and face, and persistent dysphagia when consuming solid foods. Physical examination confirms the presence of prominent facial telangiectasias and sclerodactyly.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Systemic sclerosis (Scleroderma)",
+      "B. Systemic lupus erythematosus",
+      "C. Dermatomyositis",
+      "D. Rheumatoid arthritis",
+      "E. Primary Sjögren’s syndrome"
+    ],
+    "answer": "A. Systemic sclerosis (Scleroderma)",
+    "explanation": "This clinical presentation describes systemic sclerosis. Given that the cutaneous involvement is localized to the face and distal extremities (fingers/sclerodactyly), this represents limited cutaneous systemic sclerosis (historically known as CREST syndrome: Calcinosis, Raynaud's, Esophageal dysmotility, Sclerodactyly, Telangiectasia)."
+  },
+  {
+    "question": "A 62-year-old man presents with a history of recurrent episodes of asymmetric swelling and pain in his distal interphalangeal (DIP) joints and left knee. He has a long history of plaque psoriasis requiring topical treatment over his elbows and scalp. Physical examination of his hands reveals prominent nail matrix abnormalities, including extensive nail pitting and onycholysis.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Chronic tophaceous gout",
+      "B. Nodal osteoarthritis",
+      "C. Psoriatic arthritis",
+      "D. Post-infectious reactive arthritis",
+      "E. Seropositive Rheumatoid Arthritis"
+    ],
+    "answer": "C. Psoriatic arthritis",
+    "explanation": "Psoriatic arthritis (PsA) occurs in up to 30% of patients with established psoriasis. The involvement of the distal interphalangeal (DIP) joints in an asymmetric inflammatory pattern, paired with classic nail changes such as pitting, hyperkeratosis, or onycholysis, helps differentiate psoriatic arthritis from rheumatoid arthritis (which characteristically spares the DIP joints)."
+  }
+]
+</script>
+{% endblock %}

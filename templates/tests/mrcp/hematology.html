@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}MRCP Hematology Test{% endblock %}
+{% block quizHeaderTitle %}MRCP Hematology Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 54-year-old accountant is referred to the gastroenterology clinic because of a 4-month history of progressive dysphagia. Initially, he noticed difficulty swallowing solid foods such as meat and bread, but over the past 6 weeks, he has also experienced difficulty swallowing liquids. He has unintentionally lost 8 kg during this period. He reports occasional retrosternal discomfort but no odynophagia. His medical history includes gastro-oesophageal reflux disease for which he takes intermittent omeprazole. On examination, he appears thin but is otherwise well. There is no lymphadenopathy. Abdominal examination is unremarkable. Blood tests show: Hb: 102 g/L, MCV: 76 fL, WCC: 7.8 x 10^9/L, Platelets: 420 x 10^9/L. Upper gastrointestinal endoscopy demonstrates an ulcerated lesion in the distal oesophagus extending across the gastro-oesophageal junction. Biopsies are taken.",
+    "questionEnd": "What is the most appropriate next investigation for staging purposes?",
+    "options": [
+      "A. Repeat endoscopy in 6 weeks",
+      "B. Barium swallow",
+      "C. CT scan of the chest, abdomen, and pelvis",
+      "D. Colonoscopy",
+      "E. PET scan as the standalone staging investigation"
+    ],
+    "answer": "C. CT scan of the chest, abdomen, and pelvis",
+    "explanation": "This patient presents with alarm symptoms (progressive dysphagia and significant weight loss) pointing toward an esophageal malignancy, which is endoscopically visualized. Following histological confirmation via the biopsies taken, the gold standard initial staging investigation is a contrast-enhanced CT scan of the chest, abdomen, and pelvis to evaluate for distant metastases and structural operability. Subsequent local staging may employ endoscopic ultrasound (EUS) and fluoro-deoxyglucose (FDG) PET-CT scan if the disease is deemed potentially curable."
+  },
+  {
+    "question": "A 45-year-old man presents to the emergency department with acute-onset hematemesis. He has a known history of decompensated alcoholic cirrhosis. On clinical examination, he is found to be confused, tachycardic, and severely hypotensive.",
+    "questionEnd": "What is the most likely underlying structural cause of his upper gastrointestinal hemorrhage?",
+    "options": [
+      "A. Gastric adenocarcinoma",
+      "B. Peptic ulcer disease",
+      "C. Mallory-Weiss tear",
+      "D. Oesophageal varices",
+      "E. Acute erosive gastritis"
+    ],
+    "answer": "D. Oesophageal varices",
+    "explanation": "In a patient with established cirrhosis, architectural remodeling of the liver parenchyma leads to increased vascular resistance and portal hypertension. This drives the decompression of portal blood flow through portosystemic collaterals, giving rise to dilated submucosal esophageal and gastric varices. Rupture of these varices causes catastrophic, life-threatening upper gastrointestinal bleeding presenting with severe hemodynamic instability."
+  },
+  {
+    "question": "A 36-year-old woman presents with a 3-month history of watery diarrhea, unquantified weight loss, persistent abdominal bloating, and fatigue. She reports passing loose stools four to five times daily. Her past medical history is notable for vitiligo, and her mother has autoimmune thyroid disease. Examination reveals mild pallor but is otherwise normal. Investigations: Hb: 98 g/L, MCV: 72 fL, Ferritin: 8 µg/L, Folate: Low, Vitamin D: Low. Serological testing demonstrates positive IgA anti-tissue transglutaminase (anti-tTG) antibodies.",
+    "questionEnd": "What is the most appropriate next step to establish a definitive diagnosis?",
+    "options": [
+      "A. Begin a strict gluten-free diet immediately without further investigations",
+      "B. Arrange a diagnostic colonoscopy with random colonic biopsies",
+      "C. Perform an upper gastrointestinal endoscopy with distal duodenal biopsies",
+      "D. Request a contrast CT scan of the abdomen and pelvis",
+      "E. Arrange a video capsule endoscopy"
+    ],
+    "answer": "C. Perform an upper gastrointestinal endoscopy with distal duodenal biopsies",
+    "explanation": "This patient has classic symptoms and malabsorptive iron deficiency anemia secondary to Coeliac disease, supported by highly specific positive IgA anti-tTG serology. To confirm the diagnosis in adults, an esophagogastroduodenoscopy (EGD) must be performed with multiple biopsies taken from the second and third parts of the duodenum. Crucially, the patient must maintain a gluten-containing diet up until the biopsy to avoid false-negative histological results (which typically display villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes)."
+  },
+  {
+    "question": "A 45-year-old healthcare worker is found to be positive for hepatitis B surface antigen (HBsAg) and hepatitis B e antigen (HBeAg) during a routine occupational health screening panel.",
+    "questionEnd": "What does the specific presence of HBeAg indicate regarding her viral status?",
+    "options": [
+      "A. Total structural immunity to the hepatitis B virus",
+      "B. Completely resolved historical infection with clearing of the virus",
+      "C. High infectivity status and active, rapid viral replication",
+      "D. Chronic inactive hepatitis B carrier state",
+      "E. Standard successful response to historical hepatitis B vaccination"
+    ],
+    "answer": "C. High infectivity status and active, rapid viral replication",
+    "explanation": "Hepatitis B e antigen (HBeAg) is a soluble protein secreted by hepatitis B virus-infected cells during active viral synthesis. Its presence serves as an extracellular surrogate marker of active, rapid viral replication, high serum HBV DNA levels, and exceptionally high patient infectivity."
+  },
+  {
+    "question": "A 63-year-old man with a long history of chronic alcohol overuse presents to the hospital with increasing abdominal distension and bilateral ankle swelling. He reports drinking approximately 80 units of alcohol per week for more than 20 years. Examination reveals multiple spider naevi, palmar erythema, tense abdominal ascites, and mild scleral icterus. Blood tests show: Bilirubin: 54 µmol/L, Albumin: 26 g/L, INR: 1.8, Creatinine: 92 µmol/L. A diagnostic ascitic tap is performed, demonstrating: Ascitic fluid albumin: 10 g/L, Ascitic neutrophil count: 120 cells/mm^3.",
+    "questionEnd": "What is the most appropriate initial management for his ascites?",
+    "options": [
+      "A. Regular intravenous human albumin infusions alone",
+      "B. Spironolactone therapy paired with strict dietary sodium restriction",
+      "C. Immediate transjugular intrahepatic portosystemic shunt (TIPS) insertion",
+      "D. Free water fluid restriction to less than 1 liter per day only",
+      "E. Initiate long-term prophylactic oral ciprofloxacin therapy"
+    ],
+    "answer": "B. Spironolactone therapy paired with strict dietary sodium restriction",
+    "explanation": "The patient has portal hypertension-induced ascites secondary to alcoholic cirrhosis, confirmed by a Serum-Ascites Albumin Gradient (SAAG) of 16 g/L (Serum Albumin 26 minus Ascitic Albumin 10 = 16 g/L; a gradient greater than 11 g/L confirms portal hypertension). The ascitic neutrophil count is less than 250 cells/mm^3, ruling out spontaneous bacterial peritonitis (SBP). The standard first-line medical management of uncomplicated cirrhotic ascites is a combination of dietary sodium restriction and aldosterone antagonism using oral spironolactone."
+  },
+  {
+    "question": "A 55-year-old man with a long-standing history of gastro-oesophageal reflux disease (GORD) undergoes routine surveillance endoscopy. Endoscopic inspection demonstrates proximal displacement of the squamocolumnar junction, and histology confirms the complete replacement of the normal stratified squamous epithelium of the distal esophagus by specialized columnar intestinal metaplasia.",
+    "questionEnd": "What is the correct diagnosis?",
+    "options": [
+      "A. Esophageal achalasia",
+      "B. Barrett's oesophagus",
+      "C. Esophageal candidiasis",
+      "D. Esophageal squamous cell carcinoma",
+      "E. Mallory-Weiss epithelial tear"
+    ],
+    "answer": "B. Barrett's oesophagus",
+    "explanation": "Barrett's esophagus is a metaplastic transformation that occurs as a direct response to chronic, low-grade tissue injury from gastroesophageal acid reflux. Its identification is clinically vital because it acts as a premalignant condition, significantly increasing the risk of developing esophageal adenocarcinoma. This necessitates structured endoscopic surveillance programs."
+  },
+  {
+    "question": "A 28-year-old man presents with intermittent, cramping right-lower-quadrant abdominal pain and chronic diarrhea over the past year. He has lost 6 kg in weight and reports recurrent, painful aphthous mouth ulcers. Investigations: Hb: 108 g/L (normocytic), CRP: Elevated, Faecal calprotectin: 640 µg/g (markedly elevated). A colonoscopy demonstrates patchy, asymmetric areas of mucosal inflammation with deep, longitudinal \"knife-like\" ulcerations affecting the terminal ileum and ascending colon, separated by completely normal intervening mucosa. Histopathology reveals transmural inflammatory cell infiltration and non-caseating granulomas.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Ulcerative colitis",
+      "B. Irritable bowel syndrome (IBS)",
+      "C. Crohn's disease",
+      "D. Coeliac disease",
+      "E. Microscopic colitis"
+    ],
+    "answer": "C. Crohn's disease",
+    "explanation": "The presence of discontinuous inflammation (\"skip lesions\"), terminal ileal involvement, transmural inflammation, and non-caseating granulomas are classic histological and macro-structural hallmarks that differentiate Crohn's disease from Ulcerative Colitis (which is limited to continuous mucosal inflammation strictly restricted to the colon and rectum)."
+  },
+  {
+    "question": "A 45-year-old man presents with recurrent, boring epigastric pain that characteristically improves shortly after consuming meals but worsens several hours later. An upper gastrointestinal endoscopy reveals a well-demarcated ulceration within the first part of the duodenum.",
+    "questionEnd": "Which of the following micro-organisms is most strongly associated with the pathogenesis of this patient's underlying condition?",
+    "options": [
+      "A. Campylobacter jejuni",
+      "B. Escherichia coli",
+      "C. Helicobacter pylori",
+      "D. Clostridioides difficile",
+      "E. Salmonella enterica"
+    ],
+    "answer": "C. Helicobacter pylori",
+    "explanation": "Helicobacter pylori infection is detected in over 90-95% of patients presenting with duodenal ulceration. The spiral, Gram-negative bacterium colonizes the antral mucosa, causing local inflammation and a subsequent dysregulation of gastrin secretion. This raises the overall duodenal acid load, culminating in peptic ulcer disease."
+  },
+  {
+    "question": "A 71-year-old woman presents with the acute onset of severe right upper quadrant pain associated with high fevers, shaking chills (rigors), and visible scleral icterus. Observations: Temperature: 39.2°C, BP: 95/58 mmHg, HR: 118 bpm. Blood tests: Bilirubin: 135 µmol/L, ALP: 520 IU/L, ALT: 140 IU/L, WCC: 19 x 10^9/L. An urgent transabdominal ultrasound demonstrates a dilated common bile duct containing an obstructive shadowing stone.",
+    "questionEnd": "What is the most appropriate definitive treatment for this patient?",
+    "options": [
+      "A. High-dose oral antibiotics as an outpatient",
+      "B. Schedule elective laparoscopic cholecystectomy in six months",
+      "C. Urgent Endoscopic Retrograde Cholangiopancreatography (ERCP) with biliary decompression",
+      "D. Request an urgent Magnetic Resonance Cholangiopancreatography (MRCP)",
+      "E. Arrange a percutaneous core liver biopsy"
+    ],
+    "answer": "C. Urgent Endoscopic Retrograde Cholangiopancreatography (ERCP) with biliary decompression",
+    "explanation": "This patient presents with acute ascending cholangitis, a life-threatening bacterial infection of an obstructed biliary tree. This is manifested by Charcot's triad (fever, jaundice, RUQ pain) and Reynold's pentad (adding hypotension and altered mental status). While immediate broad-spectrum intravenous fluids and antibiotics are mandatory, the definitive and life-saving intervention is emergent biliary decompression and stone extraction via ERCP."
+  },
+  {
+    "question": "A 32-year-old woman is admitted to the intensive care unit with progressive jaundice, asterixis, and worsening confusion. She has no previous medical history of hepatobiliary or systemic disease. Blood tests show: INR: 3.5, Bilirubin: Markedly elevated, ALT: 2,500 U/L.",
+    "questionEnd": "What is the most accurate clinical diagnosis?",
+    "options": [
+      "A. Decompensated chronic liver disease",
+      "B. Acute liver failure",
+      "C. Primary biliary cholangitis crisis",
+      "D. Acute Wilson's disease storm",
+      "E. Hepatic metastatic disease"
+    ],
+    "answer": "B. Acute liver failure",
+    "explanation": "Acute liver failure (ALF) is clinically defined by the rapid onset of severe liver injury (manifested by massively elevated transaminases), severe coagulopathy (defined as an INR greater than 1.5), and any degree of hepatic encephalopathy (altered mental status or asterixis) in a patient without pre-existing liver cirrhosis."
+  },
+  {
+    "question": "A 24-year-old man with a known 10-year history of extensive ulcerative colitis attends the genetic clinic for a routine annual review. He is currently asymptomatic and in clinical remission on maintenance therapy.",
+    "questionEnd": "Which of the following neoplastic complications is this patient at a significantly increased long-term risk of developing due to his underlying condition?",
+    "options": [
+      "A. Pancreatic ductal adenocarcinoma",
+      "B. Cholangiocarcinoma secondary to Primary Sclerosing Cholangitis (PSC)",
+      "C. Gastric adenocarcinoma",
+      "D. Fibrolamellar hepatocellular carcinoma",
+      "E. Esophageal squamous cell carcinoma"
+    ],
+    "answer": "B. Cholangiocarcinoma secondary to Primary Sclerosing Cholangitis (PSC)",
+    "explanation": "Patients with ulcerative colitis carry an established risk of developing Primary Sclerosing Cholangitis (PSC), an inflammatory, fibrosing disease of the bile ducts. PSC is a major risk factor for the development of cholangiocarcinoma (bile duct cancer). Additionally, long-standing pan-colitis places the patient at a highly elevated risk for colorectal adenocarcinoma, necessitating routine surveillance colonoscopies."
+  },
+  {
+    "question": "A 50-year-old woman presents with recurrent, episodic facial flushing, abdominal cramping, and watery diarrhea. An echocardiogram is performed as part of her diagnostic workup, demonstrating severe tricuspid valve regurgitation and subvalvular fibrosis.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Severe Ulcerative colitis",
+      "B. Vasoactive Intestinal Peptide-secreting tumor (VIPoma)",
+      "C. Carcinoid syndrome",
+      "D. Zollinger-Ellison syndrome",
+      "E. Refractory Coeliac disease"
+    ],
+    "answer": "C. Carcinoid syndrome",
+    "explanation": "Carcinoid syndrome occurs when neuroendocrine tumors (classically originating in the midgut) metastasize to the liver, bypassing first-pass hepatic metabolism. This allows the systemic release of vasoactive substances like serotonin into the systemic circulation. This drives the classic presentation of episodic flushing, secretory diarrhea, and endocardial fibrosis of the right side of the heart (causing tricuspid regurgitation and pulmonary stenosis). Right-sided valves are affected because serotonin is inactivated in the lungs before reaching the left heart."
+  },
+  {
+    "question": "A 58-year-old woman is investigated for persistent fatigue and generalized, distressing pruritus. Physical examination reveals prominent periorbital xanthelasmata but no frank scleral icterus. Blood tests: ALP: Markedly elevated (cholestatic pattern), Bilirubin: Normal, ALT: Mildly elevated. Autoantibody testing panel: Antimitochondrial Antibody (AMA): Strongly positive (high titer).",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Primary sclerosing cholangitis",
+      "B. Autoimmune hepatitis",
+      "C. Primary biliary cholangitis",
+      "D. Hereditary haemochromatosis",
+      "E. Wilson's disease"
+    ],
+    "answer": "C. Primary biliary cholangitis",
+    "explanation": "Primary Biliary Cholangitis (PBC) is a chronic, autoimmune, cholestatic liver disease characterized by the T-cell mediated destruction of small, intrahepatic interlobular bile ducts. It characteristically targets middle-aged women, presenting with fatigue, pruritus, xanthelasmata (due to hypercholesterolemia), markedly elevated ALP, and a highly specific positive anti-mitochondrial antibody (AMA) titer in over 95% of cases."
+  },
+  {
+    "question": "A 32-year-old man with a 5-year history of ulcerative colitis presents to the emergency department with a severe flare-up of bloody diarrhea. Over the past 7 days, he has been passing 10 to 12 bloody stools daily, accompanied by diffuse abdominal pain and tenesmus. He has also developed high fevers and systemic anorexia. On examination, he appears toxic and unwell. His temperature is 38.4°C, pulse rate is 112 bpm, and blood pressure is 108/64 mmHg. Abdominal examination reveals diffuse tenderness without guarding. Investigations: Hb: 98 g/L, CRP: 95 mg/L, Albumin: 26 g/L. Abdominal plain radiograph: Colonic transverse diameter 4.8 cm, no free air under the diaphragm. Stool cultures and Clostridioides difficile toxin assays are negative.",
+    "questionEnd": "What is the most appropriate initial treatment strategy?",
+    "options": [
+      "A. Escalate oral mesalazine to maximum dosing alone",
+      "B. Inpatient admission for intravenous hydrocortisone",
+      "C. Arrange immediate emergency total abdominal colectomy",
+      "D. Discharge home with an increased course of oral prednisolone",
+      "E. Initiate intravenous Infliximab as immediate first-line monotherapy"
+    ],
+    "answer": "B. Inpatient admission for intravenous hydrocortisone",
+    "explanation": "This patient meets Truelove and Witts criteria for Acute Severe Ulcerative Colitis (ASUC), defined by passing greater than or equal to 6 bloody stools per day plus at least one marker of systemic toxicity (fever, tachycardia, anemia, or elevated inflammatory markers like CRP). ASUC is a medical emergency that carries a high risk of toxic megacolon and perforation. The mandatory initial step is inpatient admission for intensive management with intravenous corticosteroids (such as IV hydrocortisone or methylprednisolone), alongside aggressive fluid resuscitation, subcutaneous thromboprophylaxis, and close surgical monitoring. Biologic rescue therapy (Infliximab) is indicated only if the patient fails to respond to IV steroids by day 3 to 5."
+  },
+  {
+    "question": "A 42-year-old man presents with recurrent episodes of severe, boring epigastric pain that characteristically radiates straight through to his back. He admits to a long-standing history of heavy alcohol excess. A contrast-enhanced CT scan of the abdomen demonstrates diffuse, extensive pancreatic parenchymal calcification and significant pancreatic ductal dilatation.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Acute interstitial pancreatitis",
+      "B. Pancreatic ductal adenocarcinoma",
+      "C. Chronic pancreatitis",
+      "D. Active peptic ulcer disease",
+      "E. Type 1 autoimmune pancreatitis"
+    ],
+    "answer": "C. Chronic pancreatitis",
+    "explanation": "Chronic pancreatitis is a progressive, irreversible inflammatory process resulting in structural destruction of the pancreatic parenchyma. In Western nations, chronic alcohol abuse is the primary driver. The classic diagnostic triad on imaging includes pancreatic parenchymal calcifications, pancreatic ductal dilation/stricturing, and subsequent clinical exocrine/endocrine insufficiency."
+  },
+  {
+    "question": "A 24-year-old medical student presents to the student health center with recurrent, mild jaundice that appears exclusively during periods of intense examination stress or prolonged fasting. He is completely asymptomatic, and a physical examination is entirely unremarkable. Investigations: Total Bilirubin: 48 µmol/L, Conjugated Bilirubin: Normal (less than 15% of total), ALT, AST, and ALP: Completely normal, Full Blood Count and Reticulocyte Count: Normal.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Crigler-Najjar syndrome Type II",
+      "B. Gilbert syndrome",
+      "C. Subclinical autoimmune hepatitis",
+      "D. Chronic compensated hemolytic anemia",
+      "E. Early-stage Wilson's disease"
+    ],
+    "answer": "B. Gilbert syndrome",
+    "explanation": "Gilbert syndrome is a very common, benign autosomal recessive condition characterized by a mild deficiency in hepatic bilirubin UDP-glucuronosyltransferase (UGT1A1) activity. This leads to intermittent, isolated unconjugated hyperbilirubinemia, which typically flares during physiological stressors such as fasting, intercurrent illness, dehydration, or psychological stress. All other liver enzymes and hematological parameters (ruling out hemolysis) remain completely normal."
+  },
+  {
+    "question": "A 30-year-old woman presents with progressive jaundice, profound malaise, and fatigue. Blood tests show: Bilirubin: 85 µmol/L, ALT: 980 IU/L (severely elevated transaminases), AST: 870 IU/L, Serum IgG: Markedly elevated (hypergammaglobulinaemia). Autoantibody testing panel: Antinuclear Antibody (ANA): Positive, Anti-Smooth Muscle Antibody (ASMA): Positive. A viral hepatitis serological screen is entirely negative.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Autoimmune hepatitis",
+      "B. Primary biliary cholangitis",
+      "C. Primary sclerosing cholangitis",
+      "D. Acute alcoholic hepatitis",
+      "E. Wilson's disease"
+    ],
+    "answer": "A. Autoimmune hepatitis",
+    "explanation": "Autoimmune Hepatitis (AIH Type 1) classically affects young to middle-aged women, presenting with a cellular hepatitis pattern (markedly elevated ALT/AST), hypergammaglobulinemia (specifically elevated IgG), and positive autoantibodies including ANA and Anti-Smooth Muscle Antibodies (ASMA). The cornerstone of treatment involves systemic corticosteroids and long-term azathioprine maintenance."
+  },
+  {
+    "question": "A 67-year-old man presents with melaena and dizziness. He has a history of osteoarthritis and has been taking high-dose ibuprofen for several months. On admission: BP 96/58 mmHg, HR 118 bpm. Blood tests: Hb 74 g/L, Urea elevated, Creatinine normal. Following initial resuscitation, what is the most appropriate next investigation?",
+    "questionEnd": "Choose the correct diagnostic imaging method from the options below.",
+    "options": [
+      "A. Colonoscopy",
+      "B. CT abdomen and pelvis",
+      "C. Capsule endoscopy",
+      "D. Urgent upper gastrointestinal endoscopy",
+      "E. MR enterography"
+    ],
+    "answer": "D. Urgent upper gastrointestinal endoscopy",
+    "explanation": "This is an acute upper GI bleed, likely peptic ulcer disease secondary to NSAID use. Features supporting upper GI bleeding: Melaena, Elevated urea, and NSAID exposure. After hemodynamic stabilization, an urgent upper gastrointestinal endoscopy (OGD) is the investigation of choice because it allows for both accurate visual diagnosis and direct endoscopic therapeutic interventions."
+  },
+  {
+    "question": "A 67-year-old man with a known history of decompensated liver cirrhosis is admitted to the medical ward due to worsening confusion, erratic behavior, and altered sleep-wake cycles over the past week. Physical examination reveals a prominent flapping tremor (asterixis) when extending his wrists and mild abdominal ascites. He is disoriented to time and place. Blood tests: Serum Ammonia: Elevated, Potassium: 3.0 mmol/L (hypokalemia).",
+    "questionEnd": "What is the most appropriate initial medical treatment for his neuropsychiatric condition?",
+    "options": [
+      "A. Lactulose",
+      "B. Propranolol",
+      "C. Spironolactone",
+      "D. Ursodeoxycholic acid",
+      "E. Mesalazine"
+    ],
+    "answer": "A. Lactulose",
+    "explanation": "This patient is experiencing Hepatic Encephalopathy (HE), precipitated by liver failure and portal hypertension, which allows neurotoxic metabolic products (specifically ammonia) to escape first-pass metabolism and cross the blood-brain barrier. The first-line medical therapy is oral or nasogastric lactulose. Lactulose is a non-absorbable disaccharide metabolized by colonic bacteria into organic acids. This acidifies the colonic lumen, converting diffusable ammonia (NH_3) into non-absorbable ammonium (NH_4^+), trapping it in the gut for excretion. It also acts as an osmotic laxative to clear nitrogenous waste. Hypokalemia must also be aggressively corrected, as it drives renal ammoniagenesis and worsens HE."
+  },
+  {
+    "question": "A 56-year-old woman with a history of child-Pugh Class C liver cirrhosis develops progressive renal impairment over a period of three weeks. Investigations: Serum Creatinine: Increased from 90 µmol/L to 245 µmol/L, Urinalysis: Completely normal, bland urinary sediment, Renal Ultrasound: Completely normal structural kidneys with no hydronephrosis. Her renal function demonstrates absolutely no improvement after 48 hours of stopping all diuretic therapy and administering a definitive intravenous fluid volume challenge with human albumin. There is no historical history of shock, sepsis, or exposure to nephrotoxic agents.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Acute tubular necrosis (ATN)",
+      "B. Advanced diabetic nephropathy",
+      "C. Hepatorenal syndrome (HRS)",
+      "D. Post-renal obstructive nephropathy",
+      "E. Rapidly progressive glomerulonephritis"
+    ],
+    "answer": "C. Hepatorenal syndrome (HRS)",
+    "explanation": "Hepatorenal Syndrome (HRS) is a form of functional, pre-renal acute kidney injury that occurs in patients with advanced liver cirrhosis and ascites. It is driven by splanchnic vasodilation, which triggers a profound, compensatory systemic and renal vasoconstriction. The strict diagnostic criteria require a significant rise in creatinine, a lack of improvement after diuretic withdrawal and volume expansion with intravenous albumin, structurally normal kidneys on ultrasound, and a completely bland urine sediment (ruling out intrinsic ATN). Medical management centers on systemic vasoconstrictors (such as terlipressin) combined with continuous albumin infusions."
+  }
+]
+</script>
+{% endblock %}

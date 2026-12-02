@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}Medicine Neurology Test{% endblock %}
+{% block quizHeaderTitle %}Medicine Neurology Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 65-year-old man is brought to the emergency department with sudden-onset weakness in his right arm and leg, accompanied by difficulty speaking. His symptoms began exactly 2 hours ago. On examination, he has a right-sided hemiparesis and expressive aphasia. A non-contrast CT scan of the head is performed immediately and completely rules out intracranial hemorrhage. His blood pressure is 170/95 mmHg.",
+    "questionEnd": "What is the most appropriate next step in the management of this patient?",
+    "options": [
+      "A. Administer high-dose oral Aspirin (300 mg) immediately",
+      "B. Initiate intravenous thrombolysis with Alteplase (recombinant tissue plasminogen activator)",
+      "C. Lower his blood pressure aggressively to <120/80 mmHg using intravenous nitrates",
+      "D. Arrange for an urgent decompressive craniectomy",
+      "E. Start a continuous intravenous unfractionated heparin infusion"
+    ],
+    "answer": "B. Initiate intravenous thrombolysis with Alteplase (recombinant tissue plasminogen activator)",
+    "explanation": "This patient is presenting with an acute ischemic stroke within the hyperacute therapeutic window. Intravenous thrombolysis with Alteplase is indicated for patients with a measurable neurological deficit due to acute ischemic stroke if it can be initiated within 4.5 hours of symptom onset, provided intracranial hemorrhage has been ruled out by a non-contrast CT scan and there are no other absolute contraindications. Blood pressure should not be aggressively lowered unless it exceeds 220/120 mmHg, or 185/110 mmHg if thrombolysis is planned."
+  },
+  {
+    "question": "A 28-year-old woman presents to the neurology clinic with a 3-week history of double vision, particularly when looking to the right, and progressive weakness in her right leg. She reports having a self-limiting episode of blurry vision in her left eye accompanied by pain on eye movement one year ago. On physical examination, there is a delayed pupillary response to light in the left eye (afferent pupillary defect) and hyperreflexia in her right lower limb.",
+    "questionEnd": "What diagnostic investigation is most sensitive for confirming the suspected diagnosis?",
+    "options": [
+      "A. Magnetic Resonance Imaging (MRI) of the brain and spinal cord with gadolinium contrast",
+      "B. Lumbar puncture to analyze CSF for oligoclonal bands alone, without neuroimaging",
+      "C. Repetitive nerve stimulation studies",
+      "D. Visual Evoked Potentials (VEP) monotherapy",
+      "E. Serum anti-acetylcholine receptor antibody titer"
+    ],
+    "answer": "A. Magnetic Resonance Imaging (MRI) of the brain and spinal cord with gadolinium contrast",
+    "explanation": "This clinical presentation (multiple neurological deficits affecting different anatomical sites that are separated in time and space, such as prior optic neuritis and current brainstem/spinal cord deficits) is highly characteristic of Multiple Sclerosis (MS). A contrast-enhanced MRI of the brain and spinal cord is the most sensitive diagnostic tool, characteristically demonstrating demyelinating plaques (hyperintense lesions on T2/FLAIR) perpendicular to the ventricles (Dawson's fingers) and showing dissemination in time and space. Finding CSF oligoclonal bands supports the diagnosis but is secondary to neuroimaging."
+  },
+  {
+    "question": "A 72-year-old male is brought to clinic by his partner due to a 1-year history of a progressive \"shaking\" in his left hand, which is most noticeable when he is sitting quietly watching television and disappears when he reaches for an object. On physical examination, he has a prominent \"pill-rolling\" resting tremor, generalized rigidity resembling a cogwheel mechanism, a stooped posture, and a slow, shuffling gait with reduced arm swing.",
+    "questionEnd": "What is the primary underlying neurochemical pathology of this disease?",
+    "options": [
+      "A. Severe degeneration of anticholinergic neurons within the nucleus basalis of Meynert",
+      "B. Loss of dopaminergic neurons within the substantia nigra pars compacta",
+      "C. Triplet repeat expansion (CAG) within the huntingtin gene on chromosome 4",
+      "D. Autoimmune destruction of nicotinic acetylcholine receptors at the neuromuscular junction",
+      "E. Demyelination of the corticospinal tracts within the internal capsule"
+    ],
+    "answer": "B. Loss of dopaminergic neurons within the substantia nigra pars compacta",
+    "explanation": "This patient exhibits the classic tetrad of Parkinson's disease: resting tremor, cogwheel rigidity, bradykinesia (slow movements), and postural instability. The core pathophysiology of Parkinson's disease is the progressive degeneration of melanin-containing dopaminergic neurons within the substantia nigra pars compacta of the basal ganglia, leading to a profound deficiency of dopamine in the striatum and subsequent overactivity of the indirect pathway."
+  },
+  {
+    "question": "A 34-year-old woman presents with a 2-month history of fluctuating weakness in her eyelids and generalized fatigue. She notes that her eyelids droop progressively toward the end of the day, and she experiences double vision when reading or driving for long periods. Her symptoms improve significantly after a period of rest or upon awakening in the morning.",
+    "questionEnd": "What is the definitive mechanism responsible for this neuromuscular junction pathology?",
+    "options": [
+      "A. Autoimmune mediated destruction of voltage-gated calcium channels on the presynaptic membrane",
+      "B. Autoantibody blockade and destruction of postsynaptic nicotinic acetylcholine receptors (AChR)",
+      "C. Degeneration of lower motor neurons within the anterior horn of the spinal cord",
+      "D. Segmental demyelination of peripheral motor axons due to molecular mimicry",
+      "E. Defective synaptobrevin vesicle docking leading to impaired acetylcholine release"
+    ],
+    "answer": "B. Autoantibody blockade and destruction of postsynaptic nicotinic acetylcholine receptors [AChR]",
+    "explanation": "The clinical picture of fluctuating, fatiguable skeletal muscle weakness that preferentially affects ocular, bulbar, and proximal limb muscles and improves with rest is diagnostic of Myasthenia Gravis. This is an autoimmune disorder driven by pathogenic IgG autoantibodies directed against the postsynaptic nicotinic acetylcholine receptors (or MuSK proteins) at the neuromuscular junction, leading to receptor degradation, impaired end-plate potentials, and muscle fatiguability. Voltage-gated calcium channel dysfunction describes Lambert-Eaton Myasthenic Syndrome."
+  },
+  {
+    "question": "A 45-year-old man presents to the emergency department with a 5-day history of progressive, symmetric weakness in his lower extremities that has now ascended to involve both upper limbs. He notes a mild tingling sensation in his toes. On physical examination, there is flaccid quadriparesis with an absolute absence of deep tendon reflexes (areflexia) globally. He reports having a severe episode of bloody diarrhea 3 weeks ago.",
+    "questionEnd": "What characteristic finding is expected on a cerebrospinal fluid (CSF) analysis via lumbar puncture to support this diagnosis?",
+    "options": [
+      "A. High white blood cell count with low glucose levels and elevated protein",
+      "B. Normal white blood cell count with a significantly elevated protein level (albuminocytologic dissociation)",
+      "C. Widespread oligoclonal bands with completely normal protein and glucose levels",
+      "D. Marked polymorphonuclear pleocytosis with an elevated opening pressure",
+      "E. Xanthochromia with numerous red blood cells across serial tubes"
+    ],
+    "answer": "B. Normal white blood cell count with a significantly elevated protein level (albuminocytologic dissociation)",
+    "explanation": "This patient has Guillain-Barré Syndrome (GBS), an acute inflammatory demyelinating polyradiculoneuropathy that often follows a gastrointestinal infection (classically Campylobacter jejuni). GBS presents with an ascending, symmetric flaccid paralysis and areflexia. The classic diagnostic landmark on a lumbar puncture is albuminocytologic dissociation—a prominent elevation in CSF protein caused by nerve root inflammation, paired with a completely normal or near-normal CSF white blood cell count (pleocytosis should prompt alternative diagnoses)."
+  },
+  {
+    "question": "A 19-year-old male student is brought to the resuscitation bay by ambulance. Paramedics report that he collapsed suddenly at his university dormitory and has been experiencing continuous, generalized tonic-clonic seizure activity for the past 35 minutes without recovering consciousness between episodes. Intravenous access has been established.",
+    "questionEnd": "What is the first-line immediate pharmacological management to terminate this life-threatening neurological emergency?",
+    "options": [
+      "A. Continuous intravenous infusion of Sodium Valproate over 30 minutes",
+      "B. Slow intravenous bolus of a long-acting barbiturate like Phenobarbital",
+      "C. Slow, titrated intravenous administration of Lorazepam (4 mg) or Diazepam (10 mg), repeatable once",
+      "D. High-dose oral Levetiracetam loading via a nasogastric tube",
+      "E. Immediate induction of general anesthesia with Propofol inhalation"
+    ],
+    "answer": "C. Slow, titrated intravenous administration of Lorazepam (4 mg) or Diazepam (10 mg), repeatable once",
+    "explanation": "This patient is in status epilepticus, defined by continuous seizure activity lasting longer than 5 minutes, or recurrent seizures without a return to baseline consciousness. Status epilepticus is a major medical emergency that requires rapid termination to avoid excitotoxic neuronal injury. Intravenous benzodiazepines (specifically Lorazepam 4 mg rapid push or Diazepam 10 mg) is the first-line pharmacological treatment of choice. This is followed immediately by a second-line antiepileptic infusion like Levetiracetam or Phenytoin if the seizure does not terminate."
+  },
+  {
+    "question": "A 22-year-old female presents to her general practitioner complaining of recurrent, severe headaches that occur 2 to 3 times a month. She describes the pain as an intensely throbbing, unilateral headache localized behind her left eye that lasts between 12 and 24 hours, often accompanied by severe nausea and extreme sensitivity to light and sound (photophobia and phonophobia). She notes seeing zigzagging flashing lights (scotoma) 20 minutes before the headache begins.",
+    "questionEnd": "What is the drug class of choice for acute abortive therapy if standard analgesics fail?",
+    "options": [
+      "A. High-dose daily oral Corticosteroids",
+      "B. Serotonin 5-HT1B/1D receptor agonists (Triptans, e.g., Sumatriptan)",
+      "C. Tricyclic Antidepressants (e.g., Amitriptyline) nightly",
+      "D. Non-selective Beta-blockers (e.g., Propranolol)",
+      "E. High-dose opioid analgesics as needed"
+    ],
+    "answer": "B. Serotonin 5-HT1B/1D receptor agonists (Triptans, e.g., Sumatriptan)",
+    "explanation": "This patient has classic migraine with aura, supported by the unilateral, throbbing headache profile, nausea, photophobia, and preceding visual aura. For moderate-to-severe acute migraine attacks where standard over-the-counter NSAIDs are ineffective, guidelines recommend a triptan (such as Sumatriptan), which acts as a selective 5-HT1B/1D receptor agonist to induce cranial vasoconstriction and inhibit the release of pro-inflammatory neuropeptides from the trigeminal perivascular nerves. Amitriptyline and Propranolol are utilized for migraine prophylaxis, not acute abortion."
+  },
+  {
+    "question": "A 78-year-old woman is brought to the emergency department after losing consciousness for approximately 2 minutes while sitting at the dinner table. Her daughter reports that the patient suddenly became pale, fell back into her chair, and completely went limp. There was no tongue biting, head trauma, or urinary incontinence. Within 30 seconds of waking up, the patient was completely alert, oriented, and knew exactly where she was. Her blood pressure is normal, and an ECG is unremarkable.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Complex partial epileptic seizure with secondary generalization",
+      "B. Transient Ischemic Attack (TIA) involving the middle cerebral artery",
+      "C. Syncope (transient cerebral hypoperfusion)",
+      "D. Acute ischemic stroke involving the brainstem reticular system",
+      "E. Hypoglycemic encephalopathy coma phase"
+    ],
+    "answer": "C. Syncope (transient cerebral hypoperfusion)",
+    "explanation": "Syncope is defined as a transient, self-limiting loss of consciousness caused by a temporary drop in global cerebral blood flow, characterized by a rapid onset, short duration, and spontaneous, complete recovery. A defining feature that differentiates syncope from an epileptic seizure or metabolic encephalopathy is the immediate, complete return to normal baseline cognitive function without a prolonged post-ictal period of confusion or disorientation. TIAs present with focal neurological deficits (e.g., hemiparesis, aphasia) rather than an isolated transient loss of consciousness."
+  },
+  {
+    "question": "A 54-year-old male presents with a 3-month history of progressive weakness in his right hand, noting that he frequently drops his keys and struggles to button his shirts. Over the past 2 weeks, he has developed a mild slurring of his speech and muscle twitching across his shoulders. On physical examination, there is marked muscle atrophy and fasciculations in both hands (lower motor neuron signs) alongside hyperreflexia, clonus, and an extensor plantar response (upper motor neuron signs) in his lower limbs. Sensation is entirely intact.",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Cervical spondylotic myelopathy",
+      "B. Amyotrophic Lateral Sclerosis (ALS / Motor Neuron Disease)",
+      "C. Guillain-Barré Syndrome chronic variant",
+      "D. Multiple Sclerosis primary progressive subtype",
+      "E. Syringomyelia expansion phase"
+    ],
+    "answer": "B. Amyotrophic Lateral Sclerosis (ALS / Motor Neuron Disease)",
+    "explanation": "The simultaneous presence of both upper motor neuron (UMN) signs (hyperreflexia, clonus, Babinski sign) and lower motor neuron (LMN) signs (atrophy, fasciculations) in the same or multiple limbs, in the absolute absence of any sensory deficits, is the classic presentation of Amyotrophic Lateral Sclerosis (ALS), the most common form of Motor Neuron Disease. Spondylotic myelopathy can cause mixed signs but typically features prominent sensory levels or bladder changes, which are absent in pure motor neuron disease."
+  },
+  {
+    "question": "A 19-year-old female university student is brought to the emergency department with a 24-hour history of severe, global headache, high fever (39.2°C), and a painful stiffness in her neck. On physical examination, there is visible photophobia, and the patient experiences severe pain in her lower back when the examiner attempts to passively extend her knee while her hip is flexed at 90 degrees. A lumbar puncture is planned.",
+    "questionEnd": "What clinical landmark sign is the examiner eliciting, and what pathology does it indicate?",
+    "options": [
+      "A. Brudzinski's sign, indicating acute cerebellar herniation",
+      "B. Kernig's sign, indicating acute meningeal irritation (meningitis)",
+      "C. Lhermitte's sign, indicating cervical spinal cord demyelination",
+      "D. Babinski's sign, indicating an upper motor neuron structural lesion",
+      "E. Romberg's sign, indicating a severe posterior column proprioceptive deficit"
+    ],
+    "answer": "B. Kernig's sign, indicating acute meningeal irritation [meningitis]",
+    "explanation": "The patient presents with classic signs of acute meningitis (headache, fever, neck stiffness). The physical finding described—pain or resistance in the hamstrings/lower back during passive knee extension with the hip flexed—is a positive Kernig's sign. This, along with Brudzinski's sign (passive neck flexion causing involuntary hip and knee flexion), indicates stretching of inflamed meninges (meningeal irritation). A lumbar puncture is required immediately to distinguish between bacterial, viral, or fungal etiologies."
+  },
+  {
+    "question": "A 43-year-old man presents with a 6-month history of progressive personality changes, irritability, and abnormal, involuntary, jerky movements of his limbs and torso that resemble a continuous, uncoordinated dance (chorea). He notes that his father died in a psychiatric institution at age 48 after demonstrating similar symptoms. A genetic panel confirms a triplet repeat expansion mutation.",
+    "questionEnd": "What specific nucleotide sequence is expanded in this condition?",
+    "options": [
+      "A. CTG repeat within the DMPK gene",
+      "B. GAA repeat within the frataxin gene",
+      "C. CAG repeat within the huntingtin gene on chromosome 4",
+      "D. CGG repeat within the FMR1 gene",
+      "E. CCG repeat within the frataxin gene promoter"
+    ],
+    "answer": "C. CAG repeat within the huntingtin gene on chromosome 4",
+    "explanation": "This patient is presenting with Huntington's disease, an autosomal dominant neurodegenerative disorder characterized by a triad of choreiform movements, psychiatric/behavioral disturbances, and progressive dementia. The underlying genetic cause is a trinucleotide repeat expansion of CAG (cytosine-adenine-guanine) within the huntingtin gene on the short arm of chromosome 4. This exhibits genetic anticipation, meaning the number of repeats can increase in subsequent generations, leading to an earlier onset and more severe presentation."
+  },
+  {
+    "question": "A 50-year-old male chronic alcoholic is brought to the emergency department severely confused, disoriented, and confabulating about his current location. On physical examination, he is tachycardic, has a wide-based, unsteady gait (ataxia), and exhibits a prominent horizontal nystagmus with bilateral abducens nerve (VI) palsy.",
+    "questionEnd": "What acute nutritional deficiency is responsible for this neurological triad, and what first-line therapy must be administered immediately?",
+    "options": [
+      "A. Vitamin B12 deficiency; high-dose intramuscular hydroxocobalamin",
+      "B. Thiamine (Vitamin B1) deficiency; immediate intravenous high-dose Thiamine (Pabrinex) before any glucose administration",
+      "C. Pyridoxine (Vitamin B6) deficiency; oral pyridoxine replacement",
+      "D. Folate deficiency; oral folic acid supplementation",
+      "E. Nicotinic acid (Niacin) deficiency; intravenous nicotinamide infusion"
+    ],
+    "answer": "B. Thiamine (Vitamin B1) deficiency; immediate intravenous high-dose Thiamine (Pabrinex) before any glucose administration",
+    "explanation": "This presentation represents Wernicke-Korsakoff syndrome, which includes an acute phase (Wernicke's encephalopathy) characterized by the clinical triad of acute confusion/altered mental status, ophthalmoplegia/nystagmus, and ataxia. It is driven by a severe, absolute deficiency of thiamine (Vitamin B1), common in chronic alcoholics due to malnutrition and impaired absorption. High-dose intravenous thiamine must be administered immediately on clinical suspicion. Crucially, thiamine must be given before any intravenous glucose fluids, as glucose infusions in a thiamine-deficient host can precipitate permanent, fatal brain injury by exhausting remaining cofactors."
+  },
+  {
+    "question": "A 68-year-old man presents with a 24-hour history of sudden, brief episodes of total blindness in his left eye, which he describes as a dark shade or curtain dropping down over his field of vision that resolves completely within 10 minutes. He has a history of severe hypertension and tobacco use. On examination, he is completely neurologically intact, but a faint vascular bruit is audible over the left side of his neck.",
+    "questionEnd": "What is the diagnosis and the most appropriate next step?",
+    "options": [
+      "A. Amaurosis fugax secondary to retinal artery vasospasms; initiate oral verapamil",
+      "B. Retinal detachment; arrange for immediate laser cryotherapy",
+      "C. Amaurosis fugax (transient monocular blindness) secondary to left carotid artery stenosis; arrange for urgent carotid duplex ultrasound",
+      "D. Acute angle-closure glaucoma; administer immediate topical pilocarpine",
+      "E. Pituitary macroadenoma compression; order an urgent emergent sella CT scan"
+    ],
+    "answer": "C. Amaurosis fugax (transient monocular blindness) secondary to left carotid artery stenosis; arrange for urgent carotid duplex ultrasound",
+    "explanation": "Transient monocular blindness, or amaurosis fugax, is a specific form of a Transient Ischemic Attack (TIA) caused by microemboli (often cholesterol plaques or fibrin) breaking off from a proximal source and temporarily occluding the ophthalmic or retinal artery. The most common source is an atherosclerotic plaque at the carotid bifurcation. Hearing a cervical bruit supports this vascular pathology. Guidelines mandate urgent evaluation with a carotid duplex ultrasound within 24 hours; if a high-grade stenosis (>50% or >70% depending on criteria) is confirmed, an urgent carotid endarterectomy is indicated to minimize stroke risks."
+  },
+  {
+    "question": "A 43-year-old woman presents to the clinic with a 2-month history of progressively worsening headaches that are most severe in the early morning hours upon waking, occasionally waking her up from sleep at 4:00 AM. She notes that the pain increases significantly when she coughs, bends forward, or strains during a bowl movement, and is accompanied by episodic projectile vomiting without preceding nausea.",
+    "questionEnd": "What underlying neurological danger does this specific headache profile indicate?",
+    "options": [
+      "A. Refractory psychiatric tension headache with conversion variations",
+      "B. High-altitude cerebral vaso-spastic insufficiency",
+      "C. Elevated intracranial pressure (ICP), requiring urgent neuroimaging (CT or MRI) to rule out an intracranial mass",
+      "D. Acute localized inflammation of the temporal arteries",
+      "E. Spontaneous low intracranial pressure due to an occult CSF leak"
+    ],
+    "answer": "C. Elevated intracranial pressure (ICP), requiring urgent neuroimaging (CT or MRI) to rule out an intracranial mass",
+    "explanation": "Headaches that are worse in the morning, wake a patient from sleep, or are exacerbated by maneuvers that increase intrathoracic and intracranial pressure (coughing, bending over, Valsalva strain) are classic \"red flags\" for elevated intracranial pressure. Projectile vomiting without nausea is another hallmark sign. These clinical markers indicate an expanding intracranial lesion (tumor, abscess, or hematoma) causing a mass effect. Urgent neuroimaging (CT or MRI) is required. Crucially, a lumbar puncture is strictly contraindicated until a mass lesion is ruled out, due to the high risk of precipitating fatal brain herniation."
+  },
+  {
+    "question": "A 76-year-old woman is reviewed in the memory clinic due to a 3-year history of slowly progressive memory loss, spatial disorientation, and difficulty performing daily tasks like cooking or managing her finances. Her family notes she frequently repeats herself and gets lost in familiar surroundings. A mini-mental state examination (MMSE) scores 18 out of 30.",
+    "questionEnd": "What diagnosis is supported by a brain MRI demonstrating generalized cortical atrophy with pronounced, out-of-proportion bilateral hippocampal atrophy?",
+    "options": [
+      "A. Vascular dementia secondary to multi-infarction loops",
+      "B. Dementia with Lewy bodies (DLB)",
+      "C. Alzheimer's disease",
+      "D. Frontotemporal lobar degeneration (Pick's disease)",
+      "E. Normal Pressure Hydrocephalus (NPH)"
+    ],
+    "answer": "C. Alzheimer's disease",
+    "explanation": "Alzheimer's disease is the most common cause of dementia in older adults, characterized by a progressive decline in multiple cognitive domains, classically starting with short-term episodic memory deficits. The neurodegenerative process involves the accumulation of extracellular beta-amyloid plaques and intracellular hyperphosphorylated tau neurofibrillary tangles. The characteristic neuroimaging finding on an MRI is generalized cortical atrophy that is out of proportion to age, with selective, early atrophy localized to the hippocampi."
+  },
+  {
+    "question": "A 23-year-old man is brought to the emergency department following a high-impact fall from a ladder. He is conscious but complains of an absolute loss of sensation and movement in both of his lower limbs. On physical examination, there is flaccid paraplegia with absent deep tendon reflexes, loss of pain and temperature sensation below the level of the umbilicus (T10 dermatome), but his proprioception, vibration sense, and light touch sensation are completely intact throughout both legs.",
+    "questionEnd": "What spinal cord syndrome has occurred?",
+    "options": [
+      "A. Central Cord Syndrome",
+      "B. Brown-Séquard Syndrome (hemicord bisection)",
+      "C. Anterior Cord Syndrome",
+      "D. Posterior Column Syndrome",
+      "E. Cauda Equina Syndrome"
+    ],
+    "answer": "C. Anterior Cord Syndrome",
+    "explanation": "Anterior cord syndrome involves injury to the anterior two-thirds of the spinal cord, typically caused by a hyperflexion trauma or occlusion of the anterior spinal artery. It spares the posterior columns. This produces a classic clinical dissociation: loss of motor function (corticospinal tracts) and loss of pain and temperature sensation (spinothalamic tracts) below the level of the lesion, with complete preservation of vibration, proprioception, and deep touch sensation (posterior columns)."
+  },
+  {
+    "question": "A 43-year-old female presents to clinic complaining of brief, agonizing episodes of sharp, stabbing, electric shock-like pain on the right side of her face. The pain lasts for 2 to 5 seconds at a time and is consistently triggered by touching her right cheek, washing her face, shaving, or brushing her teeth. She is completely pain-free between episodes, and a thorough neurological examination is entirely normal.",
+    "questionEnd": "What is the first-line pharmacological treatment of choice for this condition?",
+    "options": [
+      "A. High-dose oral opioids as needed",
+      "B. Subcutaneous sumatriptan injections at onset",
+      "C. Carbamazepine (sodium channel blocker antiepileptic)",
+      "D. Intravenous high-dose lidocaine infusion",
+      "E. Daily oral Prednisolone taper"
+    ],
+    "answer": "C. Carbamazepine (sodium channel blocker antiepileptic)",
+    "explanation": "This patient's presentation describes classical trigeminal neuralgia (tic douloureux), a neuropathic pain condition characterized by brief, paroxysmal, excruciating lancinating pain restricted to one or more distributions of the transient trigeminal nerve (CN V, most commonly V2 or V3), typically triggered by light mechanical stimuli. Carbamazepine is the gold-standard first-line pharmacological agent of choice. It stabilizes hyper-excited neuronal membranes by blocking voltage-gated sodium channels to suppress ectopic discharges within the trigeminal root."
+  },
+  {
+    "question": "A 31-year-old man presents to the emergency department with an intensely severe, sharp, boring pain localized entirely around his right eye that began suddenly 45 minutes ago. He is pacing around the triage bay in obvious distress. On physical examination, his right eye is injected (red) and tearing profusely (lacrimation), the right nasal passage is congested, and there is visible miosis and mild ptosis on the right side only. He reports experiencing identical 1-hour episodes every night at the exact same time for the past 2 weeks.",
+    "questionEnd": "What is the immediate treatment of choice to abort this acute attack?",
+    "options": [
+      "A. Sublingual Nitroglycerin spray status",
+      "B. High-flow 100% Oxygen (10-12 L/min) via a non-rebreather mask or subcutaneous Sumatriptan",
+      "C. Oral Indomethacin tablet loading",
+      "D. Dark room isolation and high-dose oral paracetamol",
+      "E. Immediate emergent surgical right orbit decompression"
+    ],
+    "answer": "B. High-flow 100% Oxygen (10-12 L/min) via a non-rebreather mask or subcutaneous Sumatriptan",
+    "explanation": "This patient is experiencing an acute attack of a Cluster Headache, a type of Trigeminal Autonomic Cephalgia. Cluster headaches present as severe, strictly unilateral orbital or periorbital pain lasting 15–180 minutes, accompanied by ipsilateral cranial autonomic features (lacrimation, nasal congestion, rhinorrhea, and partial Horner's syndrome: miosis/ptosis). The condition characteristically features a circadian periodicity (occurring at the same time each day) and causes agitation, unlike the desire to lie still in a dark room seen in migraines. First-line acute abortive treatments include inhaling short-duration high-flow 100% oxygen or administering subcutaneous Sumatriptan. Indomethacin is diagnostic for a different cephalgia, paroxysmal hemicrania."
+  },
+  {
+    "question": "An 81-year-old man with a history of chronic hypertension and atrial fibrillation is brought to the emergency department after being found confused and disoriented on his kitchen floor. On examination, he has a prominent left-sided hemiparesis and neglect. A non-contrast head CT scan reveals a well-demarcated, wedge-shaped area of low density (hypodensity) involving the right cerebral cortex, with a complete loss of the normal gray-white matter differentiation.",
+    "questionEnd": "What broad category of cerebrovascular stroke and corresponding pathophysiological timeline does this scan indicate?",
+    "options": [
+      "A. Hyperacute ischemic stroke within the first 30 minutes of vessel occlusion",
+      "B. Established, mature ischemic cerebral infarction, typically indicating an event that occurred >12-24 hours ago",
+      "C. Acute hyperacute subdural hematoma compression phase",
+      "D. Transient Ischemic Attack with completely reversible metabolic stunning",
+      "E. Acute lobar intracerebral hemorrhage with secondary intraventricular extension"
+    ],
+    "answer": "B. Established, mature ischemic cerebral infarction, typically indicating an event that occurred >12-24 hours ago",
+    "explanation": "During the hyperacute phase of an ischemic stroke (the first few hours), a non-contrast head CT scan is typically completely normal or may show subtle signs like a hyperdense vessel or loss of the insular ribbon. It takes approximately 12–24 hours for cytotoxic edema to develop fully and present radiographically as a well-defined area of tissue hypodensity (darkness) with loss of gray-white matter boundaries. Finding an established hypodensity confirms a mature, completed infarction rather than a hyperacute event within the thrombolysis window."
+  },
+  {
+    "question": "A 26-year-old man is brought to the outpatient clinic for evaluation of recurrent behavioral episodes. His partner reports that during these events, which last 1 to 2 minutes, the patient suddenly stares blankly, develops a repetitive smacking of his lips, and repeatedly tugs at his shirt button. He does not respond to commands during the episode and is mildly confused for 15 minutes afterward. He describes a brief \"warning\" before some episodes, consisting of a sudden, unpleasant \"burning rubber\" odor.",
+    "questionEnd": "Which anatomical region of the brain is the most likely focus of this patient's seizures?",
+    "options": [
+      "A. Frontal lobe",
+      "B. Temporal lobe",
+      "C. Occipital lobe",
+      "D. Parietal lobe",
+      "E. Juvenile myoclonic primary locus"
+    ],
+    "answer": "B. Temporal lobe",
+    "explanation": "The patient experiences an olfactory aura (\"burning rubber\" odor) combined with focal impaired-awareness features, including blank staring and motor automatisms (lip-smacking, clothes-tugging), followed by post-ictal confusion. This clinical semiology is classic for localization within the temporal lobe (mesial temporal lobe epilepsy)."
+  }
+]
+</script>
+{% endblock %}

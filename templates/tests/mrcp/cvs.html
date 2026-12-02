@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}MRCP CVS Test{% endblock %}
+{% block quizHeaderTitle %}MRCP CVS Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "Which clinical finding is most characteristically associated with acute cardiac tamponade?",
+    "questionEnd": "Choose the most characteristic clinical finding from the options below.",
+    "options": [
+      "A. Wide pulse pressure",
+      "B. Bounding pulse",
+      "C. Pulsus paradoxus",
+      "D. Collapsing pulse",
+      "E. Bisferiens pulse"
+    ],
+    "answer": "C. Pulsus paradoxus",
+    "explanation": "Cardiac tamponade is defined by Beck's triad (hypotension, jugular venous distension, and muffled heart sounds) alongside pulsus paradoxus (an exaggerated drop in systolic blood pressure greater than 10 mmHg during inspiration), caused by ventricular interdependence within a fixed, fluid-filled pericardial sac."
+  },
+  {
+    "question": "A 68-year-old man with known heart failure with reduced ejection fraction (left ventricular ejection fraction 30%) is reviewed in clinic. Despite optimal doses of bisoprolol, ramipril, and spironolactone, he remains breathless on moderate exertion (NYHA class III). He has no history of angina or recent hospital admissions. His resting electrocardiogram shows sinus rhythm with a left bundle branch block and a QRS duration of 165 milliseconds.",
+    "questionEnd": "Which of the following is the most appropriate next step in management?",
+    "options": [
+      "A. Increase diuretic dose",
+      "B. Add digoxin",
+      "C. Implant cardiac resynchronisation therapy",
+      "D. Switch ramipril to losartan",
+      "E. Add amiodarone"
+    ],
+    "answer": "C. Implant cardiac resynchronisation therapy",
+    "explanation": "This patient fulfills all the major criteria for Cardiac Resynchronisation Therapy (CRT): HFrEF (EF \u2264 35%), persistent NYHA class III symptoms despite optimal medical therapy, and sinus rhythm with a typical LBBB and a QRS duration \u2265150 ms. This is a Class I indication to improve survival and reduce hospitalisation."
+  },
+  {
+    "question": "A 68-year-old man is recovering on the coronary care unit following an anterior ST-elevation myocardial infarction for which he underwent successful primary percutaneous coronary intervention to the left anterior descending artery. On day four post-infarction, he suddenly becomes hypotensive and acutely breathless. Examination reveals a new harsh pansystolic murmur best heard at the lower left sternal edge, associated with a palpable thrill.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Papillary muscle rupture causing acute mitral regurgitation",
+      "B. Ventricular septal rupture",
+      "C. Left ventricular free wall rupture",
+      "D. Reinfarction of the anterior wall",
+      "E. Acute pericarditis"
+    ],
+    "answer": "B. Ventricular septal rupture",
+    "explanation": "This presentation is typical of a mechanical complication of myocardial infarction occurring 3\u20137 days after the event. Ventricular septal rupture presents with sudden haemodynamic deterioration, pulmonary oedema, and a loud pansystolic murmur with a palpable thrill due to a left-to-right shunt. Papillary muscle rupture typically produces a murmur loudest at the apex radiating to the axilla."
+  },
+  {
+    "question": "A 79-year-old man with severe symptomatic aortic stenosis is assessed in the outpatient clinic. He reports progressive exertional dyspnoea and reduced exercise tolerance over the past six months. His medical history includes severe chronic obstructive pulmonary disease and stage 3 chronic kidney disease. Echocardiography demonstrates an aortic valve area of 0.6 cm\u00b2, a mean gradient of 55 mmHg, and a left ventricular ejection fraction of 45%. He is deemed to be at high surgical risk following multidisciplinary team assessment.",
+    "questionEnd": "What is the most appropriate management strategy?",
+    "options": [
+      "A. Conservative medical therapy alone",
+      "B. Balloon aortic valvuloplasty as definitive treatment",
+      "C. Surgical aortic valve replacement",
+      "D. Transcatheter aortic valve implantation (TAVI)",
+      "E. No intervention required due to comorbidity"
+    ],
+    "answer": "D. Transcatheter aortic valve implantation (TAVI)",
+    "explanation": "TAVI is the preferred treatment in patients with severe symptomatic aortic stenosis who are at high or prohibitive surgical risk. It improves both survival and symptoms in appropriately selected patients. Balloon valvuloplasty is not definitive therapy and is generally reserved as a bridge to intervention."
+  },
+  {
+    "question": "A 28-year-old man collapses during exercise. Examination reveals a harsh systolic murmur that becomes noticeably louder during a Valsalva manoeuvre.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Aortic stenosis",
+      "B. Hypertrophic obstructive cardiomyopathy",
+      "C. Mitral stenosis",
+      "D. Pulmonary stenosis",
+      "E. Atrial septal defect (ASD)"
+    ],
+    "answer": "B. Hypertrophic obstructive cardiomyopathy",
+    "explanation": "The murmur of hypertrophic obstructive cardiomyopathy (HOCM) is an ejection systolic murmur that increases in intensity with maneuvers that decrease left ventricular preload (such as standing or a Valsalva manoeuvre) because a smaller LV volume worsens the dynamic outflow obstruction. Conversely, the murmur of aortic stenosis decreases during a Valsalva manoeuvre."
+  },
+  {
+    "question": "A 46-year-old woman is referred to the hypertension clinic because of persistently elevated blood pressure despite being on three antihypertensive agents, including amlodipine 10 mg, ramipril 10 mg, and indapamide 2.5 mg daily. Her blood pressure readings at home are consistently around 168/102 mmHg. She reports intermittent headaches and palpitations. Her body mass index is 29 kg/m\u00b2. Clinical examination is unremarkable with no abdominal bruits. Routine blood tests show normal renal function and normal serum potassium.",
+    "questionEnd": "Which of the following is the most appropriate next step in management?",
+    "options": [
+      "A. Add a fourth antihypertensive agent without further investigation",
+      "B. Arrange renal artery Doppler ultrasound",
+      "C. Screen for primary hyperaldosteronism with aldosterone\u2013renin ratio",
+      "D. Arrange 24-hour ECG monitoring",
+      "E. Start spironolactone empirically without further tests"
+    ],
+    "answer": "C. Screen for primary hyperaldosteronism with aldosterone\u2013renin ratio",
+    "explanation": "This patient has resistant hypertension (uncontrolled on three drugs including a diuretic). Primary hyperaldosteronism is the most common secondary cause. Although potassium is normal (normokalaemic primary hyperaldosteronism is common), screening with an aldosterone\u2013renin ratio (ARR) is the necessary next step before prescribing empirical fourth-line agents like spironolactone."
+  },
+  {
+    "question": "Which congenital condition is most strongly associated with a bicuspid aortic valve?",
+    "questionEnd": "Select the correct clinical condition from the options below.",
+    "options": [
+      "A. Marfan syndrome",
+      "B. Turner syndrome",
+      "C. Coeliac disease",
+      "D. Sarcoidosis",
+      "E. Rheumatoid arthritis"
+    ],
+    "answer": "B. Turner syndrome",
+    "explanation": "Turner syndrome (45,X0) has a strong association with left-sided congenital cardiac anomalies. Up to 30% of these patients have a bicuspid aortic valve, and they are also at high risk for coarctation of the aorta and accelerated aortic root dilation."
+  },
+  {
+    "question": "Which valvular lesion characteristically produces a low-pitched mid-diastolic murmur preceded by an opening snap?",
+    "questionEnd": "Identify the corresponding valvular lesion from the options below.",
+    "options": [
+      "A. Aortic stenosis",
+      "B. Mitral stenosis",
+      "C. Mitral regurgitation",
+      "D. Aortic regurgitation",
+      "E. Pulmonary stenosis"
+    ],
+    "answer": "B. Mitral stenosis",
+    "explanation": "Mitral stenosis (classically caused by chronic rheumatic heart disease) features a loud S1, an opening snap caused by the sudden halting of the stenotic mitral leaflets during diastole, and a low-pitched mid-diastolic rumbling murmur best heard at the apex in the left lateral decubitus position."
+  },
+  {
+    "question": "A 74-year-old man is admitted to the acute medical unit following a collapse at home. He reports that over the preceding three weeks he has experienced several episodes of light-headedness, particularly on exertion, and one episode of near-syncope while climbing stairs. His past medical history includes hypertension and ischaemic heart disease for which he takes bisoprolol and ramipril. On examination, his heart rate is 38 beats per minute and blood pressure is 92/60 mmHg. Cardiovascular examination is otherwise unremarkable. A 12-lead ECG demonstrates sinus rhythm with right bundle branch block and left anterior fascicular block. Continuous cardiac monitoring shows intermittent episodes of complete atrioventricular block with pauses of up to 6 seconds. Routine blood tests, including serum electrolytes and troponin, are within normal limits.",
+    "questionEnd": "What is the most appropriate long-term management?",
+    "options": [
+      "A. Discharge with outpatient event monitoring",
+      "B. Implantation of a dual-chamber permanent pacemaker",
+      "C. Long-term oral amiodarone therapy",
+      "D. Temporary transvenous pacing as definitive treatment",
+      "E. Reduction in bisoprolol dosage with outpatient review"
+    ],
+    "answer": "B. Implantation of a dual-chamber permanent pacemaker",
+    "explanation": "This patient has symptomatic intermittent complete heart block in the presence of bifascicular conduction disease. The combination of syncope, documented high-grade atrioventricular block, and conduction system disease represents a Class I indication for permanent pacing. A dual-chamber pacemaker is preferred as it maintains atrioventricular synchrony."
+  },
+  {
+    "question": "Which antiarrhythmic drug is most strongly associated with the long-term adverse effect of pulmonary fibrosis?",
+    "questionEnd": "Select the correct antiarrhythmic drug from the options below.",
+    "options": [
+      "A. Flecainide",
+      "B. Verapamil",
+      "C. Adenosine",
+      "D. Amiodarone",
+      "E. Digoxin"
+    ],
+    "answer": "D. Amiodarone",
+    "explanation": "Amiodarone is a highly effective Class III antiarrhythmic but is associated with significant organ toxicities due to its tissue accumulation. Its most serious long-term adverse effect is pulmonary toxicity/fibrosis. Other notable toxicities include thyroid dysfunction (hypo- and hyperthyroidism), corneal microdeposits, hepatotoxicity, and blue-grey skin photosensitivity."
+  },
+  {
+    "question": "A 72-year-old man is admitted with acute pulmonary oedema. He has a history of ischaemic heart disease and previous myocardial infarction. Echocardiography reveals severe mitral regurgitation due to a flail posterior mitral leaflet. He remains symptomatic despite intravenous diuretics.",
+    "questionEnd": "What is the most appropriate management?",
+    "options": [
+      "A. Long-term ACE inhibitor therapy only",
+      "B. Urgent mitral valve surgery",
+      "C. Electrical cardioversion",
+      "D. Oral anticoagulation alone",
+      "E. Observation"
+    ],
+    "answer": "B. Urgent mitral valve surgery",
+    "explanation": "Acute severe mitral regurgitation due to structural valve failure (such as a papillary muscle rupture or chordal rupture causing a flail leaflet) presenting with refractory heart failure/pulmonary oedema is a surgical emergency requiring urgent intervention."
+  },
+  {
+    "question": "A 31-year-old man collapses suddenly while playing basketball. He is resuscitated successfully by paramedics. His resting electrocardiogram demonstrates coved ST-segment elevation in leads V1 to V3 with partial right bundle branch block morphology. There is no evidence of myocardial infarction on serial troponin testing. His uncle died suddenly at the age of 36.",
+    "questionEnd": "What is the most appropriate management?",
+    "options": [
+      "A. Long-term beta-blocker therapy",
+      "B. Flecainide therapy",
+      "C. Implantation of an implantable cardioverter defibrillator",
+      "D. Reassurance and discharge",
+      "E. Coronary angiography"
+    ],
+    "answer": "C. Implantation of an implantable cardioverter defibrillator",
+    "explanation": "This presentation is diagnostic of Brugada syndrome with a history of cardiac arrest, which carries an exceptionally high risk of sudden cardiac death (SCD). Implantable cardioverter defibrillator (ICD) placement is the only intervention proven to reduce mortality in high-risk patients."
+  },
+  {
+    "question": "Which ECG finding is the earliest characteristic manifestation of hyperkalaemia?",
+    "questionEnd": "Choose the correct ECG manifestation from the options below.",
+    "options": [
+      "A. U waves",
+      "B. Prolonged QT interval",
+      "C. Tall peaked T waves",
+      "D. Delta waves",
+      "E. ST depression"
+    ],
+    "answer": "C. Tall peaked T waves",
+    "explanation": "The classic ECG progression of hyperkalaemia begins with narrow, tall, peaked T waves (\"tent-shaped\"). As potassium levels rise further, you observe PR prolongation, flattening/loss of P waves, widening of the QRS complex, and eventually a terminal sine-wave pattern."
+  },
+  {
+    "question": "A 70-year-old man with atrial fibrillation attends clinic for stroke risk assessment. His past medical history includes hypertension, type 2 diabetes mellitus, a transient ischaemic attack two years ago, and chronic heart failure with reduced ejection fraction.",
+    "questionEnd": "What is his CHA\u2013DS\u2013VASc score?",
+    "options": [
+      "A. 4",
+      "B. 5",
+      "C. 6",
+      "D. 7",
+      "E. 8"
+    ],
+    "answer": "C. 6",
+    "explanation": "Calculating the stroke risk score: Congestive heart failure (1), hypertension (1), age 65\u201374 (1), diabetes mellitus (1), and prior TIA/stroke (2) give a total score of 6."
+  },
+  {
+    "question": "A 35-year-old woman presents with severe hypertension. Physical examination reveals that her femoral pulses are significantly delayed and diminished compared with her radial pulses.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Renal artery stenosis",
+      "B. Coarctation of the aorta",
+      "C. Phaeochromocytoma",
+      "D. Cushing syndrome",
+      "E. Essential hypertension"
+    ],
+    "answer": "B. Coarctation of the aorta",
+    "explanation": "Radio-femoral (or brachial-femoral) delay paired with upper limb hypertension is pathognomonic for coarctation of the aorta. Collateral circulation can result in characteristic rib-notching visible on a chest radiograph."
+  },
+  {
+    "question": "A 62-year-old woman presents to the emergency department with sudden onset of severe central chest pain radiating through to the interscapular region. She describes the pain as \u201ctearing\u201d in nature. She is known to have poorly controlled hypertension. On arrival, her blood pressure is 185/100 mmHg in the right arm and 178/96 mmHg in the left arm, and her heart rate is 110 beats per minute. Cardiovascular examination reveals a soft early diastolic murmur at the left sternal edge. A chest radiograph demonstrates mediastinal widening. A CT aortogram confirms a Stanford type B aortic dissection without evidence of rupture or end-organ malperfusion.",
+    "questionEnd": "What is the most appropriate initial management?",
+    "options": [
+      "A. Immediate surgical repair of the aorta",
+      "B. Intravenous labetalol infusion",
+      "C. Dual antiplatelet therapy and anticoagulation",
+      "D. Thrombolysis for presumed acute coronary syndrome",
+      "E. Oral nifedipine monotherapy"
+    ],
+    "answer": "B. Intravenous labetalol infusion",
+    "explanation": "Uncomplicated Stanford type B aortic dissection is managed medically. The primary goal is to reduce aortic wall stress by controlling heart rate and blood pressure. Intravenous beta-blockade, such as labetalol or esmolol, is first-line therapy. Vasodilators should not be used before adequate heart rate control, as they may increase shear stress."
+  },
+  {
+    "question": "A 65-year-old man presents with acute central chest pain lasting 2 hours. An emergency ECG shows ST-segment elevation in leads II, III, and aVF.",
+    "questionEnd": "Which coronary artery is most likely occluded?",
+    "options": [
+      "A. Left anterior descending artery",
+      "B. Left circumflex artery",
+      "C. Right coronary artery",
+      "D. Diagonal branch",
+      "E. Obtuse marginal artery"
+    ],
+    "answer": "C. Right coronary artery",
+    "explanation": "ST-segment elevation in leads II, III, and aVF indicates an acute inferior wall STEMI. This territory is supplied by the right coronary artery (RCA) in approximately 80% of individuals."
+  },
+  {
+    "question": "Which congenital heart defect is uniquely characterized by fixed, wide splitting of the second heart sound (S2)?",
+    "questionEnd": "Identify the corresponding congenital heart defect from the options below.",
+    "options": [
+      "A. Ventricular septal defect (VSD)",
+      "B. Patent ductus arteriosus (PDA)",
+      "C. Atrial septal defect (ASD)",
+      "D. Tetralogy of Fallot (TOF)",
+      "E. Coarctation of the aorta"
+    ],
+    "answer": "C. Atrial septal defect (ASD)",
+    "explanation": "An atrial septal defect causes continuous left-to-right shunting, leading to chronic volume overload of the right ventricle. This delays the closure of the pulmonary valve (P2). Because the shunt equalizes pressures between the atria throughout the respiratory cycle, the normal respiratory variations in splitting are lost, resulting in a classic fixed wide splitting of S2."
+  },
+  {
+    "question": "A 54-year-old woman presents with exertional dyspnoea. She has a history of pulmonary embolism. Echocardiography shows right ventricular dilatation and elevated pulmonary pressures.",
+    "questionEnd": "What is the most appropriate next investigation to confirm chronic thromboembolic pulmonary hypertension?",
+    "options": [
+      "A. CT pulmonary angiography",
+      "B. Ventilation\u2013perfusion scan",
+      "C. Coronary angiography",
+      "D. Exercise ECG",
+      "E. D-dimer"
+    ],
+    "answer": "B. Ventilation\u2013perfusion scan",
+    "explanation": "A ventilation-perfusion (V/Q) lung scan is the most sensitive initial screening test to exclude or confirm chronic thromboembolic pulmonary hypertension (CTEPH), often outperforming standard CTPA for detecting chronic, organized small-vessel webs and bands."
+  },
+  {
+    "question": "A patient with active infective endocarditis develops microscopic haematuria and a mild reduction in renal function.",
+    "questionEnd": "What is the most likely underlying mechanism?",
+    "options": [
+      "A. Renal artery embolism",
+      "B. Glomerulonephritis due to immune complexes",
+      "C. Drug toxicity from antibiotics",
+      "D. Ureteric obstruction",
+      "E. Polycystic kidney disease"
+    ],
+    "answer": "B. Glomerulonephritis due to immune complexes",
+    "explanation": "Endocarditis triggers a sustained systemic immune response resulting in circulating immune complexes. Deposition of these complexes within the renal glomeruli causes immune-complex glomerulonephritis, classically manifesting as microscopic haematuria, mild proteinuria, and declining renal clearance."
+  }
+]
+</script>
+{% endblock %}

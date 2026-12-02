@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+{% block noindex %}<meta name="robots" content="noindex">{% endblock %}
+{% block title %}Edit Course{% endblock %}
+{% block customCss %}
+    {{ super() }}
+{% endblock %}
+{% block content %}
+
+<div class="container" style="max-width: 700px;" data-aos="fade-up">
+    <h2 class="mb-3">Edit Course</h2>
+    <form method="POST">
+        <div class="mb-3">
+            <label>Course Name</label>
+            <input type="text" name="name" class="form-control" value="{{ course.name }}" required>
+        </div>
+        
+        <div class="mb-3">
+            <label>Category</label>
+            <select name="category" class="form-control">
+                <option {% if course.category == 'MRCP1' %}selected{% endif %}>MRCP1</option>
+                <option {% if course.category == 'MRCP2' %}selected{% endif %}>MRCP2</option>
+                <option {% if course.category == 'MEDICINE' %}selected{% endif %}>MEDICINE</option>
+                <option {% if course.category == 'PACES' %}selected{% endif %}>PACES</option>
+                <option {% if course.category == 'Free Courses' %}selected{% endif %}>Free Courses</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label>Image Path</label>
+            <input type="text" name="image" class="form-control" value="{{ course.image }}">
+        </div>
+
+        <div class="mb-3">
+            <label>Description</label>
+            <textarea name="description" class="form-control" rows="4">{{ course.description }}</textarea>
+        </div>
+
+        <div class="mb-3">
+            <label>Contents</label>
+            <textarea name="contents" class="form-control" rows="5">{{ course.contents }}</textarea>
+        </div>
+
+        <div class="mb-3">
+            <label>Fees</label>
+            <textarea name="fees" class="form-control" rows="5">{{ course.fees }}</textarea>
+        </div>
+
+        <div class="mb-3">
+            <label>Display Order</label>
+            <input type="number" name="display_order" class="form-control" value="{{ course.display_order }}"></div>
+            <button class="btn btn-primary w-100">Update Course</button>
+    </form>
+</div>
+
+{% endblock %}

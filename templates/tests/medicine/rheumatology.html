@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}Medicine Rheumatology Test{% endblock %}
+{% block quizHeaderTitle %}Medicine Rheumatology Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 28-year-old woman presents to the rheumatology clinic with a 3-month history of symmetric pain and swelling in her hands, specifically involving the proximal interphalangeal (PIP) and metacarpophalangeal (MCP) joints, accompanied by severe morning stiffness lasting over 2 hours. On examination, there is visible boggy swelling and tenderness in the affected joints. Laboratory investigations reveal an elevated C-reactive protein (CRP) and a strongly positive anti-cyclic citrullinated peptide (anti-CCP) antibody titer.",
+    "questionEnd": "What is the first-line disease-modifying antirheumatic drug (DMARD) of choice to prevent joint destruction?",
+    "options": [
+      "A. Hydroxychloroquine",
+      "B. Methotrexate plus Folic acid supplementation",
+      "C. Oral Prednisolone monotherapy",
+      "D. Infliximab (Anti-TNF) infusions",
+      "E. Sulfasalazine"
+    ],
+    "answer": "B. Methotrexate plus Folic acid supplementation",
+    "explanation": "This patient presents with classical features of early Rheumatoid Arthritis (RA), characterized by a symmetric inflammatory polyarthritis affecting the small joints of the hands with significant morning stiffness and a highly specific positive anti-CCP antibody status. Methotrexate is the anchor first-line conventional synthetic DMARD of choice to induce remission and halt structural joint erosions. Folic acid is co-prescribed to minimize common adverse effects like stomatitis and gastrointestinal intolerance."
+  },
+  {
+    "question": "A 45-year-old man wakes up suddenly in the middle of the night with excruciating, throbbing pain in his right great toe. On physical examination, the first metatarsophalangeal (MTP) joint is intensely erythematous, edematous, hot to the touch, and exquisitely tender to even the light touch of a bedsheet. He was recently started on a loop diuretic for hypertension.",
+    "questionEnd": "What diagnostic finding on microscopic analysis of the synovial fluid is pathognomonic for confirming this acute condition?",
+    "options": [
+      "A. Positively birefringent, rhomboid-shaped crystals",
+      "B. Negatively birefringent, needle-shaped monosodium urate (MSU) crystals",
+      "C. Amorphous calcium pyrophosphate deposition sheets",
+      "D. Numerous Gram-negative intracellular diplococci",
+      "E. Abundant extracellular cholesterol crystals"
+    ],
+    "answer": "B. Negatively birefringent, needle-shaped monosodium urate [MSU] crystals",
+    "explanation": "The clinical scenario describes an acute attack of gouty arthritis (podagra) involving the first MTP joint, a condition accelerated by diuretic-induced hyperuricemia. The gold-standard, definitive diagnosis requires performing an arthrocentesis and examining the synovial fluid under polarized light microscopy, which characteristically demonstrates needle-shaped monosodium urate (MSU) crystals that exhibit strong negative birefringence (appearing yellow when aligned parallel to the slow axis of the compensator)."
+  },
+  {
+    "question": "A 34-year-old woman presents with a 6-month history of severe fatigue, generalized arthralgia, and an erythematous rash across her cheeks and nasal bridge that flares significantly after sun exposure (photosensitivity). She also reports a history of recurrent, painless oral ulcers. Laboratory investigations demonstrate a profound leukopenia, a strongly positive anti-nuclear antibody (ANA) titer of 1:640, and high titers of anti-double-stranded DNA (anti-dsDNA) antibodies.",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Systemic Sclerosis",
+      "B. Systemic Lupus Erythematosus (SLE)",
+      "C. Sjögren's Syndrome",
+      "D. Mixed Connective Tissue Disease",
+      "E. Dermatomyositis"
+    ],
+    "answer": "B. Systemic Lupus Erythematosus (SLE)",
+    "explanation": "This patient meets multiple clinical and immunologic criteria under the EULAR/ACR framework for Systemic Lupus Erythematosus (SLE), including a malar rash, photosensitivity, non-erosive arthralgia, leukopenia, oral ulcers, and a positive ANA. The presence of anti-double-stranded DNA (anti-dsDNA) antibodies is highly specific for SLE and correlates strongly with disease activity and the risk of developing lupus nephritis."
+  },
+  {
+    "question": "A 23-year-old male presents with a 9-month history of a dull, aching lower back pain and stiffness that is most severe in the early morning hours upon waking and improves substantially with physical exercise, but worsens during periods of rest. On examination, he has a significantly reduced lumbar flexion range (modified Schober's test). A pelvic X-ray demonstrates bilateral sacroiliitis with subchondral erosions and sclerosis.",
+    "questionEnd": "Which genetic marker is most heavily associated with this condition?",
+    "options": [
+      "A. HLA-DR4",
+      "B. HLA-B27",
+      "C. HLA-DR3",
+      "D. HLA-B51",
+      "E. HLA-Cw6"
+    ],
+    "answer": "B. HLA-B27",
+    "explanation": "The clinical description identifies Ankylosing Spondylitis (AS), a chronic inflammatory axial spondyloarthropathy that characteristically affects young males, presenting with inflammatory back pain (worse with rest, better with movement) and radiographic evidence of bilateral sacroiliitis. AS carries a profound genetic association, with over 90% of affected Caucasian individuals carrying the HLA-B27 histocompatibility antigen."
+  },
+  {
+    "question": "A 72-year-old woman presents to her general practitioner with a 2-week history of severe, throbbing unilateral headache localized to her right temporal region, accompanied by intense pain in her jaw when chewing hard food (jaw claudication). She also notes generalized aching and morning stiffness across her shoulders and pelvic girdle. On examination, her right temporal artery is prominent, pulseless, and tender to palpation.",
+    "questionEnd": "What is the immediate management priority to avoid irreversible visual loss?",
+    "options": [
+      "A. Arrange for an urgent outpatient temporal artery biopsy within 14 days",
+      "B. Initiate immediate high-dose systemic corticosteroid therapy (e.g., oral Prednisolone 40-60 mg daily) before scheduling diagnostic workup",
+      "C. Schedule an urgent contrast-enhanced MRI of the brain and orbits",
+      "D. Prescribe high-dose oral Ibuprofen and arrange for an ophthalmology follow-up",
+      "E. Initiate immediate low-molecular-weight heparin injections"
+    ],
+    "answer": "B. Initiate immediate high-dose systemic corticosteroid therapy (e.g., oral Prednisolone 40-60 mg daily) before scheduling diagnostic workup",
+    "explanation": "This patient presents with classic features of Giant Cell Arteritis (GCA), also known as temporal arteritis, which is strongly associated with Polymyalgia Rheumatica (PMR). GCA is a medical emergency because granulomatous inflammation of the ophthalmic artery branches can cause acute ischemic optic neuropathy, leading to permanent, irreversible blindness. If GCA is clinically suspected, high-dose systemic corticosteroids must be started immediately to protect vision, before awaiting diagnostic biopsy results."
+  },
+  {
+    "question": "A 68-year-old woman is evaluated in the rheumatology clinic after sustaining a low-impact mechanical wrist fracture. A Dual-energy X-ray Absorptiometry (DEXA) scan reveals a bone mineral density T-score of -2.8 at the femoral neck. Routine laboratory investigations reveal completely normal serum calcium, phosphate, and parathyroid hormone (PTH) levels, but her 25-hydroxyvitamin D level is low at 35 nmol/L.",
+    "questionEnd": "Which of the following is the most appropriate first-line pharmacological strategy to reduce her future vertebral and non-vertebral fracture risk?",
+    "options": [
+      "A. Intravenous Teriparatide (recombinant PTH) daily monotherapy",
+      "B. Oral Alendronate once weekly, paired with calcium and Vitamin D3 supplementation",
+      "C. Calcitonin nasal spray daily as needed",
+      "D. Continuous high-dose oral Prednisolone daily",
+      "E. Hormone Replacement Therapy (HRT) with high-dose conjugated estrogens alone"
+    ],
+    "answer": "B. Oral Alendronate once weekly, paired with calcium and Vitamin D3 supplementation",
+    "explanation": "A T-score of -2.5 or lower defines osteoporosis. For the vast majority of patients with postmenopausal osteoporosis, oral nitrogen-containing bisphosphonates such as Alendronate are the first-line therapeutic agents of choice. Because this patient also presents with a suboptimal Vitamin D level (35 nmol/L), co-prescribing daily calcium and Vitamin D3 (Cholecalciferol) supplementation is mandatory to optimize bone mineralization."
+  },
+  {
+    "question": "A 48-year-old woman presents with a 1-year history of thickening and tightening of the skin over her fingers, hands, and face, which has made it difficult for her to fully close her fists. She also notes that her fingers turn stark white, then blue, and finally red upon exposure to cold temperatures. On physical examination, she has prominent telangiectasias on her face and multiple small calcific nodules over her elbows.",
+    "questionEnd": "What autoantibody is most specific for this limited phenotypic variation of Systemic Sclerosis?",
+    "options": [
+      "A. Anti-Scl-70 (anti-topoisomerase I) antibody",
+      "B. Anti-centromere antibody",
+      "C. Anti-Jo-1 antibody",
+      "D. Anti-Smooth Muscle Antibody (ASMA)",
+      "E. Anti-dsDNA antibody"
+    ],
+    "answer": "B. Anti-centromere antibody",
+    "explanation": "The clinical presentation describes limited cutaneous Systemic Sclerosis, historically known as CREST syndrome (Calcinosis, Raynaud's phenomenon, Esophageal dysmotility, Sclerodactyly, Telangiectasia). Skin thickening is restricted to areas distal to the elbows and knees, plus the face. This specific phenotypic variant is highly associated with anti-centromere antibodies, whereas anti-Scl-70 is specific for diffuse cutaneous systemic sclerosis."
+  },
+  {
+    "question": "A 42-year-old woman is evaluated for a 4-month history of progressive, symmetric proximal muscle weakness. She reports difficulty climbing stairs, rising from a low chair, and lifting her arms above her head to brush her hair. She has no sensory deficits. On physical examination, she has a violaceous rash around her eyelids (heliotrope rash) and flat-topped purple papules over her metacarpophalangeal and interphalangeal joints (Gottron's papules).",
+    "questionEnd": "What biochemical marker and matching muscle autoantibody are most specific for confirming this inflammatory myopathy?",
+    "options": [
+      "A. Suppressed thyroid stimulating hormone; anti-CCP antibody",
+      "B. Elevated serum creatine kinase (CK); positive anti-Jo-1 (or anti-Mi-2) antibody",
+      "C. Elevated alkaline phosphatase; anti-nuclear antibody",
+      "D. Depleted serum ferritin store; anti-centromere antibody",
+      "E. Elevated serum lactate dehydrogenase alone; anti-SSA antibody"
+    ],
+    "answer": "B. Elevated serum creatine kinase (CK); positive anti-Jo-1 (or anti-Mi-2) antibody",
+    "explanation": "This patient presents with classic clinical landmarks of Dermatomyositis, an inflammatory myopathy characterized by symmetric proximal muscle weakness paired with pathognomonic cutaneous findings including a heliotrope rash and Gottron's papules. Active muscle architecture damage releases intracellular enzymes, causing a marked elevation in serum creatine kinase (CK). Diagnostic confirmation is supported by myositis-specific autoantibodies such as anti-Jo-1 or anti-Mi-2."
+  },
+  {
+    "question": "A 60-year-old man presents with chronic pain and deformity in his right knee and left hip that has progressively worsened over the last 5 years. He describes the pain as a deep ache that is exacerbated by weight-bearing activity and walking, and is significantly relieved by rest. He experiences mild morning stiffness that resolves within 15 minutes of waking up. Physical examination reveals bony expansion of the right knee and coarse crepitus on passive movement.",
+    "questionEnd": "What is the primary underlying pathophysiology of this condition?",
+    "options": [
+      "A. Autoimmune-mediated systemic pannus invasion leading to marginal bone erosions",
+      "B. Mechanical wear and biochemical degradation of articular cartilage with secondary subchondral bone remodeling",
+      "C. Intratubular precipitation of calcium oxalate crystals within the joint space",
+      "D. Hematogenous colonization of the synovial membrane by Gram-positive cocci",
+      "E. Granulomatous necrotizing vasculitis of the epiphyseal nutrient arteries"
+    ],
+    "answer": "B. Mechanical wear and biochemical degradation of articular cartilage with secondary subchondral bone remodeling",
+    "explanation": "This patient’s clinical presentation (mechanical pain worse with activity, minimal morning stiffness, and coarse crepitus) is diagnostic of Osteoarthritis (OA). OA is a degenerative joint disease driven by mechanical stress and chondrocyte biochemical dysfunction, resulting in the progressive loss of articular cartilage and secondary bone changes. This contrasts with Rheumatoid Arthritis, which is a primary autoimmune targeting of the synovium."
+  },
+  {
+    "question": "A 28-year-old male presents with a sudden onset of painful swelling in his left knee and right ankle, accompanied by an intensely painful, burning sensation on urination (dysuria) and bilateral conjunctival injection. He notes having a severe bout of watery traveler's diarrhea 3 weeks ago following a trip abroad. On examination, he has a large effusion in his left knee.",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Disseminated gonococcal septic arthritis",
+      "B. Reactive Arthritis (historically Reiter's syndrome)",
+      "C. Acute polyarticular gouty tophi crisis",
+      "D. Psoriatic enteropathic arthritis",
+      "E. Palindromic rheumatism"
+    ],
+    "answer": "B. Reactive Arthritis (historically Reiter's syndrome)",
+    "explanation": "Reactive arthritis is an aseptic, asymmetric inflammatory oligoarthritis that develops 1–4 weeks after a gastrointestinal infection (caused by Salmonella, Shigella, Campylobacter, or Yersinia) or a genitourinary infection (classically Chlamydia trachomatis). It is characterized by the classic triad of arthritis, urethritis, and conjunctivitis. Joint fluid analysis reveals sterile inflammatory fluid with no bacterial growth."
+  },
+  {
+    "question": "A 68-year-old woman presents with severe pain, swelling, and redness in her left knee that began 24 hours ago. She has a history of chronic hypertension and osteoarthritis. Joint aspiration is performed to rule out septic arthritis. Polarized light microscopy of the synovial fluid reveals multiple weakly positive birefringent, rhomboid-shaped crystals located within neutrophils.",
+    "questionEnd": "What is the specific crystalline composition responsible for this condition?",
+    "options": [
+      "A. Monosodium urate",
+      "B. Calcium pyrophosphate dihydrate (CPPD)",
+      "C. Basic calcium phosphate",
+      "D. Aluminum silicate matrix",
+      "E. Crystalline cystine sheets"
+    ],
+    "answer": "B. Calcium pyrophosphate dihydrate (CPPD)",
+    "explanation": "Finding weakly positive birefringent, rhomboid-shaped crystals within synovial fluid is diagnostic of Calcium Pyrophosphate Deposition (CPPD) disease, historically referred to as pseudogout. When aligned parallel to the compensator axis, these crystals appear blue under polarized light. Pseudogout characteristically targets the large joints, such as the knees and wrists, of older individuals."
+  },
+  {
+    "question": "A 43-year-old male with a 5-year history of severe plaque psoriasis presents with a 4-month history of worsening pain and stiffness in his fingers. On physical examination, there is visible asymmetric swelling of several distal interphalangeal (DIP) joints, along with a diffuse, uniform swelling of his entire right index finger, giving it a \"sausage-like\" appearance.",
+    "questionEnd": "What is the clinical term for this uniform digit swelling, and what underlying diagnosis does it support?",
+    "options": [
+      "A. Enthesitis; supporting acute gouty tophi",
+      "B. Dactylitis; supporting Psoriatic Arthritis (PsA)",
+      "C. Pannus; supporting Rheumatoid Arthritis",
+      "D. Podagra; supporting acute calcium pyrophosphate storage",
+      "E. Sclerodactyly; supporting systemic sclerosis"
+    ],
+    "answer": "B. Dactylitis; supporting Psoriatic Arthritis [PsA]",
+    "explanation": "The uniform swelling of an entire digit due to simultaneous inflammation of the small joints, tendons, and surrounding soft tissues is termed dactylitis ('sausage digit'). Dactylitis, asymmetric involvement of the distal interphalangeal (DIP) joints, and classic psoriatic nail changes are highly characteristic features of Psoriatic Arthritis (PsA), a seronegative spondyloarthropathy."
+  },
+  {
+    "question": "A 35-year-old woman with a history of Systemic Lupus Erythematosus (SLE) is admitted to the medical ward following a confirmed segment acute deep vein thrombosis (DVT) in her left calf. This is her second unprovoked DVT in the last three years, and she has also suffered two unexplained consecutive first-trimester miscarriages. Laboratory investigations reveal a prolonged aPTT that does not correct with a mixing study, and a strongly positive IgG anti-cardiolipin antibody titer.",
+    "questionEnd": "What is the diagnosis and the appropriate long-term management strategy?",
+    "options": [
+      "A. Immune Thrombocytopenia; treat with high-dose oral corticosteroids",
+      "B. Antiphospholipid Syndrome (APS); initiate long-term therapeutic anticoagulation (e.g., Warfarin)",
+      "C. Thrombotic Thrombocytopenic Purpura; arrange for immediate plasma exchange",
+      "D. Hereditary Factor V Leiden thrombophilia; treat with low-dose aspirin monotherapy",
+      "E. Disseminated Intravascular Coagulation; infuse fresh frozen plasma every 12 hours"
+    ],
+    "answer": "B. Antiphospholipid Syndrome (APS); initiate long-term therapeutic anticoagulation (e.g., Warfarin)",
+    "explanation": "Antiphospholipid Syndrome (APS) is an autoimmune disorder characterized by recurrent venous or arterial thromboses and/or obstetric complications in the presence of antiphospholipid antibodies (such as anti-cardiolipin, anti-beta-2-glycoprotein I, or lupus anticoagulant). It frequently occurs secondary to SLE. For recurrent DVT prevention in confirmed APS, guidelines mandate long-term anticoagulation with a vitamin K antagonist like Warfarin."
+  },
+  {
+    "question": "A 34-year-old man presents with a 2-week history of severe, cramping abdominal pain, bloody stools, and a burning sensation in his feet (mononeuritis multiplex). He has also noted multiple painful, subcutaneous nodules and purple discoloration (purpura) over his lower limbs. Laboratory results show a marked leukocytosis, a highly elevated ESR, and a negative antineutrophil cytoplasmic antibody (ANCA) panel. Hepatitis B serology returns a positive result for HBsAg.",
+    "questionEnd": "What systemic vascular disease fits this clinical profile?",
+    "options": [
+      "A. Granulomatosis with polyangiitis",
+      "B. Polyarteritis Nodosa (PAN)",
+      "C. Microscopic Polyangiitis",
+      "D. Eosinophilic Granulomatosis with Polyangiitis (Churg-Strauss)",
+      "E. Henoch-Schönlein Purpura"
+    ],
+    "answer": "B. Polyarteritis Nodosa (PAN)",
+    "explanation": "Polyarteritis Nodosa (PAN) is a necrotizing vasculitis that characteristically targets medium-sized muscular arteries, leading to microaneurysms, ischemia, and infarction of the skin, peripheral nerves (causing mononeuritis multiplex), and the gastrointestinal tract, while characteristically sparing the pulmonary vasculature. PAN is strongly associated with active Hepatitis B infection (HBsAg positive) and is classically ANCA-negative."
+  },
+  {
+    "question": "A 40-year-old woman with a long history of systemic sclerosis presents to the emergency department with a severe, global headache, blurred vision, and nausea. On physical examination, her blood pressure is exceptionally high at 220/120 mmHg. Laboratory investigations demonstrate an acute, severe rise in serum creatinine from a baseline of 70 mcmol/L to 245 mcmol/L. A peripheral blood film reveals a high concentration of fragmented red blood cells (schistocytes), confirming a microangiopathic hemolytic anemia.",
+    "questionEnd": "What is this life-threatening complication called, and what is the first-line medication class required immediately?",
+    "options": [
+      "A. Lupus nephritis crisis; high-dose intravenous methylprednisolone pulse",
+      "B. Scleroderma Renal Crisis (SRC); an Angiotensin-Converting Enzyme (ACE) Inhibitor (e.g., Captopril)",
+      "C. Malignant pheochromocytoma surge; intravenous phentolamine push",
+      "D. Acute ischemic tubular necrosis; rapid volume expansion with normal saline",
+      "E. Thrombotic Thrombocytopenic Purpura; emergency plasma exchange"
+    ],
+    "answer": "B. Scleroderma Renal Crisis (SRC); an Angiotensin-Converting Enzyme (ACE) Inhibitor (e.g., Captopril)",
+    "explanation": "Scleroderma Renal Crisis is a life-threatening complication of systemic sclerosis (particularly the diffuse subtype), driven by severe renal artery vasospasm and hyper-activation of the renin-angiotensin-aldosterone system (RAAS). This results in malignant hypertension, acute renal failure, and microangiopathic hemolytic anemia. ACE inhibitors (classically short-acting Captopril, titrated rapidly) are life-saving first-line agents that reverse renal vasoconstriction."
+  },
+  {
+    "question": "A 35-year-old man presents with a 3-month history of progressive nasal crusting, recurrent epistaxis, a purulent nasal discharge, and a chronic cough product of blood-tinged sputum. On examination, there is a visible indentation of his nasal bridge (\"saddle-nose\" deformity). Laboratory testing reveals an acute deterioration in renal function with a creatinine of 190 mcmol/L. Urinalysis demonstrates 2+ protein and multiple dysmorphic red blood cells on microscopy.",
+    "questionEnd": "Which autoantibody is most specific for confirming this granulomatous condition?",
+    "options": [
+      "A. Anti-Glomerular Basement Membrane (anti-GBM) antibody",
+      "B. Cytoplasmic antineutrophil cytoplasmic antibody (c-ANCA / anti-PR3)",
+      "C. Perinuclear antineutrophil cytoplasmic antibody (p-ANCA / anti-MPO)",
+      "D. Anti-dsDNA antibody",
+      "E. Anti-Jo-1 antibody"
+    ],
+    "answer": "B. Cytoplasmic antineutrophil cytoplasmic antibody (c-ANCA / anti-PR3)",
+    "explanation": "This patient presents with Granulomatosis with Polyangiitis (GPA, formerly Wegener's), a necrotizing granulomatous small-vessel vasculitis characterized by a classic triad of upper respiratory tract involvement (sinusitis, saddle-nose deformity), lower respiratory tract involvement (hemoptysis), and renal involvement (crescentic necrotizing glomerulonephritis). GPA is strongly associated with a positive c-ANCA target directed specifically against proteinase 3 (anti-PR3) enzymes."
+  },
+  {
+    "question": "A 68-year-old man presents with a 6-month history of deep, aching pain in his right femur and pelvis that is constant and worsens at night. He has also noted a progressive loss of hearing in his right ear and an increase in his hat size. On examination, the right thigh is warm to the touch and slightly bowed anteriorly. Laboratory investigations reveal a markedly elevated serum alkaline phosphatase (ALP) level of 680 U/L with completely normal serum calcium, phosphate, and parathyroid hormone (PTH) levels.",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Osteomalacia secondary to severe Vitamin D deficiency",
+      "B. Primary hyperparathyroidism",
+      "C. Paget's disease of bone (osteitis deformans)",
+      "D. Metastatic osteoblastic prostate cancer",
+      "E. Osteoporosis major"
+    ],
+    "answer": "C. Paget's disease of bone (osteitis deformans)",
+    "explanation": "Paget's disease of bone is a localized disorder of bone remodeling characterized by excessive, disorganized osteoclastic resorption followed by compensatory, chaotic osteoblastic bone formation. This leads to bone enlargement, structural weakness, and neurological compression (such as sensorineural deafness due to skull overgrowth). The classic biochemical profile is a profoundly elevated isolated serum alkaline phosphatase (ALP) reflecting high bone turnover, with completely normal serum calcium and phosphate levels."
+  },
+  {
+    "question": "A 26-year-old woman is reviewed in the rheumatology clinic for evaluation of a mild, non-erosive arthralgia in her wrists. She has a history of a transient malar rash 1 year ago. Laboratory testing reveals a positive ANA titer of 1:320, but her anti-dsDNA and anti-SM antibody screens are entirely negative.",
+    "questionEnd": "To help risk-stratify her long-term profile and support an ongoing baseline treatment plan, which medication should be initiated as the foundational agent for all SLE patients?",
+    "options": [
+      "A. High-dose oral Cyclophosphamide",
+      "B. Hydroxychloroquine",
+      "C. Subcutaneous Etanercept (TNF inhibitor)",
+      "D. High-dose Azathioprine monotherapy",
+      "E. Continuous oral Leflunomide"
+    ],
+    "answer": "B. Hydroxychloroquine",
+    "explanation": "Hydroxychloroquine (an antimalarial) is the baseline foundational therapy recommended for all patients diagnosed with Systemic Lupus Erythematosus (SLE), unless strictly contraindicated. It has been structurally proven to reduce the frequency and severity of disease flares, decrease the risk of accrual of renal damage, minimize thrombotic complications, and improve overall survival."
+  },
+  {
+    "question": "A 54-year-old male presents with a 2-month history of progressive, severe bilateral shoulder and hip girdle stiffness that is most pronounced in the morning upon waking, lasting over 90 minutes. He reports struggling to get out of bed, dress himself, or reach up to cupboards, but has no objective peripheral joint swelling or focal muscle weakness. His erythrocyte sedimentation rate (ESR) is markedly elevated at 78 mm/hour and C-reactive protein is high.",
+    "questionEnd": "What is the diagnosis, and what is the classic therapeutic response used to support this clinical entity?",
+    "options": [
+      "A. Polymyositis; a slow, partial response to high-dose oral immunosuppressants over 6 months",
+      "B. Polymyalgia Rheumatica (PMR); a rapid, dramatic resolution of symptoms within 48 hours of initiating low-dose oral Prednisolone (15 mg/day)",
+      "C. Fibromyalgia; an immediate complete resolution following an injection of local anesthetic",
+      "D. Inclusion body myositis; a complete cure following a course of intravenous immunoglobulins",
+      "E. Adhesive capsulitis; a slow response to intra-articular hyaluronic acid injections"
+    ],
+    "answer": "B. Polymyalgia Rheumatica (PMR); a rapid, dramatic resolution of symptoms within 48 hours of initiating low-dose oral Prednisolone [15 mg/day]",
+    "explanation": "Polymyalgia Rheumatica (PMR) is an inflammatory condition seen in older adults (>50 years), presenting with severe, symmetric aching and stiffness in the shoulder and pelvic girdles, accompanied by a markedly elevated ESR or CRP. A hallmark diagnostic and therapeutic feature of PMR is its rapid and dramatic response (typically within 24–48 hours) to a low dose of oral corticosteroids (such as Prednisolone 15 mg daily)."
+  },
+  {
+    "question": "A 43-year-old woman is investigated for a 2-year history of widespread, continuous musculoskeletal pain affecting her upper and lower limbs, back, and neck. She reports chronic fatigue, unrefreshing sleep, and a history of irritable bowel syndrome. On physical examination, there is no objective evidence of peripheral joint inflammation, joint deformities, or muscle atrophy, but there is reproducible tenderness upon palpation at multiple specific soft tissue landmarks (\"tender points\"). Extensive laboratory panels including ESR, CRP, rheumatoid factor, and thyroid function tests are entirely normal.",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Early seronegative Rheumatoid Arthritis",
+      "B. Polymyalgia Rheumatica",
+      "C. Fibromyalgia",
+      "D. Chronic Tophaceous Gout",
+      "E. Systemic Lupus Erythematosus occult phase"
+    ],
+    "answer": "C. Fibromyalgia",
+    "explanation": "Fibromyalgia is a chronic central pain amplification syndrome characterized by widespread, diffuse musculoskeletal pain lasting >3 months, accompanied by fatigue, sleep disturbances, and cognitive symptoms. A defining hallmark of fibromyalgia is the complete absence of laboratory or radiographic evidence of systemic inflammation (normal ESR, CRP) or autoantibodies, alongside a physical exam showing generalized tenderness over soft tissue regions without objective synovitis."
+  }
+]
+</script>
+{% endblock %}

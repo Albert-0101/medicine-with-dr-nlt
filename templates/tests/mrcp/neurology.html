@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}MRCP Neurology Test{% endblock %}
+{% block quizHeaderTitle %}MRCP Neurology Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 71-year-old man presents with a 12-month history of progressive gait disturbance and falls. His wife reports that he has become increasingly unsteady and has difficulty initiating walking. He also reports urinary urgency and occasional incontinence. On examination, he has a broad-based gait and reduced step height. There is mild cognitive slowing but no tremor or rigidity. MRI brain shows ventricular enlargement out of proportion to cortical atrophy.",
+    "questionEnd": "What is the most appropriate next step in management?",
+    "options": [
+      "A. Levodopa trial",
+      "B. High-dose corticosteroids",
+      "C. Large-volume lumbar puncture (CSF tap test)",
+      "D. Carotid endarterectomy",
+      "E. Anticholinesterase therapy"
+    ],
+    "answer": "C. Large-volume lumbar puncture (CSF tap test)",
+    "explanation": "This is a classic presentation of normal pressure hydrocephalus (NPH), recognized by the clinical triad of gait disturbance, urinary incontinence, and cognitive impairment (\"wet, wobbly, and wacky\"). A large-volume lumbar puncture (CSF tap test) helps predict which patients will dynamically respond to definitive ventriculoperitoneal shunting."
+  },
+  {
+    "question": "A 30-year-old man presents with recurrent episodes of brief staring spells associated with lip smacking and impaired awareness lasting 1\u20132 minutes. He is completely unaware of the episodes while they are occurring.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Absence seizure",
+      "B. Temporal lobe epilepsy",
+      "C. Generalised tonic-clonic seizure",
+      "D. Psychogenic non-epileptic seizure",
+      "E. Myoclonic epilepsy"
+    ],
+    "answer": "B. Temporal lobe epilepsy",
+    "explanation": "Focal impaired awareness seizures arising from the temporal lobe typically feature focal automatisms (such as lip-smacking, chewing, or hand-fumbling), altered awareness, a brief duration of 1\u20132 minutes, and a period of post-ictal confusion. Generalized absence seizures typically lack complex automatisms and have an immediate return to baseline without post-ictal confusion."
+  },
+  {
+    "question": "A 63-year-old man presents with a sudden severe headache described as \u201cthe worst headache of his life\u201d. He collapses briefly but regains consciousness. On arrival, he is drowsy but orientated. CT head performed within 4 hours of onset is completely normal. There is no focal neurological deficit.",
+    "questionEnd": "What is the most appropriate next investigation?",
+    "options": [
+      "A. MRI brain with contrast",
+      "B. CT angiography of cerebral vessels",
+      "C. Lumbar puncture after 12 hours",
+      "D. Lumbar puncture after 6\u201312 hours for CSF xanthochromia",
+      "E. EEG"
+    ],
+    "answer": "D. Lumbar puncture after 6\u201312 hours for CSF xanthochromia",
+    "explanation": "Suspected subarachnoid haemorrhage (SAH) with a negative initial CT scan mandates a lumbar puncture to evaluate for spectrophotometric xanthochromia. Timing is critical: performing the tap between 6 to 12 hours allows sufficient RBC lysis into bilirubin, preventing a false negative result."
+  },
+  {
+    "question": "A 25-year-old woman presents with recurrent episodes of stroke-like symptoms. She also has sensorineural hearing loss and a history of exercise intolerance. Blood tests show elevated baseline serum lactate levels.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Multiple sclerosis",
+      "B. MELAS syndrome",
+      "C. Wilson\u2019s disease",
+      "D. Myasthenia gravis",
+      "E. Parkinson\u2019s disease"
+    ],
+    "answer": "B. MELAS syndrome",
+    "explanation": "MELAS (Mitochondrial Encephalomyopathy, Lactic Acidosis, and Stroke-like episodes) is a maternally inherited mitochondrial disorder. It classically presents with stroke-like episodes before the age of 40, lactic acidosis, sensorineural deafness, and skeletal muscle exercise intolerance."
+  },
+  {
+    "question": "A 74-year-old woman is admitted with acute confusion and fever. She has a past history of epilepsy. On examination, she is febrile and disorientated. There is no neck stiffness. CSF analysis shows a lymphocytic pleocytosis, raised protein, and a normal glucose ratio. MRI brain shows temporal lobe hyperintensity.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Bacterial meningitis",
+      "B. Herpes simplex encephalitis",
+      "C. Tuberculous meningitis",
+      "D. Autoimmune encephalitis",
+      "E. Brain tumour"
+    ],
+    "answer": "B. Herpes simplex encephalitis",
+    "explanation": "Herpes simplex virus (HSV-1) encephalitis has a unique tropism for the temporal and inferior frontal lobes. It characteristically presents with a viral CSF picture (lymphocytes, high protein, normal glucose) paired with fever, behavioral changes/confusion, and temporal hyperintensity on T2/FLAIR neuroimaging."
+  },
+  {
+    "question": "A 58-year-old man presents with sudden onset severe headache described as \u201cthe worst headache of my life\u201d. He vomits shortly after symptom onset. A CT head performed six hours after symptom onset is normal.",
+    "questionEnd": "What is the most appropriate next investigation?",
+    "options": [
+      "A. MRI brain",
+      "B. Carotid Doppler ultrasound",
+      "C. Lumbar puncture",
+      "D. Electroencephalography",
+      "E. Temporal artery biopsy"
+    ],
+    "answer": "C. Lumbar puncture",
+    "explanation": "This is a presentation of a thunderclap headache. Even with a normal non-contrast CT scan within 6 hours, subarachnoid haemorrhage cannot be entirely ruled out without a lumbar puncture to confirm the absence of blood breakdown products."
+  },
+  {
+    "question": "A 70-year-old man presents with a resting tremor in his right hand, rigidity, and progressive slowness of movement. His wife reports that he has difficulty initiating walking and demonstrates a reduced facial expression.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Essential tremor",
+      "B. Parkinson\u2019s disease",
+      "C. Huntington\u2019s disease",
+      "D. Wilson\u2019s disease",
+      "E. Cerebellar disease"
+    ],
+    "answer": "B. Parkinson\u2019s disease",
+    "explanation": "The presence of asymmetric motor features comprising bradykinesia (slowness of movement), a 4\u20136 Hz resting tremor, and lead-pipe or cogwheel rigidity forms the diagnostic foundation for idiopathic Parkinson\u2019s disease."
+  },
+  {
+    "question": "A 35-year-old woman presents with fluctuating diplopia and drooping of both eyelids. Symptoms worsen toward the end of the day and improve after rest. Examination demonstrates bilateral ptosis that becomes more pronounced after sustained upward gaze. Limb power is normal.",
+    "questionEnd": "What is the most appropriate initial investigation?",
+    "options": [
+      "A. Serum acetylcholine receptor antibodies",
+      "B. CT head",
+      "C. Lumbar puncture",
+      "D. Nerve biopsy",
+      "E. Serum creatine kinase"
+    ],
+    "answer": "A. Serum acetylcholine receptor antibodies",
+    "explanation": "Fluctuating, fatigable ocular symptoms suggest myasthenia gravis, a disorder of the neuromuscular junction. Testing for serum acetylcholine receptor (AChR) autoantibodies is highly specific and is the standard initial step in diagnosis."
+  },
+  {
+    "question": "A 61-year-old man presents with progressive weakness of both hands over 18 months. Examination demonstrates wasting of the small muscles of the hands, widespread fasciculations and brisk reflexes throughout. Sensation is preserved.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Cervical spondylotic myelopathy",
+      "B. Chronic inflammatory demyelinating polyneuropathy",
+      "C. Motor neurone disease",
+      "D. Myasthenia gravis",
+      "E. Multiple sclerosis"
+    ],
+    "answer": "C. Motor neurone disease",
+    "explanation": "Motor neurone disease is characterised by combined upper and lower motor neurone signs: fasciculations, muscle wasting, hyperreflexia, and preserved sensation. The coexistence of UMN and LMN features is highly characteristic."
+  },
+  {
+    "question": "A 50-year-old woman presents with sudden onset right-sided facial weakness. She is unable to raise her right eyebrow or close her right eye. There is no limb weakness or speech disturbance.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Stroke",
+      "B. Bell\u2019s palsy",
+      "C. Multiple sclerosis",
+      "D. Acoustic neuroma",
+      "E. Myasthenia gravis"
+    ],
+    "answer": "B. Bell\u2019s palsy",
+    "explanation": "An isolated lower motor neurone (LMN) lesion of the facial nerve (Bell's palsy) causes flaccid weakness of all muscles of facial expression on the ipsilateral side, including the forehead. Upper motor neurone lesions (like an acute ischemic stroke) characteristically spare the forehead due to dual-hemispheric cortical innervation."
+  },
+  {
+    "question": "A 54-year-old woman presents with episodes of electric shock-like pain affecting the right side of her face. The attacks last several seconds and are triggered by chewing and brushing her teeth. Neurological examination is entirely normal.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Migraine",
+      "B. Temporal arteritis",
+      "C. Trigeminal neuralgia",
+      "D. Cluster headache",
+      "E. Glossopharyngeal neuralgia"
+    ],
+    "answer": "C. Trigeminal neuralgia",
+    "explanation": "Trigeminal neuralgia is defined by brief, paroxysmal, severe lancinating pain restricted to the distribution of the trigeminal nerve, brought on by non-painful mechanical triggers (such as eating or touch). Carbamazepine is the established first-line medical treatment."
+  },
+  {
+    "question": "A 60-year-old man presents with morning headaches, vomiting, and blurred vision. Examination reveals papilloedema.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Migraine",
+      "B. Raised intracranial pressure",
+      "C. Tension headache",
+      "D. Temporal arteritis",
+      "E. Sinusitis"
+    ],
+    "answer": "B. Raised intracranial pressure",
+    "explanation": "Headaches that are worse in the morning upon waking, exacerbated by maneuvers that increase intrathoracic pressure (coughing, bending over), and associated with vomiting and objective papilloedema are signs of raised intracranial pressure (ICP) that require urgent neuroimaging."
+  },
+  {
+    "question": "A 67-year-old man is brought to the emergency department by his wife because of sudden onset weakness affecting the right side of his body. Earlier that morning he had been well. While eating breakfast, he suddenly dropped a cup from his right hand and developed difficulty speaking. His wife reports that he appeared to understand what was being said but was unable to express himself properly. On examination, he is alert. There is expressive dysphasia and right lower facial weakness. Power is 3/5 in the right upper limb and 4/5 in the right lower limb. Sensation is normal. A non-contrast head CT performed within one hour of arrival shows no evidence of haemorrhage. The onset of symptoms was 90 minutes before presentation.",
+    "questionEnd": "What is the most appropriate immediate management?",
+    "options": [
+      "A. Aspirin 300 mg orally",
+      "B. Intravenous unfractionated heparin",
+      "C. Intravenous thrombolysis after assessment of eligibility",
+      "D. Immediate carotid endarterectomy",
+      "E. Observation and repeat CT scan after 24 hours"
+    ],
+    "answer": "C. Intravenous thrombolysis after assessment of eligibility",
+    "explanation": "This patient is presenting with a hyperacute ischemic stroke within the 4.5-hour intravenous thrombolysis window. Once an intracranial hemorrhage is ruled out on the non-contrast head CT, the immediate management is to screen for contraindications and initiate systemic thrombolysis."
+  },
+  {
+    "question": "A 29-year-old woman presents with painful loss of vision in her right eye that has developed over three days. She reports discomfort on eye movement. Examination demonstrates reduced visual acuity and impaired colour vision in the affected eye. There is a relative afferent pupillary defect. MRI of the brain reveals multiple periventricular white matter lesions.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Anterior ischaemic optic neuropathy",
+      "B. Optic neuritis associated with multiple sclerosis",
+      "C. Giant cell arteritis",
+      "D. Pituitary adenoma",
+      "E. Retinal detachment"
+    ],
+    "answer": "B. Optic neuritis associated with multiple sclerosis",
+    "explanation": "Subacute painful monocular vision loss, dyschromatopsia, and a relative afferent pupillary defect (RAPD) describe acute optic neuritis. The visualization of concurrent periventricular white matter demyelinating lesions on MRI confirms dissemination in space and strongly supports a diagnosis of multiple sclerosis."
+  },
+  {
+    "question": "A 65-year-old woman develops transient loss of vision affecting her left eye. The episode lasts approximately 10 minutes before resolving completely. Examination is normal. Carotid Doppler ultrasound demonstrates 80% stenosis of the left internal carotid artery.",
+    "questionEnd": "What is the most appropriate management?",
+    "options": [
+      "A. Observation only",
+      "B. Aspirin alone",
+      "C. Carotid endarterectomy",
+      "D. Oral anticoagulation",
+      "E. Intravenous thrombolysis"
+    ],
+    "answer": "C. Carotid endarterectomy",
+    "explanation": "This patient has experienced amaurosis fugax, which is a transient ischemic attack (TIA) territory equivalent. For patients with a high-grade (>70%) symptomatic carotid artery stenosis, a surgical carotid endarterectomy is indicated early to prevent recurrent, completed ischemic stroke."
+  },
+  {
+    "question": "A 55-year-old man presents with difficulty walking in the dark. Examination reveals loss of vibration and joint position sense in both lower limbs. Romberg\u2019s test is positive.",
+    "questionEnd": "Which pathway is most likely affected?",
+    "options": [
+      "A. Spinothalamic tract",
+      "B. Corticospinal tract",
+      "C. Dorsal columns",
+      "D. Cerebellum",
+      "E. Basal ganglia"
+    ],
+    "answer": "C. Dorsal columns",
+    "explanation": "The dorsal columns (fasciculus gracilis and cuneatus) convey conscious proprioception and vibration sensation. Disruption leads to sensory ataxia, which characteristically worsens when visual cues are removed (such as in the dark or with eyes closed), producing a positive Romberg's test."
+  },
+  {
+    "question": "A 62-year-old man presents with ptosis, miosis, and anhidrosis on the right side of his face. He has a history of chronic smoking and severe right shoulder pain.",
+    "questionEnd": "What is the most likely underlying cause?",
+    "options": [
+      "A. Carotid artery dissection",
+      "B. Brainstem stroke",
+      "C. Pancoast tumour",
+      "D. Multiple sclerosis",
+      "E. Myasthenia gravis"
+    ],
+    "answer": "C. Pancoast tumour",
+    "explanation": "This patient presents with Horner\u2019s syndrome (ptosis, miosis, and anhidrosis) secondary to involvement of the sympathetic chain. In a heavy smoker presenting with ipsilateral shoulder pain, this indicates a Pancoast tumour (superior sulcus tumor at the lung apex) invading the stellate ganglion."
+  },
+  {
+    "question": "A 61-year-old man presents with severe occipital headache, diplopia, and unsteady gait. On examination, there is dysmetria on finger\u2013nose testing and horizontal nystagmus. CT head is normal. MRI brain shows a lesion in the posterior fossa compressing the cerebellum.",
+    "questionEnd": "What is the most appropriate next step in management?",
+    "options": [
+      "A. Oral steroids and discharge",
+      "B. Urgent neurosurgical referral",
+      "C. Physiotherapy only",
+      "D. Antiepileptic therapy",
+      "E. Observation and repeat MRI in 6 months"
+    ],
+    "answer": "B. Urgent neurosurgical referral",
+    "explanation": "A space-occupying mass in the posterior fossa presenting with cerebellar signs dictates urgent neurosurgical evaluation. These lesions run a high risk of causing direct brainstem compression or acute hydrocephalus via compression of the fourth ventricle."
+  },
+  {
+    "question": "A 42-year-old man presents with progressive weakness affecting both legs over five days. Two weeks earlier he had experienced a diarrhoeal illness. Examination demonstrates symmetrical weakness of the lower limbs, absent ankle jerks, and reduced knee reflexes. Sensation is mildly impaired distally.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Myasthenia gravis",
+      "B. Multiple sclerosis",
+      "C. Guillain\u2013Barr\u2019e syndrome",
+      "D. Motor neurone disease",
+      "E. Lambert\u2013Eaton syndrome"
+    ],
+    "answer": "C. Guillain\u2013Barr\u2019e syndrome",
+    "explanation": "Guillain\u2013Barr\u2019e syndrome presents as an acute, ascending, symmetrical polyradiculoneuropathy characterized by flaccid muscle weakness and areflexia/hyporeflexia. It often follows an infectious trigger, classic examples being an upper respiratory infection or a gastrointestinal illness caused by Campylobacter jejuni."
+  },
+  {
+    "question": "A 45-year-old man presents with rapidly progressive dementia, myoclonus, and ataxia over several months.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Alzheimer\u2019s disease",
+      "B. Vascular dementia",
+      "C. Creutzfeldt\u2013Jakob disease",
+      "D. Lewy body dementia",
+      "E. Frontotemporal dementia"
+    ],
+    "answer": "C. Creutzfeldt\u2013Jakob disease",
+    "explanation": "Creutzfeldt\u2013Jakob disease (CJD) is a transmissible spongiform encephalopathy (prion disease). It is distinguished from common causes of neurocognitive decline by its exceptionally rapid timeline (dementia over months rather than years), accompanied by characteristic neurological signs like startle myoclonus and ataxia."
+  }
+]
+</script>
+{% endblock %}

@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}MRCP Endocrine and DM Test{% endblock %}
+{% block quizHeaderTitle %}MRCP Endocrine and DM Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 61-year-old man with a history of type 2 diabetes mellitus is reviewed in the outpatient clinic. He was diagnosed 8 years ago and currently takes metformin 1 g twice daily and gliclazide 160 mg twice daily. He demonstrates excellent therapeutic compliance, but his current HbA1c remains elevated at 82 mmol/mol (9.7%). His medical history is highly significant for a myocardial infarction 3 years ago and stable angina. His BMI is 33 kg/m² and his eGFR is stable at 76 mL/min/1.73 m².",
+    "questionEnd": "What is the most appropriate next step to optimize his glycaemic management?",
+    "options": [
+      "A. Switch his gliclazide to repaglinide",
+      "B. Add oral pioglitazone to his regimen",
+      "C. Add an SGLT2 inhibitor",
+      "D. Commence a long-acting basal insulin",
+      "E. Discontinue the sulfonylurea and continue metformin monotherapy"
+    ],
+    "answer": "C. Add an SGLT2 inhibitor",
+    "explanation": "Current international and NICE guidelines dictate that for patients with type 2 diabetes who have established atherosclerotic cardiovascular disease (such as a previous MI or stable angina), an SGLT2 inhibitor with proven cardiovascular benefit (e.g., empagliflozin or canagliflozin) should be introduced early. This recommendation stands independent of the patient's baseline HbA1c due to the cardioprotective and renal benefits of these drugs. Pioglitazone is avoided here due to fluid retention and heart failure risks in ischemic heart disease."
+  },
+  {
+    "question": "A 70-year-old woman experiences severe perioral numbness, paresthesia in her fingertips, and painful muscle cramps 48 hours following a total thyroidectomy for a multinodular goitre. On examination, tapping gently over her facial nerve anterior to the ear causes involuntary twitching of her ipsilateral facial muscles.",
+    "questionEnd": "What is the most likely biochemical abnormality present in this patient?",
+    "options": [
+      "A. Hypercalcaemia",
+      "B. Hypocalcaemia",
+      "C. Hyperkalaemia",
+      "D. Hypokalaemia",
+      "E. Hypermagnesaemia"
+    ],
+    "answer": "B. Hypocalcaemia",
+    "explanation": "Post-thyroidectomy hypocalcaemia is a well-recognized acute complication caused by devascularization, tissue stun, or accidental surgical removal of the delicate parathyroid glands. Hypocalcaemia increases neuromuscular irritability, leading to circumoral tingling, tetany, muscle cramps, and classic clinical signs: Chvostek's sign (facial twitching on tapping the facial nerve) and Trousseau's sign (carpopedal spasm induced by blood pressure cuff inflation)."
+  },
+  {
+    "question": "A 59-year-old woman is found to have asymptomatic hypercalcaemia on a routine biochemical screen, with her corrected serum calcium measured at 3.1 mmol/L. Follow-up investigations reveal a suppressed serum parathyroid hormone (PTH) level. She has a 20-pack-year smoking history and reports an unintended 8 kg weight loss and a chronic dry cough over the past 4 months. A chest radiograph demonstrates a large, irregular right upper lobe mass.",
+    "questionEnd": "What is the most likely underlying mechanism responsible for her hypercalcaemia?",
+    "options": [
+      "A. Autonomous hypersecretion of native PTH by a parathyroid adenoma",
+      "B. Secretion of parathyroid hormone-related peptide (PTHrP) by the lung tumor",
+      "C. Severe secondary vitamin D deficiency",
+      "D. Osteoblastic skeletal metastases driving localized bone remodeling",
+      "E. Acute-on-chronic oliguric renal failure"
+    ],
+    "answer": "B. Secretion of parathyroid hormone-related peptide (PTHrP) by the lung tumor",
+    "explanation": "Hypercalcaemia in the setting of a suppressed PTH level points directly toward a non-parathyroid pathology, most notably humoral hypercalcaemia of malignancy (HHM). Squamous cell lung carcinomas classically secrete parathyroid hormone-related peptide (PTHrP). PTHrP mimics the physiological actions of native PTH by binding to the shared PTH-1 receptor in the kidneys and bones, increasing calcium reabsorption and osteoclast activity while the elevated serum calcium feedback-suppresses the native parathyroid glands."
+  },
+  {
+    "question": "A 30-year-old woman presents with persistent polyuria and profound polydipsia, noting a measured daily urine output of 6 liters. Her serum biochemistry reveals a sodium level of 150 mmol/L. She undergoes a structured water deprivation test, during which her urine remains inappropriately dilute. Following the administration of exogenous desmopressin (DDAVP), her urine osmolality increases significantly.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Nephrogenic diabetes insipidus",
+      "B. Central diabetes insipidus",
+      "C. Psychogenic polydipsia",
+      "D. Syndrome of inappropriate ADH secretion (SIADH)",
+      "E. Uncontrolled diabetes mellitus"
+    ],
+    "answer": "B. Central diabetes insipidus",
+    "explanation": "The diagnostic interpretation of a water deprivation test depends on the subsequent response to exogenous desmopressin. A failure to concentrate urine during fluid restriction confirms diabetes insipidus. A subsequent significant rise in urine osmolality (typically >50%) following exogenous desmopressin demonstrates that the renal collecting ducts are functionally intact but lack endogenous hormone, confirming central diabetes insipidus (ADH deficiency). Nephrogenic DI would show no significant concentration response to desmopressin."
+  },
+  {
+    "question": "A 28-year-old woman presents with persistent amenorrhoea, infertility, and a milky bilateral breast discharge. Her serum prolactin is documented to be markedly elevated. A contrast-enhanced MRI of the pituitary reveals a well-circumscribed 12 mm mass extending out of the sella turcica.",
+    "questionEnd": "What is the most appropriate first-line definitive treatment strategy?",
+    "options": [
+      "A. Transsphenoidal neurosurgical resection",
+      "B. Oral dopamine agonist therapy (e.g., cabergoline)",
+      "C. External beam pituitary radiotherapy",
+      "D. High-dose oral hydrocortisone replacement",
+      "E. High-dose levothyroxine therapy"
+    ],
+    "answer": "B. Oral dopamine agonist therapy (e.g., cabergoline)",
+    "explanation": "Unlike almost all other structural or non-functional pituitary macroadenomas (>10 mm), prolactinomas are managed medically first-line, even when presenting with anatomical mass effects or visual field defects. Dopamine agonists such as cabergoline or bromocriptine activate pituitary D2 receptors, which rapidly inhibits prolactin transcription and dramatically shrinks the physical tumor mass in over 80-90% of cases. Surgery is strictly reserved for drug-resistant tumors or acute neuro-ophthalmic crises (e.g., apoplexy)."
+  },
+  {
+    "question": "A 28-year-old woman presents with an 18-month history of irregular, infrequent periods, clinical hirsutism, and severe facial acne. She is overweight with a body mass index of 31 kg/m². Baseline biochemical investigations demonstrate an elevated LH-to-FSH ratio along with elevated free serum androgens.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Cushing’s syndrome",
+      "B. Polycystic ovary syndrome (PCOS)",
+      "C. Primary hypothyroidism",
+      "D. Prolactinoma",
+      "E. Addison’s disease"
+    ],
+    "answer": "B. Polycystic ovary syndrome (PCOS)",
+    "explanation": "This clinical presentation aligns precisely with the Rotterdam diagnostic criteria for PCOS, which requires two out of three features: oligo/anovulation (manifesting as irregular or infrequent periods), clinical or biochemical hyperandrogenism (hirsutism, severe acne, raised androgens), and polycystic ovaries on ultrasound. A classic supporting biochemical finding is an elevated LH:FSH ratio, often accompanied by metabolic features of weight gain and peripheral insulin resistance."
+  },
+  {
+    "question": "A 55-year-old woman presents to the clinic with progressive fatigue, unexplained weight gain, worsening constipation, and low mood. Physical examination notes an objective bradycardia and generalized dry, coarse skin. Initial laboratory investigations demonstrate: TSH: 0.3 mU/L (Low), Free T4: Low.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Primary hypothyroidism",
+      "B. Secondary hypothyroidism",
+      "C. Subclinical hypothyroidism",
+      "D. Graves’ disease",
+      "E. Post-viral silent thyroiditis"
+    ],
+    "answer": "B. Secondary hypothyroidism",
+    "explanation": "The coexistence of a low circulating free T4 in the presence of a low or inappropriately normal TSH localizes the pathology upstream to the anterior pituitary gland or the hypothalamus, confirming secondary (central) hypothyroidism. In primary thyroid gland failure, an intact pituitary would mount a massive compensatory release of TSH, producing an elevated TSH level. Central lesions require further evaluation with a pituitary MRI and screening of concurrent pituitary hormone axes."
+  },
+  {
+    "question": "A 64-year-old man with a history of type 2 diabetes mellitus is admitted to the acute medical unit with severe community-acquired pneumonia. His outpatient medications include metformin and the SGLT2 inhibitor empagliflozin. On admission, he is febrile, hypotensive, and clinically dehydrated. Initial blood tests show a capillary blood glucose of 18 mmol/L, a serum ketone level of 4.8 mmol/L, and an arterial pH of 7.28. The medical registrar notes that the glucose level is only moderately elevated compared to classic metabolic presentations.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Hyperosmolar hyperglycaemic state (HHS)",
+      "B. Euglycaemic diabetic ketoacidosis (eDKA)",
+      "C. Metformin-induced lactic acidosis",
+      "D. Septic shock with secondary stress hyperglycaemia",
+      "E. Acute pancreatitis-induced hyperglycaemia"
+    ],
+    "answer": "B. Euglycaemic diabetic ketoacidosis (eDKA)",
+    "explanation": "SGLT2 inhibitors (such as empagliflozin) are strongly associated with euglycaemic or near-euglycaemic diabetic ketoacidosis, especially during physiological stressors like an intercurrent infection, fasting, or major surgery. Because these agents promote continuous renal glucose clearance, plasma glucose levels are frequently only mildly to moderately elevated (often <14-19 mmol/L), which can dangerously mask underlying severe ketoacidosis (pH < 7.30, elevated ketones) and delay vital fluid and fixed-rate insulin resuscitation."
+  },
+  {
+    "question": "A 47-year-old woman presents with persistent fatigue, weight loss, and progressive dark hyperpigmentation of her skin that is most pronounced across her palmar creases and buccal mucosa. She reports severe postural dizziness, and her standing blood pressure is documented at 92/60 mmHg. Laboratory investigations confirm low morning serum cortisol alongside a significantly elevated plasma ACTH level.",
+    "questionEnd": "What is the most appropriate next step in her clinical management?",
+    "options": [
+      "A. Initiate low-dose oral hydrocortisone alone as an outpatient",
+      "B. Immediate administration of IV hydrocortisone and aggressive IV fluid resuscitation",
+      "C. Initiate fludrocortisone therapy alone to correct blood pressure parameters",
+      "D. Schedule an outpatient high-dose dexamethasone suppression test",
+      "E. Arrange an urgent CT scan of the adrenal glands before commencing medication"
+    ],
+    "answer": "B. Immediate administration of IV hydrocortisone and aggressive IV fluid resuscitation",
+    "explanation": "This patient has primary adrenal insufficiency (Addison's disease), as evidenced by the high ACTH (causing hyperpigmentation) and low cortisol. Crucially, her severe postural hypotension and low blood pressure signify an impending or active Addisonian crisis. This is a medical emergency with a high risk of fatal vascular collapse. Management must never be delayed for imaging or structural diagnostics; immediate treatment requires high-dose intravenous hydrocortisone (100 mg bolus) and aggressive volume expansion with intravenous 0.9% normal saline."
+  },
+  {
+    "question": "A 52-year-old man presents with episodic palpitations, severe headaches, and sweating. During one such episode in the clinic, his blood pressure escalates to 240/130 mmHg. Between these episodes, his blood pressure completely normalizes. Subsequent biochemical testing demonstrates elevated plasma free metanephrines.",
+    "questionEnd": "Which of the following represents the most appropriate next step in management?",
+    "options": [
+      "A. Initiate a selective beta-blocker alone",
+      "B. Initiate alpha-blockade before any other treatment",
+      "C. Arrange an immediate laparoscopic adrenalectomy",
+      "D. Start an ACE inhibitor to control blood pressure",
+      "E. Initiate a calcium channel blocker as monotherapy"
+    ],
+    "answer": "B. Initiate alpha-blockade before any other treatment",
+    "explanation": "This patient has a biochemically confirmed pheochromocytoma. The absolute gold standard rule of management dictates that alpha-blockade (e.g., phenoxybenzamine or doxazosin) must be firmly established before introducing a beta-blocker. Administering a beta-blocker first, or alone, blocks vasodilatory beta2-receptors, leaving vasoconstrictive alpha1-receptors unopposed during a catecholamine surge, which precipitates an immediate, life-threatening hypertensive crisis."
+  },
+  {
+    "question": "A 45-year-old woman presents to her general practitioner with a six-month history of fatigue, unexpected weight gain, cold intolerance, and worsening constipation. On physical examination, she demonstrates noticeably dry skin, periorbital puffiness, a mild bradycardia, and delayed relaxation of her ankle reflexes. Initial serum biochemistry demonstrates: TSH: 18 mU/L (Normal range: 0.4–4.5 mU/L), Free T4: Low.",
+    "questionEnd": "What is the most likely underlying diagnosis?",
+    "options": [
+      "A. Secondary hypothyroidism",
+      "B. Graves’ disease",
+      "C. Primary hypothyroidism",
+      "D. Subclinical hypothyroidism",
+      "E. Thyroiditis (acute hyperthyroid phase)"
+    ],
+    "answer": "C. Primary hypothyroidism",
+    "explanation": "The combination of a significantly elevated serum TSH paired with a subnormal circulating free T4 level is the biochemical definition of primary hypothyroidism. In iodine-sufficient regions, this is most frequently caused by chronic autoimmune destruction (Hashimoto's thyroiditis). Secondary hypothyroidism would instead feature a low or inappropriately normal TSH in the setting of a low free T4."
+  },
+  {
+    "question": "A 35-year-old man presents with a history of recurrent, episodic headaches, severe palpitations, and drenching sweats. During an active episode witnessed in the outpatient clinic, his blood pressure escalates rapidly to 240/130 mmHg. Further diagnostic workup confirms a significant elevation in 24-hour urinary fractionated catecholamines and metanephrines.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Cushing’s syndrome",
+      "B. Pheochromocytoma",
+      "C. Essential accelerated hypertension",
+      "D. Severe primary hyperthyroidism",
+      "E. Conn’s syndrome"
+    ],
+    "answer": "B. Pheochromocytoma",
+    "explanation": "The classic clinical triad of episodic headaches, diaphoresis (sweating), and tachycardia/palpitations paired with paroxysmal malignant hypertension is highly specific for a pheochromocytoma. This catecholamine-secreting neuroendocrine tumor originates from the chromaffin cells of the adrenal medulla. Diagnosis is established by verifying elevated catecholamine metabolites (metanephrines) in the plasma or urine before performing localized cross-sectional imaging."
+  },
+  {
+    "question": "A 52-year-old man with type 2 diabetes mellitus presents to the diabetic clinic complaining of a persistent, burning, electrical pain affecting both feet that has worsened progressively over several months and is notably severe at night. He reports no localized motor weakness. On physical examination, he has a symmetrical reduction of vibration perception up to the malleoli and absent ankle reflexes bilaterally. Peripheral pulses are strongly palpable. His current HbA1c is 69 mmol/mol (8.5%).",
+    "questionEnd": "Which of the following represents the most appropriate first-line pharmacological agent for his foot symptoms?",
+    "options": [
+      "A. Rapid intensification of glycaemic control alone",
+      "B. Amitriptyline",
+      "C. Oral morphine solution",
+      "D. Carbamazepine",
+      "E. Empirical broad-spectrum foot antibiotics"
+    ],
+    "answer": "B. Amitriptyline",
+    "explanation": "This patient is experiencing painful diabetic peripheral neuropathy. Guidelines dictate that first-line oral monotherapy for neuropathic pain should consist of amitriptyline, duloxetine, gabapentin, or pregabalin. While improving long-term glycaemic control is essential to prevent microvascular progression, it does not provide acute symptomatic relief for established neuropathic pain."
+  },
+  {
+    "question": "A 61-year-old man with a 15-year history of type 2 diabetes mellitus presents to his clinician due to a recent increase in frequent, symptomatic hypoglycaemic episodes. His daily therapeutic regimen includes metformin, gliclazide, and insulin glargine. Routine laboratory surveillance notes that his renal function has progressively declined over the last year, with his current estimated glomerular filtration rate (eGFR) calculated at 32 mL/min/1.73 m².",
+    "questionEnd": "What is the most appropriate next step in his pharmacological management?",
+    "options": [
+      "A. Increase the dose of gliclazide to optimize glycaemic variations",
+      "B. Completely stop all forms of basal insulin",
+      "C. Reduce or stop his sulfonylurea (gliclazide)",
+      "D. Add an SGLT2 inhibitor to lower his insulin requirements",
+      "E. Increase his metformin dose to maximum tolerance"
+    ],
+    "answer": "C. Reduce or stop his sulfonylurea (gliclazide)",
+    "explanation": "Advanced chronic kidney disease significantly elevates a patient's vulnerability to hypoglycaemia due to both a reduction in the renal clearance of circulating insulin and a delayed excretion of active drug metabolites. Sulfonylureas, particularly long-acting agents like gliclazide, accumulate in renal impairment and drive prolonged, severe hypoglycaemic events. Therefore, reducing or discontinuing the sulfonylurea is an absolute priority. Metformin is also restricted or contraindicated at an eGFR <30-45 mL/min/1.73 m²."
+  },
+  {
+    "question": "A 46-year-old man is reviewed in the metabolic clinic for recurrent, distressing episodes of diaphoresis, resting tremor, palpitations, and confusion that occur predominantly in the early morning before breakfast. During an active symptomatic episode, his capillary blood glucose is documented at 2.0 mmol/L. Serum insulin level was high during hypoglycemia and C-peptide level was also high. His neuroglycopenic and autonomic symptoms resolve completely within minutes of administering intravenous glucose.",
+    "questionEnd": "Which of the following is the most likely diagnosis?",
+    "options": [
+      "A. Factitious hypoglycaemia due to surreptitious insulin injection",
+      "B. Insulinoma",
+      "C. Addison’s disease",
+      "D. Hypopituitarism",
+      "E. Reactive post-prandial hypoglycaemia"
+    ],
+    "answer": "B. Insulinoma",
+    "explanation": "This case demonstrates Whipple's Triad: documented spontaneous fasting hypoglycaemia, clinical signs of neuroglycopenia/autonomic surge, and immediate reversal of symptoms with glucose administration. An insulinoma is an endogenous insulin-secreting neuroendocrine tumor of the pancreas. The concurrent elevation of both serum insulin and C-peptide levels during hypoglycemia confirms endogenous hyperinsulinism. Factitious insulin injection would show high insulin levels but characteristically suppressed C-peptide levels."
+  },
+  {
+    "question": "A 62-year-old man presents with progressive weight loss, severe diaphoresis, and fine motor tremors. On physical examination, he is noted to be in tachycardic atrial fibrillation and demonstrates a prominent, smooth, diffusely enlarged, non-tender thyroid gland. Serum biochemistry confirms a suppressed TSH with markedly elevated free T4.",
+    "questionEnd": "Which of the following represents the most appropriate initial management to control his thyroid overactivity?",
+    "options": [
+      "A. Carbimazole",
+      "B. Radioactive iodine-131 ablation therapy",
+      "C. Total thyroidectomy",
+      "D. High-dose oral propranolol as sole monotherapy",
+      "E. Lugol’s iodine solution"
+    ],
+    "answer": "A. Carbimazole",
+    "explanation": "This patient is presenting with thyrotoxicosis secondary to suspected Graves' disease. The standard, first-line management strategy to induce biochemical euthyroidism is the administration of antithyroid drugs, specifically carbimazole. Thionamides act directly within the thyroid to block thyroid peroxidase, inhibiting the iodination of tyrosine residues. Radioiodine ablation or surgical thyroidectomy are definitive secondary steps utilized once medical stabilization is achieved."
+  },
+  {
+    "question": "A 60-year-old man presents to his physician with progressive central obesity, profound proximal muscle weakness that compromises his ability to rise from a toilet, poorly controlled hypertension, and deep purple striae measuring 1.5 cm in width across his abdomen. Laboratory work confirms new-onset diabetes mellitus.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Addison’s disease",
+      "B. Cushing’s syndrome",
+      "C. Primary hypothyroidism",
+      "D. Acromegaly",
+      "E. Pheochromocytoma"
+    ],
+    "answer": "B. Cushing’s syndrome",
+    "explanation": "This presentation displays the classic clinical features of hypercortisolism (Cushing's syndrome). Glucocorticoid excess causes distinct structural and metabolic changes: central adipose tissue redistribution, protein catabolism resulting in skin thinning and wide purple striae, proximal myopathy, mineralocorticoid activity driving systemic hypertension, and induced gluconeogenesis/insulin resistance causing secondary diabetes."
+  },
+  {
+    "question": "A 30-year-old woman presents with weight loss, fine resting tremors, and heat intolerance. She is diagnosed with Graves' disease and is commenced on standard carbimazole therapy. Two weeks later, she presents to the emergency department with a sudden fever, an acute sore throat, and multiple painful mouth ulcers.",
+    "questionEnd": "What is the most appropriate immediate clinical action?",
+    "options": [
+      "A. Reassure the patient and continue carbimazole at the same dose",
+      "B. Increase the carbimazole dose to treat a potential thyroid storm",
+      "C. Stop carbimazole immediately and check a full blood count urgently",
+      "D. Maintain carbimazole and immediately initiate levothyroxine therapy",
+      "E. Prescribe a broad-spectrum oral antibiotic and continue antithyroid therapy"
+    ],
+    "answer": "C. Stop carbimazole immediately and check a full blood count urgently",
+    "explanation": "Agranulocytosis (an absolute neutrophil count <0.5 times 10^9/L) is a rare but life-threatening idiosyncratic complication of antithyroid drugs like carbimazole or propylthiouracil. It classically manifests as an acute fever, sore throat, or oropharyngeal ulceration. Patients must be explicitly warned to stop the medication immediately and present for an urgent full blood count to assess their white cell parameters. Carbimazole must never be restarted if agranulocytosis is verified."
+  },
+  {
+    "question": "A 65-year-old man presents to the clinic with a history of recurrent, painful calcium oxalate renal stones, chronic bone pain, and progressive fatigue. Initial routine laboratory blood screening reveals the following profile: Corrected Serum Calcium: High, Serum Phosphate: Low, Serum Parathyroid Hormone (PTH): High.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Humoral hypercalcaemia of malignancy",
+      "B. Primary hyperparathyroidism",
+      "C. Severe nutritional vitamin D deficiency",
+      "D. Secondary hyperparathyroidism",
+      "E. Autoimmune hypoparathyroidism"
+    ],
+    "answer": "B. Primary hyperparathyroidism",
+    "explanation": "Hypercalcaemia in the presence of an elevated or inappropriately normal parathyroid hormone (PTH) level confirms a diagnosis of primary hyperparathyroidism (most commonly due to a benign solitary parathyroid adenoma). Under normal physiological feedback loops, high serum calcium would completely suppress PTH secretion. Autonomous hypersecretion of PTH drives continuous osteoclast bone resorption and renal calcium retention, classically leading to the syndrome of 'stones, bones, groans, and psychiatric moans.'"
+  },
+  {
+    "question": "A 34-year-old woman presents to the endocrine clinic with a 9-month history of secondary amenorrhoea and spontaneous galactorrhoea. She also notes a recent onset of constant, dull, generalized headaches. Initial laboratory testing confirms that her serum prolactin concentration is significantly elevated (>5000 mU/L).",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Prolactinoma",
+      "B. Polycystic ovary syndrome",
+      "C. Primary hypothyroidism",
+      "D. Cushing’s disease",
+      "E. Addison’s disease"
+    ],
+    "answer": "A. Prolactinoma",
+    "explanation": "A prolactinoma (a prolactin-secreting pituitary adenoma) is the most common secretory pituitary tumor. High levels of circulating prolactin engage receptors on mammary tissue to stimulate milk production (galactorrhoea) while concurrently suppressing hypothalamic GnRH pulsatility, which shuts down LH/FSH secretion and causes amenorrhoea and infertility. Headaches signify anatomical mass effect against the boundaries of the sella turcica."
+  }
+]
+</script>
+{% endblock %}

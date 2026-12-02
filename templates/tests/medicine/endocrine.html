@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}Medicine Endocrine Test{% endblock %}
+{% block quizHeaderTitle %}Medicine Endocrine Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+[
+  {
+    "question": "A 34-year-old woman presents to the emergency department with severe generalized weakness, nausea, vomiting, and vague abdominal pain. On examination, she is hyperpigmented, particularly over her palmar creases and buccal mucosa. Her blood pressure is 85/50 mmHg with a marked postural drop. Laboratory investigations reveal: Sodium 124 mmol/L, Potassium 5.8 mmol/L, and Glucose 3.2 mmol/L.",
+    "questionEnd": "Which of the following is the most urgent next step in management?",
+    "options": [
+      "A. Administer high-dose oral fludrocortisone",
+      "B. Perform an immediate short ACTH stimulation (Synacthen) test",
+      "C. Administer intravenous 100mg Hydrocortisone status and fluid resuscitation with 0.9% Sodium Chloride",
+      "D. Order an urgent CT scan of the adrenal glands",
+      "E. Intravenous infusion of 50% Dextrose alone to correct hypoglycemia"
+    ],
+    "answer": "C. Administer intravenous 100mg Hydrocortisone status and fluid resuscitation with 0.9% Sodium Chloride",
+    "explanation": "This patient is presenting in an acute Addisonian (adrenal) crisis, suggested by hemodynamic instability, hyponatremia, hyperkalemia, hypoglycemia, and characteristic hyperpigmentation. An adrenal crisis is a medical emergency; life-saving treatment with an intravenous bolus of 100mg hydrocortisone and aggressive saline fluid resuscitation must be initiated immediately based on clinical suspicion, without waiting for diagnostic confirmation or biochemical results. Diagnostic testing, such as a Synacthen test, should be deferred until the patient is stabilized."
+  },
+  {
+    "question": "A 42-year-old male with type 1 diabetes mellitus is brought to the resuscitation bay semi-conscious. His breathing is deep and rapid, and there is a distinct sweet, fruity odor to his breath. Laboratory results confirm Diabetic Ketoacidosis (DKA) with a blood glucose of 28 mmol/L, arterial pH of 7.12, and serum ketones of 4.8 mmol/L. An intravenous infusion of 0.9% Sodium Chloride and fixed-rate insulin has been commenced. The patient’s serum potassium level is checked and returns at 3.9 mmol/L.",
+    "questionEnd": "What is the correct protocol regarding potassium management at this stage?",
+    "options": [
+      "A. Hold potassium replacement until the serum potassium drops below 3.5mmol/L",
+      "B. Add 20-30mmol of Potassium Chloride per liter of intravenous fluid resuscitation immediately",
+      "C. Administer an immediate intravenous bolus of 10units of regular insulin without potassium",
+      "D. Infuse potassium at a rapid rate of 40mmol/hour via a peripheral line alone",
+      "E. Hold all insulin therapy immediately until the potassium is corrected to >5.0mmol/L"
+    ],
+    "answer": "B. Add 20-30mmol of Potassium Chloride per liter of intravenous fluid resuscitation immediately",
+    "explanation": "In the management of DKA, insulin therapy drives potassium ions intracellularly, causing serum potassium levels to drop rapidly. UK Joint British Diabetes Societies (JBDS) guidelines mandate that if the initial serum potassium is between 3.5 and 5.5 mmol/L, potassium chloride must be added to the resuscitation fluids immediately (typically 20-30 mmol/L) to prevent life-threatening hypokalemia and cardiac arrhythmias. If potassium is <3.5 mmol/L, senior review is needed, and insulin may be temporarily held."
+  },
+  {
+    "question": "A 53-year-old woman presents to her general practitioner complaining of progressive weight gain, generalized lethargy, cold intolerance, and severe constipation. On physical examination, she has a smooth, non-tender goiter, bradycardia (56 bpm), and delayed relaxation of her deep tendon reflexes. Laboratory results confirm primary hypothyroidism with an elevated TSH and low free T4. Serum anti-thyroid peroxidase (anti-TPO) antibodies are strongly positive.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. De Quervain's (subacute) thyroiditis",
+      "B. Graves' disease",
+      "C. Hashimoto's thyroiditis",
+      "D. Riedel's thyroiditis",
+      "E. Pituitary adenoma"
+    ],
+    "answer": "C. Hashimoto's thyroiditis",
+    "explanation": "Hashimoto's (chronic autoimmune) thyroiditis is the most common cause of primary hypothyroidism in iodine-replete areas. It is characterized by autoimmune destruction of the thyroid gland, typically presenting with a firm, non-tender goiter and high titers of anti-TPO antibodies. De Quervain's thyroiditis presents with a painful, tender thyroid gland following a viral prodrome and causes a transient hyperthyroid phase, while Riedel's thyroiditis features a dense, 'woody' fibrous mass that causes compressive symptoms."
+  },
+  {
+    "question": "A 28-year-old woman at 12 weeks gestation is diagnosed with overt hyperthyroidism secondary to Graves' disease. She requires pharmacological management to achieve euthyroidism.",
+    "questionEnd": "According to stable endocrine and obstetric guidelines, what is the first-line antithyroid drug regimen for this patient during her first trimester?",
+    "options": [
+      "A. High-dose Carbimazole",
+      "B. Propylthiouracil (PTU)",
+      "C. Radioactive Iodine-131 ablation therapy",
+      "D. High-dose Lugol's iodine solution",
+      "E. Immediate subtotal thyroidectomy"
+    ],
+    "answer": "B. Propylthiouracil (PTU)",
+    "explanation": "During the first trimester of pregnancy, Propylthiouracil (PTU) is preferred over Carbimazole or Methimazole because Carbimazole is associated with a higher risk of rare congenital malformations, specifically aplasia cutis and choanal atresia. Once the patient transitions into the second trimester, she is typically switched back to Carbimazole due to the small risk of PTU-induced severe hepatotoxicity. Radioactive iodine is strictly contraindicated throughout pregnancy as it crosses the placenta and permanently destroys the fetal thyroid gland."
+  },
+  {
+    "question": "A 45-year-old man presents with progressive visual disturbances, recurrent headaches, and an increase in his hat and shoe sizes over the past 4 years. On physical examination, he has coarse facial features, mandibular hypertrophy (prognathism), large spade-like hands, and a prominent supraorbital ridge.",
+    "questionEnd": "What is the single most definitive screening test used to confirm the suspected diagnosis?",
+    "options": [
+      "A. Random serum Growth Hormone (GH) measurement",
+      "B. Serum Insulin-like Growth Factor 1 (IGF-1) measurement",
+      "C. Serum Prolactin level",
+      "D. 24-hour urinary free cortisol excretion",
+      "E. Short Synacthen test"
+    ],
+    "answer": "B. Serum Insulin-like Growth Factor 1 (IGF-1) measurement",
+    "explanation": "The clinical signs describe acromegaly, caused by excessive growth hormone secretion (usually from a pituitary adenoma). Growth hormone is secreted in a highly pulsatile fashion, meaning a random GH measurement is often normal or uninterpretable and cannot be used for screening. Serum IGF-1 has a stable half-life reflecting 24-hour GH production, making it the primary screening test of choice. Confirmation is achieved via an oral glucose tolerance test (OGTT), where failure to suppress GH below standard thresholds (<1 mcg/L) confirms acromegaly."
+  },
+  {
+    "question": "A 62-year-old woman is evaluated for osteoporosis after sustaining a low-impact mechanical wrist fracture. Routine laboratory testing yields an incidental finding of hypercalcemia: Adjusted Calcium 2.82 mmol/L (Normal 2.20-2.60 mmol/L), Phosphate 0.71 mmol/L (Normal 0.80-1.40 mmol/L), and an inappropriately elevated parathyroid hormone (PTH) level of 11.4 pmol/L (Normal 1.6-6.9 pmol/L).",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Hypercalcemia of malignancy",
+      "B. Familial hypocalciuric hypercalcemia (FHH)",
+      "C. Primary hyperparathyroidism",
+      "D. Secondary hyperparathyroidism",
+      "E. Vitamin D intoxication"
+    ],
+    "answer": "C. Primary hyperparathyroidism",
+    "explanation": "Primary hyperparathyroidism is characterized by autonomous, excessive secretion of PTH (usually due to a benign solitary parathyroid adenoma), resulting in hypercalcemia, hypophosphatemia, and elevated or inappropriately normal PTH levels. Hypercalcemia of malignancy typically suppresses PTH levels to near zero due to negative feedback. Secondary hyperparathyroidism occurs in response to chronic hypocalcemia (e.g., chronic kidney disease) and features a low or normal serum calcium level with elevated PTH."
+  },
+  {
+    "question": "A 31-year-old woman is investigated for a 9-month history of amenorrhea, galactorrhea, and low libido. A pregnancy test is negative. Her random serum prolactin level is markedly elevated at 4,500 mIU/L (Normal <500 mIU/L). A brain MRI reveals a 6 mm well-demarcated lesion in the anterior pituitary gland, confirming a microprolactinoma.",
+    "questionEnd": "What is the first-line management strategy for this patient?",
+    "options": [
+      "A. Transsphenoidal surgical resection of the microadenoma",
+      "B. External beam pituitary radiotherapy",
+      "C. Medical therapy with a dopamine agonist (e.g., Cabergoline)",
+      "D. High-dose oral glucocorticoid therapy",
+      "E. Conservative watchful waiting with repeat MRI in 3 months"
+    ],
+    "answer": "C. Medical therapy with a dopamine agonist (e.g., Cabergoline)",
+    "explanation": "In contrast to most other functional pituitary tumors, prolactinomas are managed medically first-line rather than surgically. Dopamine agonists, such as Cabergoline or Bromocriptine, act directly on D2 receptors within the lactotroph tumor cells to effectively suppress prolactin secretion, restore normal gonadal function, and shrink the tumor mass in over 80% of cases. Surgery (transsphenoidal resection) is reserved for tumors refractory to maximum medical therapy or those causing acute, progressive visual field compromise due to optic chiasm compression."
+  },
+  {
+    "question": "A 52-year-old male presents with a history of progressive weight gain, central obesity, a rounded \"moon\" face, a prominent dorsocervical fat pad, and wide, purple striae across his abdomen. On examination, he is hypertensive and has significant proximal muscle weakness. A 24-hour urinary free cortisol test is elevated, and a low-dose (1 mg) dexamethasone suppression test fails to suppress cortisol. Next, a high-dose (8 mg) dexamethasone suppression test is performed, resulting in a >50% suppression of serum cortisol levels.",
+    "questionEnd": "What is the specific source of the hypercortisolism?",
+    "options": [
+      "A. Ectopic ACTH-secreting small cell lung carcinoma",
+      "B. Autonomous cortisol-secreting adrenal adenoma",
+      "C. ACTH-secreting pituitary adenoma (Cushing's disease)",
+      "D. Primary adrenal macronodular hyperplasia",
+      "E. Exogenous glucocorticoid administration"
+    ],
+    "answer": "C. ACTH-secreting pituitary adenoma (Cushing's disease)",
+    "explanation": "The diagnostic workup for Cushing's syndrome involves confirming hypercortisolism followed by localization testing. Pituitary tumors causing Cushing's disease retain partial sensitivity to negative feedback loop regulation; therefore, cortisol production is characteristically suppressed by a high-dose (8 mg) dexamethasone suppression test, but not by a low-dose test. Ectopic ACTH tumors and autonomous adrenal tumors do not respond to negative feedback and will show no suppression of cortisol levels during a high-dose dexamethasone test."
+  },
+  {
+    "question": "A 38-year-old male with type 2 diabetes mellitus is reviewed in clinic. Despite optimal lifestyle modifications and compliance with maximum tolerated doses of Metformin, his HbA1c remains elevated at 61 mmol/mol (7.7%). He has a strong family history of premature ischemic heart disease and was recently diagnosed with stable heart failure with reduced ejection fraction (HFrEF).",
+    "questionEnd": "According to modern management algorithms, which class of glucose-lowering medication should be added next?",
+    "options": [
+      "A. A sulfonylurea (e.g., Gliclazide)",
+      "B. A thiazolidinedione (e.g., Pioglitazone)",
+      "C. An SGLT2 inhibitor (e.g., Empagliflozin)",
+      "D. A DPP-4 inhibitor (e.g., Sitagliptin)",
+      "E. Meglitinide analogue (e.g., Repaglinide)"
+    ],
+    "answer": "C. An SGLT2 inhibitor (e.g., Empagliflozin)",
+    "explanation": "For patients with type 2 diabetes and established cardiovascular disease, chronic kidney disease, or heart failure, contemporary guidelines prioritize adding an SGLT2 inhibitor or a GLP-1 receptor agonist with proven cardiovascular benefit, independent of the patient's baseline HbA1c. SGLT2 inhibitors provide a strong osmotic diuretic effect that significantly reduces heart failure hospitalizations and cardiovascular mortality. Thiazolidinediones like pioglitazone cause fluid retention and are strictly contraindicated in patients with heart failure."
+  },
+  {
+    "question": "A 26-year-old male is admitted with a 2-day history of extreme polyuria and polydipsia, consuming over 8 liters of water per day. A supervised water deprivation test is arranged to determine the underlying pathology. Over 8 hours of fluid restriction, the patient’s plasma osmolality rises to 305 mOsm/kg, while his urine osmolality remains inappropriately dilute at 140 mOsm/kg. Following the subcutaneous administration of desmopressin (synthetic ADH), his urine osmolality rises significantly to 620 mOsm/kg.",
+    "questionEnd": "What is the definitive diagnosis?",
+    "options": [
+      "A. Primary polydipsia",
+      "B. Nephrogenic diabetes insipidus",
+      "C. Cranial (central) diabetes insipidus",
+      "D. Syndrome of Inappropriate ADH secretion (SIADH)",
+      "E. Type 1 diabetes mellitus"
+    ],
+    "answer": "C. Cranial (central) diabetes insipidus",
+    "explanation": "Cranial diabetes insipidus is characterized by a deficiency in ADH production from the posterior pituitary. During a water deprivation test, the kidneys are unable to concentrate urine despite rising plasma osmolality. Because the renal tubules retain sensitivity to ADH, administering exogenous desmopressin results in a significant increase (>50%) in urine osmolality. In nephrogenic diabetes insipidus, the kidneys are resistant to ADH, so urine osmolality shows little to no response following desmopressin administration."
+  },
+  {
+    "question": "A 48-year-old woman is reviewed in the endocrine clinic 6 months after completing a course of radioactive iodine (131I) ablation therapy for refractory Graves' disease. She complains of progressive weight gain, dry skin, and profound muscle fatigue. Her laboratory results show: TSH 42.1 mIU/L (Normal 0.4-4.5 mIU/L) and Free T4 6.2 pmol/L (Normal 10.0-22.0 pmol/L).",
+    "questionEnd": "What is the correct interpretation and management choice?",
+    "options": [
+      "A. The therapy failed; she requires a repeat course of radioactive iodine ablation",
+      "B. She has developed transient thyroiditis; recheck labs in 3 months without therapy",
+      "C. She has developed permanent post-ablation primary hypothyroidism; initiate lifelong Levothyroxine replacement therapy",
+      "D. Start immediate antithyroid drug therapy with Carbimazole to block remaining tissue",
+      "E. She has developed secondary pituitary failure; order an urgent brain MRI"
+    ],
+    "answer": "C. She has developed permanent post-ablation primary hypothyroidism; initiate lifelong Levothyroxine replacement therapy",
+    "explanation": "Hypothyroidism is a well-recognized, expected long-term consequence of radioactive iodine ablation for hyperthyroidism, occurring in the majority of patients within the first year of treatment due to progressive fibrotic destruction of the thyroid follicles. Her markedly elevated TSH and low Free T4 confirm primary hypothyroidism, which requires initiating lifelong daily thyroid hormone replacement with Levothyroxine, titrated to normalize the serum TSH level."
+  },
+  {
+    "question": "A 45-year-old woman presents to her general practitioner with severe, sharp anterior neck pain that radiates to her jaw and ears, accompanied by malaise, low-grade fever, and palpitations. On physical examination, her thyroid gland is exquisitely tender and painful to palpation. Her erythrocyte sedimentation rate (ESR) is markedly elevated at 84 mm/hour. Her thyroid function tests show an elevated Free T4 and a suppressed TSH. A technetium thyroid uptake scan reveals a diffuse, near-zero radioactive iodine uptake profile.",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Graves' disease",
+      "B. Acute suppurative bacterial thyroiditis",
+      "C. Subacute granulomatous (De Quervain's) thyroiditis",
+      "D. Fibrous Riedel's thyroiditis",
+      "E. Toxic multinodular goiter"
+    ],
+    "answer": "C. Subacute granulomatous (De Quervain's) thyroiditis",
+    "explanation": "Subacute granulomatous thyroiditis is an inflammatory condition of the thyroid gland, typically triggered by a viral infection. It characteristically presents with a painful, exquisitely tender thyroid gland, systemic symptoms (fever, malaise), and an elevated ESR. The destruction of thyroid follicles releases preformed thyroid hormones into the circulation, causing a transient hyperthyroid phase; however, because the thyroid tissue is actively inflamed and damaged, a radioactive iodine or technetium scan reveals near-zero uptake, which differentiates it from the high uptake seen in Graves' disease or toxic nodules."
+  },
+  {
+    "question": "A 35-year-old male with a history of type 1 diabetes mellitus is found unconscious in bed by his partner at 6:00 AM. A finger-prick capillary blood glucose measurement is performed immediately and reads 1.8 mmol/L. Paramedics arrive and establish intravenous access.",
+    "questionEnd": "What is the first-line emergency management strategy to reverse this life-threatening presentation?",
+    "options": [
+      "A. Administer a subcutaneous injection of 10units of fast-acting insulin",
+      "B. Give 15-20g of fast-acting oral carbohydrates via a syringe into the buccal pouch",
+      "C. Administer an intravenous bolus of 75-100mL of 20% Dextrose (or 150-200mL of 10% Dextrose)",
+      "D. Intravenous infusion of 0.9% Sodium Chloride at a rapid wide-open rate",
+      "E. Intravenous administration of 500mg of Hydrocortisone sodium succinate"
+    ],
+    "answer": "C. Administer an intravenous bolus of 75-100mL of 20% Dextrose (or 150-200mL of 10% Dextrose)",
+    "explanation": "This patient is presenting with severe, unconscious hypoglycemia (1.8 mmol/L), which constitutes a medical emergency. In an unconscious patient with established intravenous access, the first-line treatment is an intravenous bolus of hypertonic dextrose (typically 75-100 mL of 20% dextrose or 150-200 mL of 10% dextrose) to rapidly restore blood glucose and protect the central nervous system. Oral carbohydrates are strictly contraindicated in an unconscious patient due to the high risk of airway aspiration. If IV access cannot be established, a subcutaneous or intramuscular injection of 1 mg of Glucagon should be administered instead."
+  },
+  {
+    "question": "A 43-year-old male presents with recurrent episodes of severe headaches, palpitations, and profuse diaphoresis. On physical examination, his blood pressure is markedly elevated at 210/120 mmHg. An abdominal CT scan reveals a 4cm vascular mass in the right adrenal medulla, highly suggestive of a pheochromocytoma. Surgical resection is planned.",
+    "questionEnd": "Which pharmacological agent must be initiated first to safely prepare the patient for surgery?",
+    "options": [
+      "A. Intravenous Propropanol to control tachycardia",
+      "B. An alpha-adrenergic antagonist (e.g., Phenoxybenzamine or Doxazosin)",
+      "C. A calcium channel blocker (e.g., Amlodipine)",
+      "D. High-dose loop diuretics to reduce circulating intravascular volume",
+      "E. An ACE inhibitor (e.g., Ramipril)"
+    ],
+    "answer": "B. An alpha-adrenergic antagonist (e.g., Phenoxybenzamine or Doxazosin)",
+    "explanation": "In patients with a pheochromocytoma, alpha-blockade must always be established before initiating beta-blockers. Administering a beta-blocker first would block beta-2-mediated vasodilation while leaving alpha-1 receptors unopposed to bind circulating catecholamines. This can cause severe vasoconstriction and a life-threatening hypertensive crisis. Alpha-blockade is typically initiated 10–14 days before surgery to normalize blood pressure and allow for intravascular volume expansion."
+  },
+  {
+    "question": "A 65-year-old male with a history of long-standing type 2 diabetes mellitus presents with a painless, deep ulcer on the plantar surface of his right metatarsal head. On examination, the foot is warm, pedal pulses are strong and palpable, but there is a complete loss of sensation to a 10g monofilament wire across the plantar surface.",
+    "questionEnd": "What is the primary underlying pathophysiological cause of this ulcer configuration?",
+    "options": [
+      "A. Chronic macrovascular lower limb atherosclerotic arterial disease",
+      "B. Diabetic microvascular autonomic and peripheral sensorimotor neuropathy",
+      "C. Acute embolic occlusion of the popliteal artery vascular network",
+      "D. Microscopic cutaneous small-vessel leukocytoclastic vasculitis",
+      "E. Primary superficial venous valvular insufficiency and venous stasis"
+    ],
+    "answer": "B. Diabetic microvascular autonomic and peripheral sensorimotor neuropathy",
+    "explanation": "The presence of a painless plantar ulcer at a pressure-bearing site (the metatarsal head) combined with strong pedal pulses and loss of monofilament sensation indicates a neuropathic diabetic foot ulcer. Chronic hyperglycemia leads to microvascular damage that causes peripheral sensorimotor neuropathy, which deprives the patient of protective pain sensation and leaves them vulnerable to repetitive mechanical trauma. Autonomic neuropathy also reduces sweating, leading to dry, cracked skin that easily breaks down into ulcers."
+  },
+  {
+    "question": "A 29-year-old woman presents to the clinic with an incidental finding of an asymptomatic 1.5cm firm nodule within the right lobe of her thyroid gland. Her serum TSH is normal (1.8 mIU/L). A thyroid ultrasound confirms a solid, hypoechoic nodule with irregular margins and microcalcifications.",
+    "questionEnd": "According to clinical guidelines, what is the most appropriate next step in the diagnostic workup?",
+    "options": [
+      "A. Arrange immediate radioactive iodine ablation of the thyroid gland",
+      "B. Perform an ultrasound-guided Fine-Needle Aspiration (FNA) biopsy of the nodule",
+      "C. Initiate high-dose suppressive therapy with Levothyroxine",
+      "D. Order an urgent contrast-enhanced CT scan of the neck and mediastinum",
+      "E. Reassure the patient and repeat a screening ultrasound in 24 months"
+    ],
+    "answer": "B. Perform an ultrasound-guided Fine-Needle Aspiration (FNA) biopsy of the nodule",
+    "explanation": "For an asymptomatic thyroid nodule in the setting of a normal TSH level, the next step is to evaluate for malignancy using ultrasound characteristics and a Fine-Needle Aspiration (FNA) biopsy. High-risk ultrasound features (hypoechoic, irregular margins, microcalcifications) further support the indication for an FNA biopsy. A radionuclide thyroid uptake scan is indicated if the TSH is suppressed, as hyperfunctioning ('hot') nodules are rarely malignant."
+  },
+  {
+    "question": "A 54-year-old man with type 2 diabetes mellitus presents for an annual review. His current medications include Metformin and Gliclazide. Urinalysis reveals a positive result for microalbuminuria, and a follow-up urine albumin-to-creatinine ratio (ACR) confirms an elevated excretion of 8.5 mg/mmol (Normal <3.0 mg/mmol). His blood pressure is 138/86 mmHg.",
+    "questionEnd": "What pharmacological intervention is indicated to delay the progression of diabetic nephropathy?",
+    "options": [
+      "A. Initiate low-dose Hydrochlorothiazide therapy",
+      "B. Add an Angiotensin-Converting Enzyme (ACE) inhibitor (e.g., Ramipril) or ARB",
+      "C. Discontinue Metformin immediately and transition to full subcutaneous insulin",
+      "D. Prescribe high-dose oral Calcium Carbonate supplements",
+      "E. Initiate a high-protein diet to replace lost urinary protein"
+    ],
+    "answer": "B. Add an Angiotensin-Converting Enzyme (ACE) inhibitor (e.g., Ramipril) or ARB",
+    "explanation": "In patients with diabetes mellitus, the development of microalbuminuria (persistent urine ACR >3.0 mg/mmol) signals early diabetic nephropathy. Guidelines state that an ACE inhibitor or Angiotensin Receptor Blocker (ARB) should be initiated to provide renal protection, even if the patient's baseline blood pressure is within the normal range. These agents dilate the efferent arteriole in the glomerulus, reducing intraglomerular pressure and slowing the progression of protein excretion and renal decline."
+  },
+  {
+    "question": "A 24-year-old woman is evaluated for a 3-month history of progressive proximal muscle weakness, anxiety, sweating, and irregular menstrual cycles. On examination, she has a fine hand tremor, lid lag, and prominent exophthalmos with conjunctival injection. Laboratory testing confirms hyperthyroidism.",
+    "questionEnd": "What is the specific underlying mechanism responsible for the development of her exophthalmos?",
+    "options": [
+      "A. Excessive activation of adrenergic receptors on the levator palpebrae superioris muscle",
+      "B. Autoimmune T-cell infiltration and cytokine-mediated glycosaminoglycan accumulation within orbital tissues",
+      "C. Deposition of circulating immune complexes within the lacrimal glands",
+      "D. Direct toxic damage to the optic nerve from elevated free thyroid hormones",
+      "E. Mechanical compression from an enlarged, overactive anterior pituitary gland"
+    ],
+    "answer": "B. Autoimmune T-cell infiltration and cytokine-mediated glycosaminoglycan accumulation within orbital tissues",
+    "explanation": "Exophthalmos (thyroid eye disease) is specific to Graves' disease and is caused by an autoimmune process independent of thyroid hormone levels. Autoantibodies target TSH receptors on orbital fibroblasts, leading to T-cell infiltration, inflammatory cytokine release, and marked production of hydrophilic glycosaminoglycans. This accumulation causes severe swelling of the extraocular muscles and retro-orbital adipose tissue, pushing the eye forward. Lid lag, by contrast, is driven by sympathetic overactivity affecting the levator palpebrae muscle and can occur in any cause of hyperthyroidism."
+  },
+  {
+    "question": "A 34-year-old woman presents to the clinic complaining of worsening fatigue, cold intolerance, and weight gain over the past 3 months. She gave birth to her first child 6 months ago, an event complicated by severe postpartum hemorrhage that required an emergency blood transfusion. On physical examination, she is bradycardic, has thin hair, lost the lateral third of her eyebrows, and has no palpable thyroid tissue. Laboratory testing reveals a low Free T4 and a suppressed TSH.",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Postpartum thyroiditis",
+      "B. Hashimoto's thyroiditis",
+      "C. Sheehan's syndrome (Postpartum pituitary necrosis)",
+      "D. Iodine deficiency goiter state",
+      "E. Schmidt's autoimmune polyglandular syndrome"
+    ],
+    "answer": "C. Sheehan's syndrome (Postpartum pituitary necrosis)",
+    "explanation": "Sheehan's syndrome is ischemic necrosis of the anterior pituitary gland caused by severe postpartum hemorrhage and hypovolemic shock. During pregnancy, the pituitary gland lactotrophs hypertrophy, making the gland highly vulnerable to ischemia if systemic hypotension occurs. The presentation of secondary hypothyroidism (low Free T4 with an inappropriately low/suppressed TSH) following a complicated delivery is classic for panhypopituitarism secondary to Sheehan's syndrome. Primary autoimmune conditions like Hashimoto's would present with an elevated TSH."
+  },
+  {
+    "question": "A 74-year-old man with a 15-year history of type 2 diabetes mellitus is brought to the emergency department confused and severely dehydrated. His capillary blood glucose is exceptionally high at 42 mmol/L. Laboratory testing reveals a serum osmolality of 355 mOsm/kg, an arterial pH of 7.36, and trace serum ketones (0.2 mmol/L).",
+    "questionEnd": "What is the primary initial therapeutic goal in managing this patient's Hyperosmolar Hyperglycemic State (HHS)?",
+    "options": [
+      "A. Rapid intravenous bolus of high-dose regular insulin to lower glucose",
+      "B. Aggressive fluid resuscitation with 0.9% Sodium Chloride to correct severe volume depletion",
+      "C. Immediate intravenous infusion of Sodium Bicarbonate to correct subclinical acidosis",
+      "D. Administration of empirical broad-spectrum antibiotics and high-dose loop diuretics",
+      "E. Urgent transition to a continuous subcutaneous insulin pump regimen"
+    ],
+    "answer": "B. Aggressive fluid resuscitation with 0.9% Sodium Chloride to correct severe volume depletion",
+    "explanation": "The clinical and laboratory features (extreme hyperglycemia, high serum osmolality, absence of significant ketoacidosis) confirm a diagnosis of Hyperosmolar Hyperglycemic State (HHS). Patients with HHS have a severe total-body water deficit, typically losing 10–22% of their body weight. The primary goal of initial therapy is aggressive fluid resuscitation with 0.9% Sodium Chloride to restore circulating volume. Insulin should be introduced slowly and at lower doses compared to DKA management, as lowering blood glucose too rapidly before replacing fluids can cause cardiovascular collapse."
+  }
+]
+</script>
+{% endblock %}

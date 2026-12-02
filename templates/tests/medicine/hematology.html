@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}Medicine Hematology Test{% endblock %}
+{% block quizHeaderTitle %}Medicine Hematology Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 24-year-old woman presents to her general practitioner with a 3-month history of progressive fatigue, generalized weakness, and brittle nails. She notes that her menstruation has been heavy since starting a new copper intrauterine device. Laboratory investigations reveal: Hemoglobin 88 g/L (Normal 115-160 g/L), Mean Cell Volume (MCV) 68 fL (Normal 80-100 fL), and a serum ferritin of 8 mcg/L (Normal 15-300 mcg/L).",
+    "questionEnd": "What is the diagnostic interpretation and the first-line management priority?",
+    "options": [
+      "A. Anemia of chronic disease; treat the underlying inflammatory trigger",
+      "B. Iron deficiency anemia; initiate oral ferrous sulfate therapy and investigate or address the underlying cause of blood loss",
+      "C. Beta-thalassemia trait; reassure the patient and avoid iron supplements",
+      "D. Sideroblastic anemia; initiate high-dose pyridoxine (Vitamin B6)",
+      "E. Vitamin B12 deficiency; begin intramuscular hydroxocobalamin injections"
+    ],
+    "answer": "B. Iron deficiency anemia; initiate oral ferrous sulfate therapy and investigate or address the underlying cause of blood loss",
+    "explanation": "This patient presents with a microcytic, hypochromic anemia (low Hemoglobin and low MCV) with a depleted iron store, confirmed by a serum ferritin level <15 mcg/L (which is the most specific biochemical marker for iron deficiency). Managing iron deficiency anemia requires both replacing iron stores (classically with oral ferrous sulfate or ferrous fumarate) and identifying and treating the underlying cause of depletion, which in this young female is heavy menstrual bleeding secondary to her copper IUD."
+  },
+  {
+    "question": "A 67-year-old man presents with a 6-month history of worsening lower extremity paresthesias, a burning sensation in his feet, and mild cognitive decline. On examination, he appears pale, has a smooth, beefy-red tongue (glossitis), and exhibits a loss of vibration and joint position sense in his lower limbs. Laboratory results show: Hemoglobin 78 g/L, MCV 114 fL, and a normal serum folate. A blood film demonstrates hypersegmented neutrophils.",
+    "questionEnd": "What is the most likely underlying etiology of this condition?",
+    "options": [
+      "A. Dietary iron malabsorption in the duodenum",
+      "B. Autoimmune destruction of gastric parietal cells leading to intrinsic factor deficiency",
+      "C. Dietary insufficiency due to a strict avoidance of fresh green leafy vegetables",
+      "D. Direct toxic suppression of the bone marrow from chronic alcohol misuse",
+      "E. An inherited mutation in the beta-globin gene chain configuration"
+    ],
+    "answer": "B. Autoimmune destruction of gastric parietal cells leading to intrinsic factor deficiency",
+    "explanation": "The clinical triad of macrocytic anemia (high MCV), hypersegmented neutrophils, and subacute combined degeneration of the spinal cord (loss of proprioception and vibration sense due to posterior and lateral column demyelination) is diagnostic of severe Vitamin B12 deficiency. The most common cause of this in older adults is pernicious anemia, an autoimmune condition characterized by autoantibodies against gastric parietal cells and intrinsic factor, leading to a profound malabsorption of Vitamin B12 in the terminal ileum. Folate deficiency causes similar hematological changes but never produces neurological deficits."
+  },
+  {
+    "question": "A 31-year-old male of African descent presents to the emergency department with severe, constant pain in his chest, thighs, and lower back that began suddenly 6 hours ago during a mild viral illness. He has a known history of sickle cell anemia (HbSS). On examination, he is febrile (37.8°C), tachycardic, and has exquisite tenderness over his long bones. His oxygen saturation is 96% on room air.",
+    "questionEnd": "What is the immediate first-line management priority for this acute crisis?",
+    "options": [
+      "A. Emergent allogeneic hematopoietic stem cell transplantation",
+      "B. Aggressive intravenous opioid analgesia, hydration, and search for an underlying trigger",
+      "C. Immediate exchange blood transfusion to lower HbS levels below 30%",
+      "D. High-dose regular intravenous corticosteroid monotherapy",
+      "E. Immediate administration of high-dose Hydroxyurea"
+    ],
+    "answer": "B. Aggressive intravenous opioid analgesia, hydration, and search for an underlying trigger",
+    "explanation": "This patient is experiencing an acute painful vaso-occlusive crisis (sickle crisis), triggered by polymerization of deoxygenated Hemoglobin S (HbS) during a viral infection, leading to microvascular occlusion and tissue ischemia. The cornerstone of managing an acute vaso-occlusive crisis includes prompt, tailored intravenous or subcutaneous opioid analgesia (often via a patient-controlled analgesia pump), optimal hydration to reduce blood viscosity, and identifying/treating any precipitating factors (like infections). Exchange transfusions are reserved for severe complications like acute chest syndrome or stroke."
+  },
+  {
+    "question": "A 19-year-old woman is investigated for lifelong, mild recurrent epistaxis, easy bruising, and heavy menstrual bleeding. Her routine laboratory work shows a normal full blood count, a normal platelet count (240 times 10^9/L), a normal Prothrombin Time (PT), but an isolated, mildly prolonged Activated Partial Thromboplastin Time (aPTT). Her bleeding time is also prolonged.",
+    "questionEnd": "What is the most likely inherited bleeding disorder present?",
+    "options": [
+      "A. Hemophilia A (Factor VIII deficiency)",
+      "B. von Willebrand Disease (vWD)",
+      "C. Hemophilia B (Factor IX deficiency)",
+      "D. Factor XI deficiency",
+      "E. Glanzmann's thrombasthenia"
+    ],
+    "answer": "B. von Willebrand Disease (vWD)",
+    "explanation": "von Willebrand Disease is the most common inherited bleeding disorder, characterized by a qualitative or quantitative deficiency in von Willebrand Factor (vWF). Because vWF is essential for both platelet adhesion to subendothelial collagen and stabilizing Factor VIII in circulation, its deficiency causes a prolonged bleeding time (defective platelet plug formation) alongside an isolated prolonged aPTT (due to low secondary Factor VIII levels). Platelet counts are typically normal in type 1 and type 2 vWD. Hemophilia A and B also prolong the aPTT but present with deep tissue or joint hemorrhages (hemarthroses) and typically affect males due to X-linked inheritance, without altering the bleeding time."
+  },
+  {
+    "question": "A 43-year-old male presents to triage with a 2-week history of spontaneous bruising, petechiae over his lower extremities, and minor gum bleeding during tooth brushing. He feels otherwise entirely well and has no lymphadenopathy or splenomegaly. A full blood count reveals an isolated, profound thrombocytopenia: Platelet count 12 times 10^9/L (Normal 150-400 times 10^9/L), with completely normal hemoglobin, white blood cell count, and coagulation profiles. A peripheral blood film shows large, well-granulated platelets with no blasts.",
+    "questionEnd": "What is the standard first-line medical therapy to induce a rapid count recovery?",
+    "options": [
+      "A. Immediate emergency splenectomy",
+      "B. High-dose oral Corticosteroids (e.g., Prednisolone) or Intravenous Immunoglobulin (IVIg)",
+      "C. Continuous prophylactic platelet transfusions every 8 hours",
+      "D. Oral Rituximab maintenance therapy",
+      "E. Immediate commencement of Eltrombopag (thrombopoietin receptor agonist)"
+    ],
+    "answer": "B. High-dose oral Corticosteroids (e.g., Prednisolone) or Intravenous Immunoglobulin (IVIg)",
+    "explanation": "This patient has Immune Thrombocytopenia (ITP), an autoimmune disorder characterized by anti-platelet autoantibodies causing accelerated destruction of platelets in the spleen. ITP presents as an isolated thrombocytopenia in an otherwise asymptomatic patient. First-line therapies to suppress antibody-mediated clearance and drive platelet recovery include high-dose oral corticosteroids (such as Prednisolone or Dexamethasone) or Intravenous Immunoglobulin (IVIg). Platelet transfusions are ineffective and are avoided unless life-threatening hemorrhage is present, because the autoantibodies will destroy the transfused platelets as well."
+  },
+  {
+    "question": "A 63-year-old woman presents to the clinic with a 4-month history of progressive fatigue, night sweats, weight loss, and fullness in her left upper quadrant. On physical examination, she has a massive, palpable spleen extending 8 cm below the left costal margin. Her full blood count shows: Hemoglobin 102 g/L, White Blood Cell (WBC) count 145 times 10^9/L (Normal 4.0-11.0 times 10^9/L), and Platelets 480 times 10^9/L. A peripheral blood film demonstrates a full spectrum of granulocytic cells in all stages of maturation (myelocytes, metamyelocytes, bands, neutrophils) with <2% blasts.",
+    "questionEnd": "What cytogenetic abnormality is pathognomonic for confirming this condition?",
+    "options": [
+      "A. Deletion of chromosome 5q (5q- syndrome)",
+      "B. The t(9;22) translocation creating the BCR-ABL1 fusion gene",
+      "C. The t(15;17) translocation creating the PML-RARA fusion gene",
+      "D. A JAK2 V617F somatic point mutation",
+      "E. Deletion of chromosome 13q14"
+    ],
+    "answer": "B. The t(9;22) translocation creating the BCR-ABL1 fusion gene",
+    "explanation": "The clinical presentation (marked leukocytosis with a full spectrum of maturing myeloid precursors, constitutional symptoms, and massive splenomegaly) is highly characteristic of Chronic Myeloid Leukemia (CML) in the chronic phase. CML is defined by the presence of the Philadelphia chromosome, which results from a reciprocal translocation between chromosomes 9 and 22 (t(9;22)(q34;q11)). This fuses the ABL1 oncogene to the BCR gene, creating a constitutively active tyrosine kinase (BCR-ABL1) that drives uncontrolled granulocyte proliferation. This is treated first-line with tyrosine kinase inhibitors like Imatinib."
+  },
+  {
+    "question": "A 54-year-old male presents to the emergency department with severe, deep-seated left flank pain, hematuria, and a low-grade fever. An abdominal CT scan confirms an acute, wedge-shaped splenic infarction. His laboratory workup demonstrates a markedly elevated red blood cell mass: Hemoglobin 205 g/L, Hematocrit 0.64 (Normal 0.40-0.52), and a suppressed serum erythropoietin (EPO) level. He notes chronic, generalized pruritus that worsens significantly after a hot bath or shower.",
+    "questionEnd": "What is the primary therapeutic strategy used to manage this condition and minimize thrombotic risks?",
+    "options": [
+      "A. Continuous intravenous infusion of recombinant erythropoietin",
+      "B. High-dose therapeutic cytarabine chemotherapy",
+      "C. Repeated venesection (therapeutic phlebotomy) to maintain a hematocrit target <0.45, plus low-dose Aspirin",
+      "D. Immediate emergent splenectomy",
+      "E. High-dose oral iron supplementation"
+    ],
+    "answer": "C. Repeated venesection (therapeutic phlebotomy) to maintain a hematocrit target <0.45, plus low-dose Aspirin",
+    "explanation": "This patient has Polycythemia Vera (PV), a myeloproliferative neoplasm characterized by autonomous, erythropoietin-independent erythrocyte overproduction, strongly linked to a somatic JAK2 mutation. Classic symptoms include hyperviscosity complications (splenic infarction), headache, and aquagenic pruritus (itching triggered by warm water). The primary goal of PV management is to reduce thrombotic events by performing repeated therapeutic venesection to keep the hematocrit strictly below 0.45, alongside low-dose aspirin, unless contraindicated."
+  },
+  {
+    "question": "A 68-year-old man presents with progressive fatigue, recurrent low-grade fevers, and multiple scattered echymoses over his trunk. On examination, he has notable pallor and petechiae, but no lymphadenopathy or organomegaly. His laboratory testing reveals a profound pancytopenia: Hemoglobin 68 g/L, Platelets 22 times 10^9/L, and WBC count 1.2 times 10^9/L. A bone marrow biopsy demonstrates an extremely hypocellular marrow with >80% fatty space replacement and an absolute absence of abnormal cellular infiltrates or fibrosis.",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Acute Myeloid Leukemia (AML)",
+      "B. Primary Myelofibrosis",
+      "C. Aplastic Anemia",
+      "D. Multiple Myeloma",
+      "E. Chronic Lymphocytic Leukemia (CLL)"
+    ],
+    "answer": "C. Aplastic Anemia",
+    "explanation": "Aplastic anemia is a bone marrow failure syndrome characterized by pancytopenia in the peripheral blood due to a hypocellular bone marrow where hematopoietic tissue is replaced by fat, without any evidence of abnormal cellular infiltration, clonal proliferative disorders, or significant marrow fibrosis. It is typically mediated by T-cell-driven autoimmune destruction of multipotent hematopoietic stem cells. AML would show a hypercellular marrow dominated by leukemic blasts (>= 20%)."
+  },
+  {
+    "question": "A 72-year-old woman is evaluated for a 4-month history of deep, aching lower back pain and progressive fatigue. Routine laboratory screens reveal: Hemoglobin 92 g/L, a significantly elevated serum creatinine of 185 mcmol/L (Normal 50-110 mcmol/L), and hypercalcemia (2.88 mmol/L). A skull X-ray demonstrates multiple well-defined, punched-out lytic lesions.",
+    "questionEnd": "What serum and urine diagnostic testing profile is most specific for confirming this condition?",
+    "options": [
+      "A. Serum ferritin and iron binding capacity profiles",
+      "B. Serum protein electrophoresis and free light chain assay demonstrating a monoclonal gammopathy",
+      "C. Direct antiglobulin (Coombs) testing and haptoglobin assay",
+      "D. BCR-ABL1 transcript quantitation via polymerase chain reaction (PCR)",
+      "E. Hemoglobin electrophoresis analyzing HbA2 and HbF levels"
+    ],
+    "answer": "B. Serum protein electrophoresis and free light chain assay demonstrating a monoclonal gammopathy",
+    "explanation": "This patient presents with classic features of Multiple Myeloma, a malignant neoplasm of plasma cells that presents with the \"CRAB\" mnemonic features: hyperCalcemia, Renal impairment, Anemia, and Bone lesions (punched-out lytic lesions due to osteoclast activation). The primary screening and diagnostic step includes identifying a monoclonal immunoglobulin or free light chain component (\"M-protein\") via serum and urine protein electrophoresis, immunofixation, and a serum free light chain assay."
+  },
+  {
+    "question": "A 24-year-old male presents with a painless, firm swelling in his right supraclavicular lymph node that has progressively enlarged over the past six weeks. He notes recurrent drenching night sweats, a 12% unintended loss of body weight, and an intermittent fever that fluctuates cyclically every 1 to 2 weeks (Pel-Ebstein fever). A lymph node excisional biopsy is performed.",
+    "questionEnd": "What pathognomonic microscopic cell configuration confirms Hodgkin Lymphoma?",
+    "options": [
+      "A. Small, mature-looking lymphocytes forming dense, pseudo-follicular patterns",
+      "B. Medium-sized, highly blastoid cells displaying a \"starry-sky\" macrophage background",
+      "C. Large, multinucleated or bilobed cells with prominent, \"owl-eye\" nucleoli (Reed-Sternberg cells)",
+      "D. Clusters of monomorphic plasma cells with eccentric nuclei and a perinuclear halo",
+      "E. Auer rods crossing the cytoplasm of primitive myeloblasts"
+    ],
+    "answer": "C. Large, multinucleated or bilobed cells with prominent, \"owl-eye\" nucleoli (Reed-Sternberg cells)",
+    "explanation": "The clinical picture (painless localized lymphadenopathy with constitutional \"B symptoms\" including weight loss, night sweats, and Pel-Ebstein fevers) is characteristic of Hodgkin Lymphoma. The definitive pathological diagnosis of Hodgkin Lymphoma requires identifying Reed-Sternberg (RS) cells on an excisional lymph node biopsy. These are giant malignant B-cells that typically feature a classic bilobed or multinucleated nucleus with large, eosinophilic nucleoli, creating an \"owl-eye\" appearance under light microscopy."
+  },
+  {
+    "question": "A 38-year-old woman at 32 weeks gestation presents to the emergency department with acute dyspnea and sharp, right-sided pleuritic chest pain. A CT pulmonary angiogram confirms an acute pulmonary embolism in the right lower lobe. She has no prior history of thrombotic events.",
+    "questionEnd": "What is the first-line anticoagulation strategy for this patient?",
+    "options": [
+      "A. Immediate initiation of oral Warfarin therapy, targeting an INR of 2.5",
+      "B. Therapeutic doses of subcutaneous Low-Molecular-Weight Heparin (LMWH)",
+      "C. Oral Rivaroxaban (Direct Oral Anticoagulant) twice daily",
+      "D. Low-dose oral Aspirin combined with Clopidogrel",
+      "E. Immediate intravenous thrombolysis with Alteplase"
+    ],
+    "answer": "B. Therapeutic doses of subcutaneous Low-Molecular-Weight Heparin (LMWH)",
+    "explanation": "Low-Molecular-Weight Heparin (such as Enoxaparin or Tinzaparin) is the first-line anticoagulant for treating acute venous thromboembolism (VTE) during pregnancy. LMWH does not cross the placenta and is safe for the fetus. Warfarin crosses the placenta and is teratogenic, causing warfarin embryopathy (skeletal abnormalities and central nervous system defects) and fetal hemorrhage. Direct Oral Anticoagulants (DOACs like rivaroxaban or apixaban) are also avoided in pregnancy as they cross the placenta and lack safety data."
+  },
+  {
+    "question": "A 45-year-old woman presents to her general practitioner with progressive fatigue and dark, tea-colored urine that is most pronounced during her first morning void. Laboratory investigations confirm an intravascular hemolytic anemia: Hemoglobin 84 g/L, elevated reticulocytes, a significantly elevated serum lactate dehydrogenase (LDH), and an undetectable serum haptoglobin level. A direct antiglobulin (Coombs) test is negative.",
+    "questionEnd": "What condition is confirmed by flow cytometry demonstrating an absolute absence of CD55 and CD59 glycoproteins on her erythrocyte membranes?",
+    "options": [
+      "A. Hereditary Spherocytosis",
+      "B. Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+      "C. Autoimmune Hemolytic Anemia (AIHA)",
+      "D. Glucose-6-Phosphate Dehydrogenase (G6PD) deficiency",
+      "E. Thrombotic Thrombocytopenic Purpura (TTP)"
+    ],
+    "answer": "B. Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+    "explanation": "Paroxysmal Nocturnal Hemoglobinuria is an acquired clonal hematopoietic stem cell disorder caused by a mutation in the PIGA gene. This leads to a deficiency in glycosylphosphatidylinositol (GPI) anchors, which are required to secure complement-regulatory proteins like CD55 and CD59 onto cell membranes. Without these proteins, erythrocytes are highly susceptible to unregulated, complement-mediated intravascular hemolysis, which typically worsens at night due to mild respiratory acidosis, presenting as morning hemoglobinuria. Flow cytometry showing absent CD55/CD59 is the diagnostic gold standard."
+  },
+  {
+    "question": "A 28-year-old man presents to the emergency department with a 3-day history of a sore throat, high fevers, and bleeding gums. On examination, he is febrile (38.6°C), pale, and has extensive petechiae and purpura over his lower limbs, along with prominent gingival hypertrophy. Laboratory results show: Hemoglobin 72 g/L, Platelets 15 times 10^9/L, and WBC count 64 times 10^9/L. A peripheral blood film reveals a high concentration of primitive myeloid blasts (>35%) containing distinct, needle-like crystalline cytoplasmic inclusions (Auer rods).",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Chronic Lymphocytic Leukemia (CLL)",
+      "B. Acute Myeloid Leukemia (AML)",
+      "C. Severe Aplastic Anemia",
+      "D. Infectious Mononucleosis",
+      "E. Leukemoid reaction secondary to severe sepsis"
+    ],
+    "answer": "B. Acute Myeloid Leukemia (AML)",
+    "explanation": "The presentation of acute bone marrow failure (anemia, thrombocytopenic bleeding, fevers) combined with a significant leukocytosis and a high percentage of peripheral blasts (> 20%) is diagnostic of Acute Leukemia. Identifying Auer rods—clumped azurophilic granular needles within the cytoplasm of leukemic blasts—is pathognomonic for an AML lineage, distinguishing it from Acute Lymphoblastic Leukemia (ALL). Gingival hypertrophy is a classic clinical finding associated with the monocytic subtypes of AML."
+  },
+  {
+    "question": "A 76-year-old man presents for a routine check-up. He feels entirely well and has no constitutional symptoms. On physical examination, he has generalized, non-tender, mobile lymphadenopathy in his cervical, axillary, and inguinal regions, along with a palpable spleen edge. His laboratory work reveals: Hemoglobin 128 g/L (Normal), Platelets 180 times 10^9/L (Normal), and a marked, isolated lymphocytosis: WBC count 34 times 10^9/L consisting of 85% mature B-lymphocytes. A peripheral blood film demonstrates numerous characteristic \"smudge\" or \"basket\" cells.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Acute Lymphoblastic Leukemia (ALL)",
+      "B. Hodgkin Lymphoma nodular sclerosis subtype",
+      "C. Chronic Lymphocytic Leukemia (CLL)",
+      "D. Diffuse Large B-Cell Lymphoma (DLBCL)",
+      "E. Multiple My Myeloma"
+    ],
+    "answer": "C. Chronic Lymphocytic Leukemia (CLL)",
+    "explanation": "Chronic Lymphocytic Leukemia is the most common leukemia in Western countries, typically presenting as an incidental finding in older adults. It is characterized by an absolute accumulation of clonal, morphologically mature but functionally incompetent B-lymphocytes in the peripheral blood (>5 times 10^9/L). A classic finding on the peripheral blood film is the presence of \"smudge cells\" or \"basket cells,\" which are fragile leukemic lymphocytes that rupture easily during the preparation of the blood smear."
+  },
+  {
+    "question": "An 18-year-old male is admitted following a severe mechanical femur fracture in a motorcycle accident. Preoperative coagulation screens demonstrate a normal Prothrombin Time (PT), an isolated, markedly prolonged Activated Partial Thromboplastin Time (aPTT) of 68 seconds (Normal 25-35 seconds), and a normal platelet count. A mixing study is performed, combining the patient's plasma with normal pooled plasma in a 1:1 ratio, which completely corrects the aPTT back to a normal range. He has a history of prolonged bleeding after an appendectomy at age 10.",
+    "questionEnd": "What inherited factor deficiency is most likely responsible?",
+    "options": [
+      "A. Factor VII deficiency",
+      "B. Factor VIII deficiency (Hemophilia A)",
+      "C. Factor XIII deficiency",
+      "D. Antithrombin III deficiency",
+      "E. Vitamin K deficiency"
+    ],
+    "answer": "B. Factor VIII deficiency (Hemophilia A)",
+    "explanation": "An isolated prolongation of the aPTT that completely corrects during a 1:1 mixing study indicates a structural factor deficiency within the intrinsic coagulation pathway (Factors VIII, IX, XI, or XII), rather than a circulating factor inhibitor like a lupus anticoagulant (which would prevent correction). Given the patient's gender and clinical history of postoperative bleeding, Hemophilia A (Factor VIII deficiency) or Hemophilia B (Factor IX deficiency) are the primary differentials, with Hemophilia A being significantly more common. Factor VII affects the extrinsic pathway, causing a prolonged PT."
+  },
+  {
+    "question": "A 40-year-old woman is brought to the emergency department confused, disoriented, and lethargic. Her partner notes she had a mild viral illness 3 days ago. On examination, she is jaundiced, petechial, and febrile (38.2°C). Laboratory investigations reveal: Hemoglobin 74 g/L, Platelets 14 times 10^9/L, elevated indirect bilirubin, and an elevated LDH. Coagulation profiles (PT and aPTT) are entirely normal. A peripheral blood film displays a high concentration of fragmented red blood cells (schistocytes).",
+    "questionEnd": "What is the primary underlying mechanism responsible for this presentation?",
+    "options": [
+      "A. Autoimmune IgG antibody destruction of red cells at core body temperature",
+      "B. A severe deficiency of the ADAMTS13 enzyme, leading to uncleaved von Willebrand factor multimers and microvascular thrombosis",
+      "C. An inherited deletion of three alpha-globin gene chains",
+      "D. Acute systemic consumption of clotting factors due to Gram-negative endotoxemia",
+      "E. Mechanical shearing across a calcified, stenotic aortic valve"
+    ],
+    "answer": "B. A severe deficiency of the ADAMTS13 enzyme, leading to uncleaved von Willebrand factor multimers and microvascular thrombosis",
+    "explanation": "This patient presents with the classic clinical features of Thrombotic Thrombocytopenic Purpura (TTP), which can be recalled using the \"pentad\" mnemonic: Microangiopathic hemolytic anemia (schistocytes on film), Thrombocytopenia, Neurological signs (confusion), Fever, and Renal impairment. TTP is driven by a severe deficiency (<10%) in the ADAMTS13 metalloprotease enzyme (usually due to an acquired autoantibody). This enzyme is responsible for cleaving ultra-large von Willebrand factor multimers; its absence leads to unregulated platelet aggregation in microvessels, causing microvascular ischemia and mechanical shearing of red blood cells into schistocytes. Coagulation profiles are characteristically normal in TTP, helping to rule out DIC."
+  },
+  {
+    "question": "A 35-year-old male of Greek descent presents to clinic for evaluation of a mild, asymptomatic anemia discovered during an insurance exam. His laboratory results show: Hemoglobin 108 g/L (Mildly low), MCV 62 fL (Markedly low), and a normal platelet and white blood cell count. His serum ferritin and iron stores are entirely normal. A hemoglobin electrophoresis demonstrates an elevated Hemoglobin A2 (HbA2) fraction of 5.2% (Normal <3.5%).",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Iron deficiency anemia",
+      "B. Alpha-thalassemia major",
+      "C. Beta-thalassemia minor (trait)",
+      "D. Sickle cell trait",
+      "E. Anemia of chronic disease"
+    ],
+    "answer": "C. Beta-thalassemia minor (trait)",
+    "explanation": "Beta-thalassemia minor (heterozygous carrier state) is characterized by a mild, asymptomatic microcytic anemia where the reduction in MCV is disproportionately severe relative to the mild drop in hemoglobin. Unlike iron deficiency, serum ferritin is normal, and the red blood cell count is often elevated. The diagnostic hallmark on hemoglobin electrophoresis is a compensatory elevation in Hemoglobin A2 (>3.5%) and occasionally Hemoglobin F (HbF), reflecting the reduced synthesis of beta-globin chains."
+  },
+  {
+    "question": "A 22-year-old male presents to the emergency department with sudden-onset severe pain, swelling, and redness in his left calf. A lower extremity venous duplex ultrasound confirms a large, occlusive acute deep vein thrombosis (DVT) extending into the popliteal vein. He has no history of trauma, recent surgery, immobility, or travel. He notes that his father died of a massive pulmonary embolism at age 35.",
+    "questionEnd": "What is the most common inherited thrombophilia mutation responsible for this clinical presentation?",
+    "options": [
+      "A. Antithrombin III deficiency",
+      "B. Protein C deficiency",
+      "C. Factor V Leiden mutation",
+      "D. Prothrombin G20210A gene mutation",
+      "E. Antiphospholipid syndrome"
+    ],
+    "answer": "C. Factor V Leiden mutation",
+    "explanation": "Factor V Leiden is the most common inherited thrombophilia in Caucasian populations, accounting for 20-50% of cases of unexplained, unprovoked deep vein thrombosis. The condition is caused by a point mutation in the Factor V gene (Arg506Gln) that alters the cleavage site where Activated Protein C (APC) normally degrades Factor V. This results in a state of \"Activated Protein C resistance,\" allowing mutated Factor V to continue driving thrombin generation and predisposing individuals to venous thromboembolism."
+  },
+  {
+    "question": "A 50-year-old woman with a history of severe rheumatoid arthritis presents with progressive fatigue and shortness of breath on exertion. Her laboratory results demonstrate: Hemoglobin 94 g/L, MCV 84 fL (Normocytic), a low total iron-binding capacity (TIBC), an elevated C-reactive protein (CRP), and a serum ferritin level of 280 mcg/L (Normal 15-300 mcg/L).",
+    "questionEnd": "What is the primary underlying mediator driving this specific form of anemia?",
+    "options": [
+      "A. Autoimmune antibodies targeting the transferrin receptor",
+      "B. Inflammatory cytokine-mediated upregulation of Hepcidin, which traps iron within macrophages and blocks intestinal absorption",
+      "C. Severe dietary restriction of trace elements and ascorbic acid",
+      "D. Direct toxic inhibition of erythropoietin production by methotrexate",
+      "E. Chronic occult blood loss from the lower gastrointestinal tract"
+    ],
+    "answer": "B. Inflammatory cytokine-mediated upregulation of Hepcidin, which traps iron within macrophages and blocks intestinal absorption",
+    "explanation": "This patient has Anemia of Chronic Disease (ACD), also known as anemia of inflammation, which is common in chronic inflammatory states like rheumatoid arthritis. Inflammatory cytokines (specifically Interleukin-6) stimulate the hepatic production of Hepcidin, a key iron-regulatory hormone. Hepcidin degrades ferroportin channels on macrophages and enterocytes, trapping iron within storage sites and preventing its release for erythropoiesis. This leads to a normocytic or mildly microcytic anemia characterized by low serum iron but normal or elevated serum ferritin stores and a low TIBC."
+  },
+  {
+    "question": "A 29-year-old male presents with sudden jaundice, dark urine, and severe fatigue that began 48 hours after he was prescribed oral Co-trimoxazole (Sulfamethoxazole/Trimethoprim) for a skin infection. Laboratory results show: Hemoglobin 82 g/L, elevated reticulocytes, elevated indirect bilirubin, and a negative Coombs test. A peripheral blood film demonstrates \"bite cells\" and erythrocytes with Heinz bodies when stained with crystal violet.",
+    "questionEnd": "What condition is responsible for this acute hemolytic episode?",
+    "options": [
+      "A. Hereditary Elliptocytosis",
+      "B. Glucose-6-Phosphate Dehydrogenase (G6PD) deficiency",
+      "C. Warm-antibody Autoimmune Hemolytic Anemia",
+      "D. Paroxysmal Nocturnal Hemoglobinuria",
+      "E. Sickle cell trait"
+    ],
+    "answer": "B. Glucose-6-Phosphate Dehydrogenase (G6PD) deficiency",
+    "explanation": "G6PD deficiency is an X-linked recessive enzymatic disorder that impairs the erythrocyte's ability to protect itself against oxidative stress. Exposure to oxidative triggers—such as fava beans, infections, or drugs like sulfonamides (Co-trimoxazole), Primaquine, or Nitrofurantoin—leads to the oxidation of hemoglobin into insoluble precipitates called Heinz bodies. As these damaged erythrocytes pass through the spleen, splenic macrophages \"bite\" out the precipitates, creating the characteristic \"bite cells\" seen on the peripheral blood film. Hemolysis is typically acute and self-limiting once the triggering agent is removed."
+  }
+]
+</script>
+{% endblock %}

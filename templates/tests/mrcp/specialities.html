@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}MRCP Specialities Test{% endblock %}
+{% block quizHeaderTitle %}MRCP Specialities Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 26-year-old woman is brought to the emergency department by her partner after being found drowsy at home. Empty packets of paracetamol are found beside her. The exact time of ingestion is unclear, but her partner believes it was “sometime yesterday evening”, likely around 10–12 hours ago. She weighs 60 kg and is previously healthy. On arrival, she is alert but nauseated. Observations are stable. Initial blood tests show normal renal function and normal liver enzymes. A serum paracetamol level has been sent but will not be available for several hours.",
+    "questionEnd": "What is the most appropriate immediate management?",
+    "options": [
+      "A. Wait for paracetamol level before treatment",
+      "B. Give activated charcoal only",
+      "C. Start intravenous N-acetylcysteine immediately",
+      "D. Give oral methionine",
+      "E. Arrange urgent haemodialysis"
+    ],
+    "answer": "C. Start intravenous N-acetylcysteine immediately",
+    "explanation": "In cases of paracetamol ingestion with uncertain timing and a suspected delay of over 8–12 hours, treatment with intravenous N-acetylcysteine (NAC) must be initiated immediately without waiting for serum paracetamol levels. NAC is most effective at preventing hepatotoxicity when started early, and the risk of severe hepatic injury increases significantly if treatment is delayed beyond 8–10 hours post-ingestion."
+  },
+  {
+    "question": "A 72-year-old man presents to the emergency department with sudden painless loss of vision in his left eye that occurred 2 hours ago. He describes it as a “dark curtain descending” over his visual field. There is no associated headache or eye pain. On examination, visual acuity is reduced to hand movements. Pupillary reflexes show a relative afferent pupillary defect. Fundoscopy is difficult but shows a pale retina with a central cherry-red spot.",
+    "questionEnd": "What is the most appropriate immediate management?",
+    "options": [
+      "A. Reassurance and outpatient review",
+      "B. Immediate IV acetazolamide",
+      "C. Ocular massage and urgent ophthalmology referral",
+      "D. Topical steroids",
+      "E. Oral antibiotics"
+    ],
+    "answer": "C. Ocular massage and urgent ophthalmology referral",
+    "explanation": "This patient presents with a central retinal artery occlusion (CRAO), which is an ophthalmic emergency. Immediate management pathways focus on restoring retinal perfusion as rapidly as possible, which includes performing ocular massage to dislodge the embolus and lowering intraocular pressure via urgent ophthalmology intervention."
+  },
+  {
+    "question": "A 64-year-old man presents with progressive dysphagia to solids and liquids over 3 months. He has lost 10 kg in weight. He has a history of long-standing gastro-oesophageal reflux disease and smoking (30 pack-year history). On examination, he appears cachectic. There is no palpable lymphadenopathy. Upper GI endoscopy shows a circumferential ulcerated mass in the lower third of the oesophagus. Biopsies confirm squamous cell carcinoma.",
+    "questionEnd": "What is the most appropriate next step in staging?",
+    "options": [
+      "A. Repeat endoscopy in 4 weeks",
+      "B. CT chest, abdomen and pelvis",
+      "C. Immediate surgery without staging",
+      "D. Colonoscopy",
+      "E. PET scan only without CT"
+    ],
+    "answer": "B. CT chest, abdomen and pelvis",
+    "explanation": "Following the endoscopic and histological confirmation of esophageal carcinoma, the gold standard first-line structural staging investigation is a contrast-enhanced CT scan of the chest, abdomen, and pelvis. This is crucial to evaluate for the presence of distant metastases and to determine overall structural operability before considering local staging modalities like endoscopic ultrasound."
+  },
+  {
+    "question": "A 78-year-old woman with metastatic ovarian cancer is being managed at home under palliative care. Over the last 24 hours she has become increasingly drowsy and is now unable to swallow oral medication. Her family reports increasing noisy breathing which is distressing them. On examination, she is unconscious with irregular breathing and upper airway secretions are audible.",
+    "questionEnd": "What is the most appropriate management?",
+    "options": [
+      "A. Intravenous fluids",
+      "B. Nebulised salbutamol",
+      "C. Glycopyrronium",
+      "D. Chest physiotherapy",
+      "E. High-dose oxygen therapy"
+    ],
+    "answer": "C. Glycopyrronium",
+    "explanation": "Noisy breathing near the end of life, often referred to as 'death rattle', is caused by the accumulation of upper airway secretions due to a loss of the normal swallow reflex. Anticholinergic (antimuscarinic) agents are used to manage this symptom by reducing secretions. Glycopyrronium is highly preferred because it does not cross the blood-brain barrier, minimizing the risk of central nervous system adverse effects like delirium or paradoxical agitation."
+  },
+  {
+    "question": "A 35-year-old woman presents with a 2-week history of painful oral ulcers and rapidly progressive blistering skin lesions. She reports that the lesions started on her trunk and have spread to involve her face and upper limbs. On examination, there are widespread flaccid bullae and areas of skin erosion. Gentle lateral pressure on the skin causes sloughing (positive Nikolsky sign).",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Bullous pemphigoid",
+      "B. Pemphigus vulgaris",
+      "C. Erythema multiforme",
+      "D. Dermatitis herpetiformis",
+      "E. Stevens–Johnson syndrome"
+    ],
+    "answer": "B. Pemphigus vulgaris",
+    "explanation": "Pemphigus vulgaris is a severe autoimmune intraepidermal blistering disease caused by autoantibodies directed against desmoglein 1 and 3, which are crucial components of keratinocyte adhesion. It characteristically presents with painful mucosal/oral ulcers followed by widespread flaccid, easily ruptured bullae and a positive Nikolsky sign, differentiating it from bullous pemphigoid which features tense bullae and a negative Nikolsky sign."
+  },
+  {
+    "question": "A 33-year-old man with a history of bipolar disorder is brought in by his family with confusion, tremor, and vomiting. He has been taking lithium for maintenance therapy. Recently, he developed gastroenteritis with diarrhoea and poor oral intake. On examination, he is disoriented with coarse tremor and ataxia. Blood results show an elevated lithium level and mildly low sodium.",
+    "questionEnd": "What is the most appropriate immediate management?",
+    "options": [
+      "A. Increase lithium dose",
+      "B. Continue lithium and monitor",
+      "C. Stop lithium and give IV fluids",
+      "D. Give activated charcoal",
+      "E. Start haemodialysis immediately in all cases"
+    ],
+    "answer": "C. Stop lithium and give IV fluids",
+    "explanation": "This patient is presenting with acute-on-chronic lithium toxicity precipitated by volume depletion from gastroenteritis, which reduces the renal clearance of lithium. The immediate management requires stopping lithium therapy and initiating aggressive fluid resuscitation with intravenous normal saline to restore intravascular volume, establish adequate urine output, and promote renal lithium excretion."
+  },
+  {
+    "question": "A 40-year-old woman presents with painful loss of vision in her right eye. She reports pain on eye movement. She also describes previous episodes of limb weakness and sensory disturbance. On examination, there is reduced visual acuity and a relative afferent pupillary defect.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Optic neuritis",
+      "B. Retinal detachment",
+      "C. Central retinal vein occlusion",
+      "D. Acute glaucoma",
+      "E. Ischaemic optic neuropathy"
+    ],
+    "answer": "A. Optic neuritis",
+    "explanation": "Optic neuritis characteristically presents with subacute, unilateral, painful vision loss that worsens with eye movement, accompanied by dyschromatopsia and a relative afferent pupillary defect (RAPD). Given her history of neurological deficits separated in time, this is a classic presentation of demyelinating disease associated with Multiple Sclerosis (MS)."
+  },
+  {
+    "question": "A 35-year-old man is brought to the emergency department by his family because of progressive behavioural change over the past 2 weeks. He has become increasingly suspicious, accusing his neighbours of spying on him through hidden cameras. He has not been sleeping and has been talking rapidly with frequent topic changes. His family reports that he has also been spending large amounts of money on unnecessary items and has started multiple unfinished projects at home. On examination, he is talkative, distractible, and has pressured speech. He denies hallucinations but insists that his beliefs are completely true. There is no past psychiatric history.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Schizophrenia",
+      "B. Bipolar affective disorder – manic episode",
+      "C. Delusional disorder",
+      "D. Schizoaffective disorder",
+      "E. Acute stress reaction"
+    ],
+    "answer": "B. Bipolar affective disorder – manic episode",
+    "explanation": "This clinical picture represents a classic manic episode with psychotic features (persecutory/paranoid ideas). Key features establishing mania over primary schizophrenia or delusional disorder include a profoundly decreased need for sleep, pressured speech, flight of ideas/frequent topic changes, and hyperactive, impulsive goal-directed behaviors such as excessive spending and taking on multiple unfinished projects."
+  },
+  {
+    "question": "A 28-year-old woman presents with fever, facial swelling, rash, and lymphadenopathy 3 weeks after starting carbamazepine for epilepsy. Blood tests show eosinophilia and mildly abnormal liver function tests.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Stevens–Johnson syndrome",
+      "B. DRESS syndrome",
+      "C. Urticaria",
+      "D. Erythema multiforme",
+      "E. Fixed drug eruption"
+    ],
+    "answer": "B. DRESS syndrome",
+    "explanation": "DRESS (Drug Reaction with Eosinophilia and Systemic Symptoms) syndrome is a severe, life-threatening type IV delayed hypersensitivity reaction. It typically manifests 2–6 weeks after drug initiation (commonly high-risk agents like carbamazepine, phenytoin, or allopurinol) and is characterized by a triad of fever, widespread cutaneous eruption with facial edema, lymphadenopathy, and internal organ involvement, typically presenting as transaminitis and marked peripheral eosinophilia."
+  },
+  {
+    "question": "A 45-year-old man is found collapsed at home. On examination, he is confused, flushed, tachycardic, and has dry skin. His pupils are dilated and sluggish.",
+    "questionEnd": "Which of the following toxidromes is most consistent with his presentation?",
+    "options": [
+      "A. Opioid toxicity",
+      "B. Cholinergic toxicity",
+      "C. Anticholinergic toxicity",
+      "D. Sympathomimetic toxicity",
+      "E. Sedative-hypnotic toxicity"
+    ],
+    "answer": "C. Anticholinergic toxicity",
+    "explanation": "This patient presents with a classic anticholinergic toxidrome, often summarized by the mnemonic: 'blind as a bat (mydriasis/dilated pupils), mad as a hatter (delirium/confusion), red as a beet (flushing), hot as a hare (hyperthermia), dry as a bone (anhidrosis/dry skin and mucous membranes), bowel and bladder lose their tone (urinary retention).' Sympathomimetic toxicity can present similarly with tachycardia and mydriasis but is distinguished by profound diaphoresis (sweating) rather than dry skin."
+  },
+  {
+    "question": "A 46-year-old man is brought to the emergency department after being found confused at home. An empty bottle of aspirin is found beside him. He has a history of chronic back pain and depression. On examination, he is agitated, sweating, and tachypnoeic with a respiratory rate of 32/min. Temperature is 38.1°C. Blood pressure is 110/70 mmHg. Arterial blood gas shows: pH 7.48, PaCO₂ 2.8 kPa, HCO₃ 16 mmol/L.",
+    "questionEnd": "Which of the following is the most appropriate immediate management?",
+    "options": [
+      "A. Activated charcoal",
+      "B. Intravenous sodium bicarbonate infusion",
+      "C. Flumazenil",
+      "D. Naloxone",
+      "E. Observation only"
+    ],
+    "answer": "B. Intravenous sodium bicarbonate infusion",
+    "explanation": "Salicylate (aspirin) toxicity characteristically induces a complex mixed acid-base disorder consisting of a primary respiratory alkalosis (due to direct stimulation of the medullary respiratory center causing hyperventilation) and a concurrent primary elevated anion gap metabolic acidosis. Intravenous sodium bicarbonate is the mainstay of therapy; alkalinizing the plasma and urine alters salicylate ionization, trapping it within the renal tubules to enhance systemic excretion and preventing it from crossing the blood-brain barrier into the central nervous system."
+  },
+  {
+    "question": "A 62-year-old woman presents with severe left eye pain associated with headache, nausea, and blurred vision. She reports seeing haloes around lights. The symptoms started suddenly while she was watching television in a dimly lit room. On examination, the left eye is red with a fixed mid-dilated pupil. The cornea appears hazy and intraocular pressure is markedly elevated.",
+    "questionEnd": "What is the most appropriate immediate management?",
+    "options": [
+      "A. Topical atropine",
+      "B. IV acetazolamide",
+      "C. Oral prednisolone",
+      "D. Reassurance and discharge",
+      "E. Immediate laser photocoagulation only"
+    ],
+    "answer": "B. IV acetazolamide",
+    "explanation": "This clinical scenario features the classic signs of acute angle-closure glaucoma, often triggered by pupillary dilation in a dark environment. It constitutes an ocular emergency that risks permanent blindness due to optic nerve ischemia. Immediate treatment requires rapid systemic lowering of intraocular pressure (IOP) using intravenous acetazolamide (a carbonic anhydrase inhibitor), which drops aqueous humor production, before arranging definitive bilateral peripheral laser iridotomy."
+  },
+  {
+    "question": "A 58-year-old man with a long history of smoking presents with progressive muscle weakness affecting the proximal limbs. He reports that his symptoms improve temporarily after repeated muscle use. On examination, reflexes are reduced but improve after repeated contraction.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Myasthenia gravis",
+      "B. Lambert–Eaton myasthenic syndrome",
+      "C. Motor neurone disease",
+      "D. Polymyositis",
+      "E. Guillain–Barré syndrome"
+    ],
+    "answer": "B. Lambert–Eaton myasthenic syndrome",
+    "explanation": "Lambert-Eaton myasthenic syndrome (LEMS) is a presynaptic disorder of the neuromuscular junction driven by autoantibodies against voltage-gated calcium channels, which prevents acetylcholine release. It classically presents with proximal muscle weakness and hyporeflexia that paradoxically improves temporarily with repeated use (post-exercise potentiation). LEMS is highly linked with small cell lung cancer as a paraneoplastic syndrome, consistent with this patient's heavy smoking history."
+  },
+  {
+    "question": "A 42-year-old man is admitted to hospital after a generalized tonic-clonic seizure. He has a long history of alcohol dependence and stopped drinking abruptly 72 hours ago after an argument with his family. Since admission, he has become increasingly agitated and is now seeing “bugs crawling on the walls.” He is sweating profusely and has a tremor. On examination, he is confused, hypertensive, tachycardic, and disoriented in time and place.",
+    "questionEnd": "What is the most appropriate immediate management?",
+    "options": [
+      "A. Oral diazepam only as needed",
+      "B. IV phenytoin",
+      "C. IV lorazepam (titrated benzodiazepines)",
+      "D. Haloperidol alone",
+      "E. Observation only"
+    ],
+    "answer": "C. IV lorazepam (titrated benzodiazepines)",
+    "explanation": "This patient is in Delirium Tremens (DTs), the most severe manifestation of alcohol withdrawal, which characteristically occurs 48–96 hours after the last drink. It presents with confusion, vivid visual hallucinations, and severe autonomic hyperactivity (tachycardia, hypertension, diaphoresis). The immediate treatment requires rapid titration of intravenous benzodiazepines (such as lorazepam or chlordiazepoxide) to prevent cardiovascular collapse and further seizures, combined with thiamine replacement."
+  },
+  {
+    "question": "A 52-year-old woman presents with a pigmented lesion on her back that has recently changed in size and shape. It is asymmetrical with irregular borders and varying pigmentation. Dermoscopic examination is suspicious for melanoma.",
+    "questionEnd": "What is the most appropriate next step?",
+    "options": [
+      "A. Cryotherapy",
+      "B. Excision biopsy with narrow margins",
+      "C. Topical steroids",
+      "D. Wide local excision immediately",
+      "E. Antibiotics"
+    ],
+    "answer": "B. Excision biopsy with narrow margins",
+    "explanation": "When a cutaneous lesion is clinically or dermoscopically suspicious for melanoma, the mandated initial step is an excisional biopsy with narrow margins (typically 1–2 mm). This allows complete histopathological evaluation to confirm the diagnosis and determine the Breslow thickness, which dictates the correct margins needed for the subsequent formal wide local excision."
+  },
+  {
+    "question": "A 29-year-old woman is brought to the emergency department with agitation, tremor, fever, and diarrhoea. She recently started sertraline and also takes sumatriptan for migraines. On examination, she is hyperreflexic with inducible clonus.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Neuroleptic malignant syndrome",
+      "B. Serotonin syndrome",
+      "C. Lithium toxicity",
+      "D. Anticholinergic toxicity",
+      "E. Malignant hyperthermia"
+    ],
+    "answer": "B. Serotonin syndrome",
+    "explanation": "Serotonin syndrome is caused by overstimulation of central and peripheral serotonin receptors, often due to a drug interaction between serotonergic agents (such as an SSRI like sertraline and a triptan like sumatriptan). It presents with a classic triad of altered mental status (agitation), autonomic instability (fever, diarrhea), and neuromuscular hyperactivity. The presence of hyperreflexia and neuromuscular clonus is a critical feature that distinguishes it from Neuroleptic Malignant Syndrome (NMS), which presents with 'lead-pipe' rigidity and hyporeflexia instead."
+  },
+  {
+    "question": "A 48-year-old man with poorly controlled type 1 diabetes presents with sudden painless visual loss in his right eye. Fundoscopy shows a vitreous haemorrhage.",
+    "questionEnd": "What is the most likely underlying cause?",
+    "options": [
+      "A. Central retinal artery occlusion",
+      "B. Proliferative diabetic retinopathy",
+      "C. Retinal detachment due to trauma",
+      "D. Acute glaucoma",
+      "E. Optic neuritis"
+    ],
+    "answer": "B. Proliferative diabetic retinopathy",
+    "explanation": "In poorly controlled long-standing diabetes, severe retinal ischemia drives the expression of vascular endothelial growth factor (VEGF), resulting in proliferative diabetic retinopathy. This condition is characterized by neovascularization—the formation of abnormal, fragile new blood vessels across the retina and vitreous. Rupture of these unstable vessels causes sudden, painless bleeding into the vitreous humor (vitreous hemorrhage), obscuring the visual field."
+  },
+  {
+    "question": "A 67-year-old woman with known metastatic breast cancer presents with severe back pain and bilateral leg weakness. She reports urinary retention over the past 24 hours. On examination, there is reduced power in both lower limbs and reduced anal tone.",
+    "questionEnd": "What is the most appropriate immediate management?",
+    "options": [
+      "A. Oral analgesia only",
+      "B. MRI spine and IV dexamethasone",
+      "C. Physiotherapy referral",
+      "D. Oral steroids only",
+      "E. Chemotherapy only"
+    ],
+    "answer": "B. MRI spine and IV dexamethasone",
+    "explanation": "Malignant spinal cord compression is an oncological emergency that presents with localized bony back pain accompanied by progressive lower motor deficits and autonomic autonomic dysfunction (urinary retention/loss of anal tone). Immediate management requires starting high-dose systemic corticosteroids (such as intravenous dexamethasone) to reduce tumor-associated edema and arranging an urgent whole-spine MRI scan to guide decompressive surgery or urgent radiotherapy."
+  },
+  {
+    "question": "A 41-year-old man develops widespread erythematous rash with skin pain and blistering 10 days after starting allopurinol. There is mucosal involvement and epidermal detachment affecting 15% of body surface area.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Erythema multiforme minor",
+      "B. Stevens–Johnson syndrome",
+      "C. Toxic epidermal necrolysis",
+      "D. Bullous pemphigoid",
+      "E. DRESS syndrome"
+    ],
+    "answer": "C. Toxic epidermal necrolysis",
+    "explanation": "The clinical scenario represents a severe cutaneous adverse reaction (SCAR) characterized by epithelial necrosis and sheet-like epidermal detachment involving mucosal surfaces, typically occurring 1–3 weeks after drug exposure (commonly allopurinol). While Stevens-Johnson Syndrome (SJS) involves less than 10% of body surface area detachment, an overlap/extension showing 15% to 30% or more body surface area skin loss is classified under Toxic Epidermal Necrolysis (TEN) spectra, requiring critical care or burn unit admission."
+  },
+  {
+    "question": "A 32-year-old man is found unconscious with shallow breathing and pinpoint pupils. Paraphernalia consistent with heroin use is found nearby.",
+    "questionEnd": "What is the most appropriate immediate treatment?",
+    "options": [
+      "A. Flumazenil",
+      "B. Naloxone",
+      "C. Activated charcoal only",
+      "D. Atropine",
+      "E. N-acetylcysteine"
+    ],
+    "answer": "B. Naloxone",
+    "explanation": "The classic toxidrome of an opioid overdose consists of a triad of respiratory depression (shallow, slow breathing), central nervous system depression (unconsciousness/coma), and severe miosis (pinpoint pupils). The immediate, life-saving treatment is the administration of naloxone, a competitive opioid receptor antagonist, to rapidly reverse respiratory depression."
+  }
+]
+</script>
+{% endblock %}

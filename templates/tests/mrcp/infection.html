@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}MRCP Infection Test{% endblock %}
+{% block quizHeaderTitle %}MRCP Infection Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 38-year-old man with poorly controlled HIV (most recent CD4 count documented at 45 cells/µL) is admitted to the medical unit with a 2-week history of progressive, severe headaches, worsening confusion, and a new-onset generalized tonic-clonic seizure. On examination, he is febrile at 38.2°C and rousable only to loud verbal commands. An urgent contrast-enhanced MRI brain scan demonstrates multiple, distinct, ring-enhancing lesions located primarily within the basal ganglia and corticomedullary junction, accompanied by significant surrounding vasogenic edema.",
+    "questionEnd": "What is the most likely causative organism?",
+    "options": [
+      "A. Toxoplasma gondii",
+      "B. Cryptococcus neoformans",
+      "C. JC Virus",
+      "D. Cytomegalovirus (CMV)",
+      "E. Aspergillus fumigatus"
+    ],
+    "answer": "A. Toxoplasma gondii",
+    "explanation": "Cerebral toxoplasmosis is the most common cause of focal central nervous system masses in advanced HIV/AIDS patients with a CD4 count below 100 cells/µL. The classic neuroimaging presentation consists of multiple, ring-enhancing lesions that display a strong structural predilection for the basal ganglia."
+  },
+  {
+    "question": "A 34-year-old aid worker returns to the United Kingdom from travel to rural India and presents with an acute history of profuse, entirely painless, watery diarrhea. He describes passing up to 15 episodes per day of loose stools that resemble water mixed with flecks of mucus, which he describes as \"rice-water stools.\" On clinical examination, he is completely afebrile but displays signs of severe extracellular fluid volume depletion, including deep skin tenting, cold extremities, and a thread-like pulse.",
+    "questionEnd": "What is the most likely causative micro-organism?",
+    "options": [
+      "A. Salmonella typhi",
+      "B. Shigella dysenteriae",
+      "C. Vibrio cholerae",
+      "D. Campylobacter jejuni",
+      "E. Entamoeba histolytica"
+    ],
+    "answer": "C. Vibrio cholerae",
+    "explanation": "Vibrio cholerae produces cholera toxin, which binds to enterocytes and permanently activates adenylate cyclase. This drives a massive, uninhibited secretion of sodium, chloride, and water into the intestinal lumen, presenting with classic non-inflammatory, hypersecretory \"rice-water\" diarrhea leading to rapid, life-threatening dehydration."
+  },
+  {
+    "question": "A 56-year-old woman develops a sudden fever, dysuria, and severe right-sided flank pain 48 hours after being admitted to the orthopedic ward for a fractured neck of the femur. She has an indwelling urinary catheter in situ. A clean catch urine culture is sent, which subsequently grows Escherichia coli confirmed to be producing extended-spectrum beta-lactamase (ESBL).",
+    "questionEnd": "What is the most appropriate empirical antibiotic therapy for this nosocomial infection?",
+    "options": [
+      "A. Amoxicillin",
+      "B. Ceftriaxone",
+      "C. Piperacillin-tazobactam",
+      "D. Meropenem",
+      "E. Nitrofurantoin"
+    ],
+    "answer": "D. Meropenem",
+    "explanation": "Extended-spectrum beta-lactamase (ESBL) enzymes hydrolyze and degrade penicillins, narrow-spectrum cephalosporins, and third-generation cephalosporins (like ceftriaxone). Carbapenems (such as meropenem or ertapenem) remain highly stable against ESBL hydrolysis and are the first-line drug of choice for systemic, upper urinary tract ESBL infections."
+  },
+  {
+    "question": "A 22-year-old university student presents to his general practitioner with a 5-day history of low-grade fever, severe sore throat, significant malaise, and prominent posterior cervical lymphadenopathy. On examination, he has notable pharyngeal inflammation with tonsillar exudates, and abdominal palpation reveals mild splenomegaly. He notes that he was reviewed 2 days prior by an out-of-hours physician who prescribed a course of oral amoxicillin for suspected streptococcal tonsillitis. Since starting the amoxicillin, he has developed a widespread, highly pruritic, maculopapular rash.",
+    "questionEnd": "What is the most likely underlying clinical diagnosis?",
+    "options": [
+      "A. Acute Streptococcal pharyngitis",
+      "B. Infectious mononucleosis",
+      "C. Primary Cytomegalovirus infection",
+      "D. Rubella (German Measles)",
+      "E. Acute HIV seroconversion illness"
+    ],
+    "answer": "B. Infectious mononucleosis",
+    "explanation": "Infectious mononucleosis is most commonly caused by the Epstein-Barr virus (EBV) and presents with a triad of fever, exudative pharyngitis, and lymphadenopathy (classically posterior cervical). The administration of aminopenicillins (like amoxicillin or ampicillin) during an active EBV infection induces a T-cell mediated, drug-induced maculopapular rash in up to 90% of cases. Management is supportive."
+  },
+  {
+    "question": "A 42-year-old man presents with a 2-week history of severe, progressive headaches, photophobia, low-grade fevers, and worsening confusion. He has a known history of HIV infection but has been completely non-compliant with his antiretroviral therapy (ART) for several years. A non-contrast CT brain scan is structurally normal. A lumbar puncture is performed, which demonstrates a significantly elevated opening pressure of 320 mmH2O. Microscopy of the cerebrospinal fluid (CSF) using an India ink preparation reveals numerous encapsulated budding yeasts.",
+    "questionEnd": "What is the most appropriate initial management strategy?",
+    "options": [
+      "A. Intravenous high-dose Acyclovir",
+      "B. Induction therapy with intravenous Liposomal Amphotericin B plus oral Flucytosine",
+      "C. High-dose oral Fluconazole monotherapy",
+      "D. Empirical intravenous Ceftriaxone and Dexamethasone",
+      "E. High-dose systemic corticosteroids alone to reduce intracranial pressure"
+    ],
+    "answer": "B. Induction therapy with intravenous Liposomal Amphotericin B plus oral Flucytosine",
+    "explanation": "This patient has cryptococcal meningitis secondary to severe HIV-induced immunosuppression (typically occurring when CD4 counts drop below 100 cells/µL). The gold standard induction regime is a minimum 2-week course of intravenous amphotericin B combined with oral flucytosine. This intensive induction phase must be followed by a prolonged consolidation and maintenance phase using oral fluconazole."
+  },
+  {
+    "question": "A 45-year-old man presents with a 3-week history of drenching night sweats, persistent fevers, and a chronic, productive cough accompanied by intermittent hemoptysis. He notes that he immigrated to the United Kingdom from Pakistan 6 months ago and has lost 7 kg in weight. A chest radiograph demonstrates a thick-walled cavitary lesion within the right upper lobe. A sputum smear is prepared, confirming the presence of numerous acid-fast bacilli via Ziehl-Neelsen staining.",
+    "questionEnd": "What is the most appropriate initial antimicrobial regimen?",
+    "options": [
+      "A. Oral Isoniazid monotherapy with Pyridoxine",
+      "B. Oral Rifampicin monotherapy",
+      "C. A 2-month intensive phase of Isoniazid, Rifampicin, Pyrazinamide, and Ethambutol",
+      "D. Intravenous Streptomycin monotherapy",
+      "E. Intravenous Co-amoxiclav"
+    ],
+    "answer": "C. A 2-month intensive phase of Isoniazid, Rifampicin, Pyrazinamide, and Ethambutol",
+    "explanation": "This patient presents with active pulmonary tuberculosis (TB), supported by upper lobe cavitation, clinical weight loss/hemoptysis, and acid-fast bacilli on sputum smear. Standard initial therapy consists of a 2-month intensive phase using four drugs (Rifampicin, Isoniazid, Pyrazinamide, and Ethambutol—often abbreviated as RIPE or HRZE), followed by a 4-month continuation phase using Rifampicin and Isoniazid alone. Monotherapy is strictly contraindicated due to the high risk of selecting for multi-drug resistant strains."
+  },
+  {
+    "question": "A 65-year-old man who underwent a mechanical aortic valve replacement 4 months ago presents with a 3-week history of low-grade fevers, progressive malaise, and generalized lethargy. On examination, his temperature is 38.1°C, and a new, soft regurgitant murmur is audible in the aortic area. Three separate sets of blood cultures drawn 12 hours apart all grow Staphylococcus epidermidis.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Acute rheumatic fever reactivation",
+      "B. Prosthetic valve endocarditis",
+      "C. Viral myocarditis",
+      "D. Acute fibrinous pericarditis",
+      "E. Severe community-acquired pneumonia"
+    ],
+    "answer": "B. Prosthetic valve endocarditis",
+    "explanation": "Staphylococcus epidermidis (a coagulase-negative staphylococcus) is a normal skin commensal but is the single most common cause of early prosthetic valve endocarditis (occurring within 12 months of valve surgery). The bacterium utilizes specialized surface proteins to adhere to the foreign prosthetic material and secretes an extracellular biofilm that protects it from host immune defenses and systemic antimicrobials."
+  },
+  {
+    "question": "A 27-year-old man presents to the sexual health clinic with a 4-day history of a painless, well-demarcated ulcer (chancre) located on the shaft of his penis, accompanied by prominent, bilateral, non-tender inguinal lymphadenopathy. He reports having condomless intercourse with a new partner 3 weeks prior.",
+    "questionEnd": "What is the most likely clinical diagnosis?",
+    "options": [
+      "A. Herpes simplex virus Type 2",
+      "B. Chancroid (Haemophilus ducreyi)",
+      "C. Primary Syphilis (Treponema pallidum)",
+      "D. Acute Neisseria gonorrhoeae infection",
+      "E. Lymphogranuloma venereum (LGV)"
+    ],
+    "answer": "C. Primary Syphilis (Treponema pallidum)",
+    "explanation": "Primary syphilis classically presents with a solitary, indurated, completely painless ulcer known as a chancre at the site of inoculation, accompanied by regional, non-tender lymphadenopathy. This helps differentiate it from Herpes Simplex Virus (HSV) or Chancroid, which characteristically present with multiple, highly painful, tender vesicular or ulcerative lesions."
+  },
+  {
+    "question": "A 30-year-old woman presents with an acute history of high fevers, a severe sore throat, and generalized fatigue. On physical examination, she has prominent cervical lymphadenopathy and a palpable, non-tender splenomegaly. A peripheral blood film is performed, demonstrating a significant absolute lymphocytosis with more than 10% atypical lymphocytes (large, downy T-cells with abundant cytoplasm indenting surrounding erythrocytes). A Monospot test confirms the presence of heterophile antibodies.",
+    "questionEnd": "What is the most appropriate management strategy for this patient?",
+    "options": [
+      "A. Initiate a 10-day course of oral Amoxicillin",
+      "B. Provide supportive care only, with rest and avoidance of contact sports",
+      "C. Intravenous Acyclovir infusion",
+      "D. Start oral Doxycycline",
+      "E. Oral Azithromycin therapy"
+    ],
+    "answer": "B. Provide supportive care only, with rest and avoidance of contact sports",
+    "explanation": "This patient has classic infectious mononucleosis secondary to Epstein-Barr virus (EBV), confirmed by atypical lymphocytes and a positive heterophile antibody screen. The management is entirely supportive (hydration, antipyretics, and rest). Aminopenicillins like amoxicillin must be avoided to prevent a drug-induced rash. Crucially, due to the risk of splenic rupture from splenomegaly, patients must be strictly counseled to avoid all contact sports for a minimum of 4 to 6 weeks from symptom onset."
+  },
+  {
+    "question": "A 35-year-old woman presents to her general practitioner with a 2-day history of a moderate fever, mild generalized headache, and a distinct, spreading facial rash. On examination, she has a highly characteristic, bright red, erythematous eruption across both cheeks that displays a \"slapped-cheek\" appearance, with relative perioral pallor.",
+    "questionEnd": "What is the most likely causative infectious agent?",
+    "options": [
+      "A. Rubella virus",
+      "B. Parvovirus B19",
+      "C. Measles virus",
+      "D. Epstein–Barr virus (EBV)",
+      "E. Cytomegalovirus (CMV)"
+    ],
+    "answer": "B. Parvovirus B19",
+    "explanation": "Parvovirus B19 is the causative agent of Erythema Infectiosum (also known as Fifth Disease). It classically presents in children and young adults with a prodrome of fever and headache, followed by the appearance of a pathognomonic \"slapped-cheek\" rash on the face, which can later spread to the trunk and extremities in a reticular, lace-like pattern."
+  },
+  {
+    "question": "A 72-year-old nursing home resident develops severe, cramping abdominal pain and high-volume, watery diarrhea 7 days after completing a therapeutic course of clindamycin for a skin and soft tissue infection. On examination, she is febrile at 38.3°C, and blood tests reveal a significant leukocytosis (WCC > 18.5 x 10^9/L). A stool sample is sent, returning a positive result for Clostridioides difficile toxin via enzyme immunoassay.",
+    "questionEnd": "What is the most appropriate first-line medical treatment?",
+    "options": [
+      "A. Intravenous Vancomycin infusion",
+      "B. Oral Metronidazole therapy",
+      "C. Oral Vancomycin therapy",
+      "D. Oral Ciprofloxacin course",
+      "E. Oral Loperamide as required for symptom control"
+    ],
+    "answer": "C. Oral Vancomycin therapy",
+    "explanation": "Current clinical guidelines recommend oral vancomycin (or oral fidaxomicin) as the first-line empirical medical therapy for both non-severe and severe initial episodes of Clostridioides difficile infection. Intravenous vancomycin is ineffective because it does not cross the intestinal mucosa into the gut lumen where the toxin-producing bacteria reside. Anti-motility agents like loperamide are strictly contraindicated due to the high risk of precipitating toxic megacolon."
+  },
+  {
+    "question": "A 45-year-old man presents to the emergency department with a 3-day history of worsening fevers, shaking chills, and an erythematous, exquisitely painful lesion on his right lower leg. He notes that the lesion developed 4 days after he sustained a superficial skin wound while working outdoors. On examination, he is tachycardic, hypotensive, and there is a rapidly spreading, violaceous, dusky necrosis of the skin and subcutaneous tissues with associated crepitus on palpation. Severe pain out of proportion to the visible skin findings is noted. Blood cultures subsequently grow Group A Streptococcus (Streptococcus pyogenes).",
+    "questionEnd": "What is the most accurate clinical diagnosis?",
+    "options": [
+      "A. Severe uncomplicated lower limb Cellulitis",
+      "B. Acute Necrotising Fasciitis",
+      "C. High-grade Erysipelas",
+      "D. Bullous Impetigo",
+      "E. Localized subcutaneous abscess"
+    ],
+    "answer": "B. Acute Necrotising Fasciitis",
+    "explanation": "Necrotizing fasciitis is a hyperacute, life-threatening deep soft-tissue infection characterized by rapid, widespread destruction of the subcutaneous tissue and fascia. Key diagnostic clues include severe systemic toxicity (shock), skin necrosis or ecchymosis, crepitus (indicating gas-producing organisms), and pain that is vastly out of proportion to the superficial physical findings. It represents a surgical emergency requiring immediate broad-spectrum antibiotics and surgical debridement."
+  },
+  {
+    "question": "A 45-year-old man presents to the oncology assessment unit with high fevers (39.1°C), severe hypotension (BP 86/52 mmHg), and acute confusion. He has a tunneled central venous catheter in place to facilitate regular chemotherapy for non-Hodgkin's lymphoma. On examination, the catheter insertion site is mildly erythematous. Peripheral and line-drawn blood cultures are sent, both growing coagulase-negative staphylococci (Staphylococcus epidermidis).",
+    "questionEnd": "What is the most appropriate management strategy?",
+    "options": [
+      "A. Initiate high-dose oral antibiotic therapy as an outpatient",
+      "B. Remove the central venous catheter immediately and initiate targeted intravenous antibiotics",
+      "C. Reassure the patient and withhold treatment, as this represents an environmental contaminant",
+      "D. Initiate empirical intravenous systemic antifungal therapy with an echinocandin",
+      "E. Administer high-dose intravenous hydrocortisone alone"
+    ],
+    "answer": "B. Remove the central venous catheter immediately and initiate targeted intravenous antibiotics",
+    "explanation": "This patient has a symptomatic, catheter-related bloodstream infection (CRBSI) complicated by septic shock. Coagulase-negative staphylococci are the most common cause of central line infections. In the presence of severe systemic instability, signs of tunnel infection, or persistent bacteremia, immediate source control via catheter removal paired with targeted intravenous antibiotics (typically vancomycin to cover methicillin-resistant strains) is mandatory."
+  },
+  {
+    "question": "A 45-year-old man presents with a 4-day history of a mild fever, a diffuse headache, and generalized arthralgias. On examination, he is noted to have a unique, large, expanding erythematous skin lesion on his thigh that features a distinct central clearing, resembling a \"bull's-eye\" target rash (erythema migrans). On taking a detailed history, he notes that he went hiking in a densely wooded area in the south of England two weeks ago and recalls a tick bite.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Lyme Disease (Borrelia burgdorferi)",
+      "B. Icteric Leptospirosis (Weil's Disease)",
+      "C. Typhoid Fever (Salmonella typhi)",
+      "D. Imported Falciparum Malaria",
+      "E. Systemic Brucellosis"
+    ],
+    "answer": "A. Lyme Disease (Borrelia burgdorferi)",
+    "explanation": "Erythema migrans is the pathognomonic cutaneous manifestation of early localized Lyme disease, transmitted via the bite of infected Ixodes ticks carrying the spirochete Borrelia burgdorferi. The clinical finding of this characteristic \"bull's-eye\" rash in a patient with an appropriate geographical exposure history is entirely diagnostic on its own, and treatment with oral doxycycline should be initiated immediately without waiting for serological confirmation."
+  },
+  {
+    "question": "A 34-year-old agricultural worker presents to the emergency department with a 5-day history of high, unremitting fevers, profound scleral icterus, and acute oliguric renal impairment. He reports that his symptoms began roughly one week after he spent several days clearing blocked drainage ditches and working in flooded rice fields. He notes frequent exposure to wild rodents and standing water.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Severe Falciparum Malaria",
+      "B. Leptospirosis (Weil's Disease)",
+      "C. Dengue Hemorrhagic Fever",
+      "D. Yellow Fever",
+      "E. Acute Hepatitis A infection"
+    ],
+    "answer": "B. Leptospirosis (Weil's Disease)",
+    "explanation": "Weil's disease is the severe, icteric form of leptospirosis, caused by the spirochete Leptospira interrogans. It is classically transmitted to humans via mucosal or percutaneous contact with water or soil contaminated by the urine of infected animal reservoirs (most commonly rats). The severe triad consists of fever, significant hepatic dysfunction (jaundice), and acute kidney injury secondary to acute interstitial nephritis."
+  },
+  {
+    "question": "A 28-year-old traveler returns to the United Kingdom following a 3-week backpacking trip through sub-Saharan Africa and presents with an acute history of high fevers, heavy sweating, and severe, cyclic chills that recur characteristically every 48 hours. On examination, he has notable pallor and mild splenomegaly.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Classic Dengue Fever",
+      "B. Malaria",
+      "C. Typhoid Fever",
+      "D. Yellow Fever",
+      "E. Visceral Leishmaniasis"
+    ],
+    "answer": "B. Malaria",
+    "explanation": "Any patient presenting with an unexplained fever after traveling to a malaria-endemic region must be assumed to have malaria until proven otherwise via repeated thick and thin blood films. The classic periodic, paroxysmal fever spikes (occurring every 48 hours in Plasmodium falciparum or Plasmodium vivax infections) result from the synchronous rupture of infected host erythrocytes during the erythrocytic stage of the parasitic life cycle."
+  },
+  {
+    "question": "A 50-year-old man with a long history of poorly controlled type 2 diabetes mellitus presents with a 1-week history of excruciating, deep right-sided ear pain and a foul-smelling, purulent aural discharge. On examination, the external auditory canal is highly edematous, and physical inspection reveals prominent granulation tissue along the floor of the external canal at the bone-cartilage junction. There is a mild, associated right-sided facial nerve (CN VII) palsy.",
+    "questionEnd": "What is the single most likely causative micro-organism?",
+    "options": [
+      "A. Pseudomonas aeruginosa",
+      "B. Staphylococcus aureus",
+      "C. Streptococcus pneumoniae",
+      "D. Candida albicans",
+      "E. Haemophilus influenzae"
+    ],
+    "answer": "A. Pseudomonas aeruginosa",
+    "explanation": "This clinical presentation describes Malignant (or necrotizing) Otitis Externa, a severe, invasive infection of the external auditory canal and skull base that characteristically targets elderly diabetic or immunocompromised individuals. Over 90-95% of cases are driven by Pseudomonas aeruginosa. The infection causes severe, unrelenting otalgia out of proportion to clinical signs, features characteristic granulation tissue in the external canal, and can rapidly spread to cause osteomyelitis of the temporal bone, manifesting with cranial nerve palsies (most frequently the facial nerve)."
+  },
+  {
+    "question": "A 29-year-old woman presents to the sexual health clinic complaining of worsening dysuria, a purulent vaginal discharge, and post-coital bleeding. She notes having multiple new sexual partners over the past two months. Nucleic Acid Amplification Testing (NAAT) of a vulvovaginal swab returns a highly positive result confirming an active infection with Neisseria gonorrhoeae.",
+    "questionEnd": "What is the most appropriate empirical antimicrobial management path?",
+    "options": [
+      "A. Oral Doxycycline course alone",
+      "B. A single intramuscular dose of Ceftriaxone alone",
+      "C. Intramuscular Ceftriaxone single dose plus a concurrent course of oral Doxycycline",
+      "D. Oral Metronidazole therapy alone",
+      "E. Oral Amoxicillin course"
+    ],
+    "answer": "C. Intramuscular Ceftriaxone single dose plus a concurrent course of oral Doxycycline",
+    "explanation": "Due to high rates of concurrent, co-existing infection with Chlamydia trachomatis in patients presenting with confirmed Neisseria gonorrhoeae, standard practice dictates empirical treatment covering both pathogens simultaneously. Gonorrhea is treated with a single intramuscular dose of ceftriaxone, while the concurrent chlamydial coverage is provided by a 7-day course of oral doxycycline, unless chlamydial infection has been definitively excluded via molecular testing."
+  },
+  {
+    "question": "A 25-year-old man is brought to the emergency department via ambulance with a hyperacute history of a severe headache, high fevers, confusion, and a rapidly spreading petechial and purpuric rash across his trunk and lower extremities. On examination, he has notable neck stiffness, positive Brudzinski's sign, and is hemodynamically unstable with a blood pressure of 88/50 mmHg.",
+    "questionEnd": "What is the most appropriate immediate clinical management step?",
+    "options": [
+      "A. Administer a course of high-dose oral broad-spectrum antibiotics",
+      "B. Initiate immediate intravenous Ceftriaxone therapy without delaying for diagnostic procedures",
+      "C. Delay antimicrobial administration until a lumbar puncture and CT brain scan can be completed",
+      "D. Commence high-dose oral Acyclovir therapy",
+      "E. Provide aggressive intravenous fluid resuscitation and supportive care alone"
+    ],
+    "answer": "B. Initiate immediate intravenous Ceftriaxone therapy without delaying for diagnostic procedures",
+    "explanation": "This patient has a presentation highly indicative of fulminant meningococcal meningitis and septicemia secondary to Neisseria meningitidis. In the presence of a rapidly evolving purpuric rash or signs of hemodynamic instability, empiric intravenous antibiotics (typically a third-generation cephalosporin like ceftriaxone) must be administered immediately. Life-saving antimicrobial therapy must never be delayed to perform a lumbar puncture or wait for neuroimaging, as early administration significantly cuts mortality rates."
+  },
+  {
+    "question": "A 46-year-old humanitarian doctor returns to the United Kingdom from an active deployment in sub-Saharan Africa and presents with a 3-day history of high fevers, severe generalized myalgias, abdominal pain, and a widespread hemorrhagic rash. On arrival, she is found to be hypotensive (BP 84/50 mmHg) and is noted to have persistent bleeding from historical venepuncture sites and mucous membranes.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Classic Severe Dengue Fever",
+      "B. Ebola Virus Disease",
+      "C. Severe Hyperparasitaemic Malaria",
+      "D. Typhoid Fever with intestinal perforation",
+      "E. Severe Pulmonary Leptospirosis"
+    ],
+    "answer": "B. Ebola Virus Disease",
+    "explanation": "The clinical picture of high fever, severe myalgias, and multi-system hemorrhage (manifested by bleeding from venepuncture sites and mucous membranes) in a patient returning from an endemic area is highly specific for a viral hemorrhagic fever, most notably Ebola virus disease. The virus drives severe endothelial dysfunction, platelet consumption, and a systemic consumptive coagulopathy leading to rapid hypovolemic and distributive septic shock. Strict isolation and public health notification are mandatory."
+  }
+]
+</script>
+{% endblock %}

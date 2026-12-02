@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}MRCP Clinical Sciences Test{% endblock %}
+{% block quizHeaderTitle %}MRCP Clinical Sciences Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 28-year-old man is diagnosed with cystic fibrosis. His partner is a carrier of the CFTR mutation.",
+    "questionEnd": "What is the probability that their child will be affected?",
+    "options": [
+      "A. 0%",
+      "B. 25%",
+      "C. 50%",
+      "D. 75%",
+      "E. 100%"
+    ],
+    "answer": "C. 50%",
+    "explanation": "Cystic fibrosis is an autosomal recessive condition. The affected father has the genotype 'aa' and must pass on a mutated allele to all offspring. The carrier mother has the genotype 'Aa' and has a 50% chance of passing on the mutated allele ('a') and a 50% chance of passing on the wild-type allele ('A'). Therefore, each child has a 50% chance of being affected ('aa') and a 50% chance of being an asymptomatic carrier ('Aa'). *Note: The source text provided an incorrect answer choice (B) and logic in its calculation; the correct mendelian probability for an affected x carrier cross is 50%.*"
+  },
+  {
+    "question": "A patient has recurrent bacterial infections with encapsulated organisms.",
+    "questionEnd": "Which immunoglobulin is most important in opsonisation?",
+    "options": [
+      "A. IgA",
+      "B. IgD",
+      "C. IgE",
+      "D. IgG",
+      "E. IgM"
+    ],
+    "answer": "D. IgG",
+    "explanation": "IgG is the primary opsonizing antibody in the human immune response. It binds to surface antigens on pathogens, such as encapsulated bacteria, leaving its Fc region exposed to facilitate binding and phagocytosis by immune cells like macrophages and neutrophils."
+  },
+  {
+    "question": "A new diagnostic test has a sensitivity of 90% and a specificity of 80%.",
+    "questionEnd": "What does sensitivity measure?",
+    "options": [
+      "A. True negatives",
+      "B. False positives",
+      "C. True positives",
+      "D. False negatives",
+      "E. Disease prevalence"
+    ],
+    "answer": "C. True positives",
+    "explanation": "Sensitivity is defined as the probability of a diagnostic test correctly identifying individuals who actually have the targeted disease (the true positive rate)."
+  },
+  {
+    "question": "A patient has weakness in wrist extension (“wrist drop”) following a humeral shaft fracture.",
+    "questionEnd": "Which nerve is most likely injured?",
+    "options": [
+      "A. Median nerve",
+      "B. Ulnar nerve",
+      "C. Radial nerve",
+      "D. Axillary nerve",
+      "E. Musculocutaneous nerve"
+    ],
+    "answer": "C. Radial nerve",
+    "explanation": "The radial nerve runs in close structural proximity to the mid-shaft of the humerus along the spiral groove. Fractures at this anatomical site run a high risk of injuring the nerve, causing motor impairment of the forearm extensor compartment which manifests clinically as wrist drop."
+  },
+  {
+    "question": "A patient has hypoventilation leading to increased PaCO₂.",
+    "questionEnd": "What is the primary effect on blood pH?",
+    "options": [
+      "A. Respiratory alkalosis",
+      "B. Respiratory acidosis",
+      "C. Metabolic alkalosis",
+      "D. Metabolic acidosis",
+      "E. No change"
+    ],
+    "answer": "B. Respiratory acidosis",
+    "explanation": "Hypoventilation causes the retention of carbon dioxide (PaCO₂) in the blood. This excess CO₂ combines with water to form carbonic acid, which dissociates into hydrogen ions and drives a drop in systematic blood pH, resulting in respiratory acidosis."
+  },
+  {
+    "question": "Which vitamin is required for γ-carboxylation of clotting factors II, VII, IX, and X?",
+    "options": [
+      "A. Vitamin A",
+      "B. Vitamin B12",
+      "C. Vitamin C",
+      "D. Vitamin D",
+      "E. Vitamin K"
+    ],
+    "questionEnd": "Which vitamin is required for γ-carboxylation of clotting factors II, VII, IX, and X?",
+    "answer": "E. Vitamin K",
+    "explanation": "Vitamin K serves as an essential cofactor for the gamma-glutamyl carboxylase enzyme. This enzyme converts glutamic acid residues into gamma-carboxyglutamate on coagulation factors II, VII, IX, and X, enabling them to bind calcium ions and function normally."
+  },
+  {
+    "question": "A child has Duchenne muscular dystrophy.",
+    "questionEnd": "What is the mode of inheritance?",
+    "options": [
+      "A. Autosomal dominant",
+      "B. Autosomal recessive",
+      "C. X-linked recessive",
+      "D. Mitochondrial",
+      "E. X-linked dominant"
+    ],
+    "answer": "C. X-linked recessive",
+    "explanation": "Duchenne muscular dystrophy is inherited in an X-linked recessive pattern. It is caused by mutations in the dystrophin gene located on the X chromosome, meaning that males are predominantly affected while females are typically asymptomatic carriers."
+  },
+  {
+    "question": "Which cell type is primarily responsible for antibody production?",
+    "questionEnd": "Which cell type is primarily responsible for antibody production?",
+    "options": [
+      "A. T helper cells",
+      "B. Cytotoxic T cells",
+      "C. B lymphocytes",
+      "D. Macrophages",
+      "E. Natural killer cells"
+    ],
+    "answer": "C. B lymphocytes",
+    "explanation": "B lymphocytes form the core of humoral immunity. Upon encountering their specific antigen and receiving appropriate co-stimulation, they differentiate into mature plasma cells whose primary biological function is to synthesize and secrete large volumes of targeted antibodies."
+  },
+  {
+    "question": "A study shows an odds ratio (OR) of 3.0 for smoking and lung cancer.",
+    "questionEnd": "What does this mean?",
+    "options": [
+      "A. Smoking reduces risk",
+      "B. No association",
+      "C. Smoking triples odds of disease",
+      "D. Smoking causes disease in 3% of cases",
+      "E. Risk is halved"
+    ],
+    "answer": "C. Smoking triples odds of disease",
+    "explanation": "An odds ratio (OR) of 1.0 represents no association between an exposure and an outcome. An OR of 3.0 indicates that the odds of experiencing the clinical outcome (lung cancer) are three times higher among individuals exposed to the variable (smoking) compared to those who are unexposed."
+  },
+  {
+    "question": "Which structure passes through the carpal tunnel?",
+    "questionEnd": "Which structure passes through the carpal tunnel?",
+    "options": [
+      "A. Ulnar nerve",
+      "B. Radial nerve",
+      "C. Flexor carpi ulnaris tendon",
+      "D. Median nerve",
+      "E. Basilic vein"
+    ],
+    "answer": "D. Median nerve",
+    "explanation": "The carpal tunnel contains the median nerve alongside nine distinct tendons (four from the flexor digitorum superficialis, four from the flexor digitorum profundus, and one from the flexor pollicis longus). The ulnar nerve passes superficial to the carpal tunnel via Guyon's canal."
+  },
+  {
+    "question": "A patient has heart failure with reduced cardiac output.",
+    "questionEnd": "Which compensatory mechanism is activated first?",
+    "options": [
+      "A. Decreased sympathetic activity",
+      "B. Increased parasympathetic tone",
+      "C. Activation of renin-angiotensin system",
+      "D. Decreased aldosterone secretion",
+      "E. Increased vagal tone"
+    ],
+    "answer": "C. Activation of renin-angiotensin system",
+    "explanation": "A fall in cardiac output reduces systemic perfusion pressure, which is sensed by the juxtaglomerular apparatus in the kidneys. This prompts an immediate compensatory release of renin, initiating the renin-angiotensin-aldosterone system (RAAS) cascade to drive vasoconstriction and fluid retention to maintain arterial blood pressure."
+  },
+  {
+    "question": "Which enzyme is deficient in phenylketonuria?",
+    "questionEnd": "Which enzyme is deficient in phenylketonuria?",
+    "options": [
+      "A. Tyrosinase",
+      "B. Phenylalanine hydroxylase",
+      "C. Homogentisate oxidase",
+      "D. Glucose-6-phosphatase",
+      "E. Lactase"
+    ],
+    "answer": "B. Phenylalanine hydroxylase",
+    "explanation": "Phenylketonuria (PKU) is an autosomal recessive metabolic disorder caused by a deficiency in the enzyme phenylalanine hydroxylase. This deficiency prevents the physiological conversion of the amino acid phenylalanine into tyrosine, leading to systemic accumulation and severe neurotoxicity if untreated."
+  },
+  {
+    "question": "A mitochondrial disease is most likely to be inherited in which pattern?",
+    "questionEnd": "A mitochondrial disease is most likely to be inherited in which pattern?",
+    "options": [
+      "A. Autosomal dominant",
+      "B. Autosomal recessive",
+      "C. X-linked recessive",
+      "D. Maternal inheritance",
+      "E. Y-linked"
+    ],
+    "answer": "D. Maternal inheritance",
+    "explanation": "Mitochondrial DNA diseases display a strict pattern of maternal (vertical) inheritance. This is because sperm contribute virtually no mitochondria to the oocyte during fertilization, meaning all mitochondrial organelles and their associated genomes are derived entirely from the mother."
+  },
+  {
+    "question": "Which cytokine is most important in activation of macrophages?",
+    "questionEnd": "Which cytokine is most important in activation of macrophages?",
+    "options": [
+      "A. IL-4",
+      "B. IL-10",
+      "C. IFN-γ",
+      "D. IL-5",
+      "E. TGF-β"
+    ],
+    "answer": "C. IFN-γ",
+    "explanation": "Interferon-gamma (IFN-γ), primarily secreted by Type 1 T helper (Th1) cells and natural killer (NK) cells, is the principal cytokine responsible for activating macrophages, optimizing their phagocytic and intracellular killing capacities."
+  },
+  {
+    "question": "A p-value of 0.03 means:",
+    "questionEnd": "What does a p-value of 0.03 mean?",
+    "options": [
+      "A. 3% chance result is due to random chance",
+      "B. 97% probability hypothesis is true",
+      "C. No statistical significance",
+      "D. Study is invalid",
+      "E. Effect size is large"
+    ],
+    "answer": "A. 3% chance result is due to random chance",
+    "explanation": "A p-value represents the probability of obtaining the observed results (or more extreme results) under the assumption that the null hypothesis is completely true. A p-value of 0.03 translates to a 3% probability that the recorded difference occurred due to random baseline variation alone."
+  },
+  {
+    "question": "Which structure is found in the posterior mediastinum?",
+    "questionEnd": "Which structure is found in the posterior mediastinum?",
+    "options": [
+      "A. Thymus",
+      "B. Aortic arch",
+      "C. Oesophagus",
+      "D. Superior vena cava",
+      "E. Phrenic nerve"
+    ],
+    "answer": "C. Oesophagus",
+    "explanation": "The posterior mediastinum contains several major structures traversing the thorax, including the esophagus, the thoracic aorta, the azygos and hemiazygos veins, the thoracic duct, and the sympathetic trunks."
+  },
+  {
+    "question": "Which part of the nephron is primarily responsible for water reabsorption under ADH influence?",
+    "questionEnd": "Which part of the nephron is primarily responsible for water reabsorption under ADH influence?",
+    "options": [
+      "A. Proximal tubule",
+      "B. Loop of Henle",
+      "C. Distal tubule",
+      "D. Collecting duct",
+      "E. Glomerulus"
+    ],
+    "answer": "D. Collecting duct",
+    "explanation": "Antidiuretic hormone (ADH) acts primarily on the principal cells of the collecting duct. It binds to basolateral V2 receptors, triggering intracellular signaling that drives the insertion of pre-formed aquaporin-2 water channels into the apical membrane to allow regulated water reabsorption."
+  },
+  {
+    "question": "Which metabolic pathway is primarily affected in alcohol-induced hypoglycaemia?",
+    "questionEnd": "Which metabolic pathway is primarily affected in alcohol-induced hypoglycaemia?",
+    "options": [
+      "A. Glycolysis",
+      "B. Krebs cycle",
+      "C. Gluconeogenesis",
+      "D. Glycogenesis",
+      "E. Pentose phosphate pathway"
+    ],
+    "answer": "C. Gluconeogenesis",
+    "explanation": "The hepatic metabolism of ethanol via alcohol dehydrogenase and aldehyde dehydrogenase heavily consumes NAD+, converting it into NADH. The resulting high cytosolic NADH-to-NAD+ ratio shifts chemical equilibria away from key gluconeogenic precursors (converting pyruvate to lactate and oxaloacetate to malate), effectively arresting the gluconeogenesis pathway."
+  },
+  {
+    "question": "A father with an X-linked recessive disease will pass the mutation to:",
+    "questionEnd": "A father with an X-linked recessive disease will pass the mutation to:",
+    "options": [
+      "A. All sons",
+      "B. No children",
+      "C. All daughters as carriers",
+      "D. Half of sons",
+      "E. All daughters affected"
+    ],
+    "answer": "C. All daughters as carriers",
+    "explanation": "A father provides his Y chromosome to all male offspring and his single X chromosome to all female offspring. If a father has an X-linked recessive disorder, he will inevitably pass his mutated X chromosome to 100% of his daughters, making them obligate carriers (assuming the mother passes on a wild-type X allele)."
+  },
+  {
+    "question": "Which hypersensitivity reaction is involved in asthma?",
+    "questionEnd": "Which hypersensitivity reaction is involved in asthma?",
+    "options": [
+      "A. Type I",
+      "B. Type II",
+      "C. Type III",
+      "D. Type IV",
+      "E. Type V"
+    ],
+    "answer": "A. Type I",
+    "explanation": "Allopic asthma is driven by a Type I hypersensitivity reaction. This process is mediated by IgE antibodies bound to the surface of mast cells and basophils. Cross-linking of these antibodies by inhaled allergens triggers degranulation and the rapid systemic release of inflammatory mediators like histamine and leukotrienes."
+  }
+]
+</script>
+{% endblock %}

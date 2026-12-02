@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}Medicine Renal and Fluid and Electrolytes Test{% endblock %}
+{% block quizHeaderTitle %}Medicine Renal and Fluid and Electrolytes Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 68-year-old woman is admitted to the medical ward with a severe respiratory tract infection. Over the first 48 hours of admission, her urine output drops to less than 20 mL/hour. Baseline serum creatinine was 74 mcmol/L, but today it has risen to 162 mcmol/L.",
+    "questionEnd": "According to the Kidney Disease: Improving Global Outcomes (KDIGO) diagnostic criteria for Acute Kidney Injury (AKI), which stage of AKI does this patient represent?",
+    "options": [
+      "A. Stage 1",
+      "B. Stage 2",
+      "C. Stage 3",
+      "D. Stage 4",
+      "E. Hyperacute pre-renal state"
+    ],
+    "answer": "B. Stage 2",
+    "explanation": "According to the KDIGO criteria, Stage 2 AKI is defined by a rise in serum creatinine to 2.0 to 2.9 times the baseline value, or a urine output <0.5 mL/kg/hour for \u226512 hours. This patient's creatinine has more than doubled (162 / 74 = 2.18), matching Stage 2 criteria. Stage 1 involves a 1.5-1.9 times baseline rise, while Stage 3 requires a \u22653.0 times rise, a creatinine \u2265354 mcmol/L, or an absolute anuria for \u226512 hours."
+  },
+  {
+    "question": "A 45-year-old male with a history of severe bipolar affective disorder managed with long-term Lithium carbonate presents with extreme polyuria and intense thirst, drinking over 6 liters of water daily. A supervised water deprivation test is performed. His plasma osmolality rises to 308 mOsm/kg while his urine osmolality remains inappropriately dilute at 160 mOsm/kg. Following the administration of exogenous desmopressin (synthetic ADH), his urine osmolality remains virtually unchanged at 165 mOsm/kg.",
+    "questionEnd": "What is the underlying diagnostic pathology?",
+    "options": [
+      "A. Cranial (central) diabetes insipidus",
+      "B. Primary psychogenic polydipsia",
+      "C. Nephrogenic diabetes insipidus secondary to lithium toxicity",
+      "D. Central down-regulation of hypothalamic osmoreceptors",
+      "E. Syndrome of Inappropriate ADH secretion (SIADH)"
+    ],
+    "answer": "C. Nephrogenic diabetes insipidus secondary to lithium toxicity",
+    "explanation": "Lithium accumulates in the renal collecting duct principal cells via epithelial sodium channels (ENaC) and disrupts the intracellular signaling cascade, rendering the principal cells resistant to antidiuretic hormone (ADH). During a water deprivation test, the inability to concentrate urine despite a high plasma osmolality proves the presence of diabetes insipidus. The failure of the urine to concentrate after exogenous desmopressin confirms that the defect is renal resistance (nephrogenic) rather than hypothalamic deficiency (cranial)."
+  },
+  {
+    "question": "A 28-year-old woman presents to clinic with a 2-week history of generalized swelling, severe periorbital edema, and frothy urine. Urinalysis demonstrates 4+ protein with no hematuria or casts. A 24-hour urinary protein collection quantifies total protein excretion at 6.8 g/24 hours. Laboratory investigations reveal a serum albumin of 22 g/L and a markedly elevated fasting lipid profile.",
+    "questionEnd": "What primary glomerular condition is most commonly responsible for this clinical presentation in adults?",
+    "options": [
+      "A. Minimal Change Disease",
+      "B. Membranous Nephropathy",
+      "C. Post-streptococcal glomerulonephritis",
+      "D. IgA Nephropathy",
+      "E. Anti-GBM (Goodpasture's) disease"
+    ],
+    "answer": "B. Membranous Nephropathy",
+    "explanation": "This patient presents with nephrotic syndrome, defined by the classic triad of heavy proteinuria (>3.5 g/24 hours), hypoalbuminemia (<30 g/L), and generalized edema, frequently accompanied by hyperlipidemia. While Minimal Change Disease is the leading cause in children, Membranous Nephropathy is the most common primary cause of nephrotic syndrome in non-diabetic Caucasian adults, often associated with autoantibodies against the phospholipase A2 receptor (PLA2R)."
+  },
+  {
+    "question": "A 52-year-old male with end-stage renal disease secondary to diabetic nephropathy misses three consecutive hemodialysis sessions. He is brought to the emergency department complaining of profound muscle weakness and palpitations. The emergency ECG demonstrates a regular bradycardia with a complete absence of visible P waves, markedly widened QRS complexes (150 ms), and tall, symmetrically peaked, tent-shaped T waves.",
+    "questionEnd": "What is the immediate first-line medical therapy to protect the patient from ventricular fibrillation?",
+    "options": [
+      "A. Intravenous infusion of 10 units of regular Insulin with 50 mL of 50% Dextrose",
+      "B. Immediate administration of oral Sodium Zirconium Cyclosilicate (Lokelma)",
+      "C. Intravenous bolus of 10 mL of 10% Calcium Gluconate (or Calcium Chloride)",
+      "D. Nebulized Salbutamol (10 mg) inhalation treatment",
+      "E. Continuous intravenous infusion of 8.4% Sodium Bicarbonate"
+    ],
+    "answer": "C. Intravenous bolus of 10 mL of 10% Calcium Gluconate (or Calcium Chloride)",
+    "explanation": "This patient is presenting with severe, life-threatening hyperkalemia, indicated by advanced ECG cardiotoxicity. In this setting, the absolute first-line priority is to stabilize the cardiac myocyte resting membrane potential to prevent progression to ventricular fibrillation or asystole. Intravenous calcium does not alter serum potassium levels, but it immediately antagonizes the deleterious electrical effects of potassium on the myocardium. Therapies to shift potassium into cells (insulin/dextrose, salbutamol) are administered immediately after calcium has stabilized the membrane."
+  },
+  {
+    "question": "A 72-year-old woman with a history of severe osteoarthritis managed with daily Diclofenac (an NSAID) presents with generalized malaise and mild dyspnea. Her blood tests demonstrate: Urea 24 mmol/L, Creatinine 310 mcmol/L (Baseline was 80 mcmol/L 3 months ago), and a Potassium of 5.4 mmol/L. Urinalysis shows trace protein, 1+ leukocytes, and a peripheral blood smear or specialized urine stain reveals eosinophiluria.",
+    "questionEnd": "What is the diagnosis?",
+    "options": [
+      "A. Acute ischemic tubular necrosis (ATN)",
+      "B. Acute interstitial nephritis (AIN) secondary to NSAID use",
+      "C. Crescentic rapidly progressive glomerulonephritis",
+      "D. Isolated pre-renal azotemia from dehydration",
+      "E. Chronic tubulointerstitial fibrosis"
+    ],
+    "answer": "B. Acute interstitial nephritis (AIN) secondary to NSAID use",
+    "explanation": "Acute Interstitial Nephritis is an immune-mediated hypersensitivity reaction affecting the renal interstitium and tubules, most frequently precipitated by medications such as NSAIDs, penicillins, proton pump inhibitors, and sulfonamides. It classically presents as an acute deterioration in renal function which can be accompanied by systemic allergic flags like fever, skin rash, and peripheral eosinophilia, alongside the diagnostic finding of eosinophils within the urine sediment (eosinophiluria)."
+  },
+  {
+    "question": "An 82-year-old nursing home resident with advanced Alzheimer's dementia is brought to the emergency department severely lethargic and poorly responsive. Her skin turgor is poor, her mucous membranes are dry, and she is tachycardic. Laboratory investigations reveal: Sodium 162 mmol/L (Normal 135-145 mmol/L), Potassium 3.8 mmol/L, and a serum osmolality of 335 mOsm/kg.",
+    "questionEnd": "What is the safest fluid resuscitation strategy to correct her hypernatremia and avoid cerebral edema?",
+    "options": [
+      "A. Rapid intravenous bolus of 3% hypertonic saline solution",
+      "B. Slow, controlled intravenous administration of 5% Dextrose or 0.45% Sodium Chloride, targeting a sodium drop of \u2264 10 mmol/L per 24 hours",
+      "C. Aggressive intravenous infusion of 0.9% Sodium Chloride wide-open via two large-bore lines",
+      "D. Fast titration of oral fludrocortisone tablets",
+      "E. Intravenous bolus of 20% Mannitol solution"
+    ],
+    "answer": "B. Slow, controlled intravenous administration of 5% Dextrose or 0.45% Sodium Chloride, targeting a sodium drop of \u2264 10 mmol/L per 24 hours",
+    "explanation": "This patient has severe hypovolemic hypernatremia due to an absolute free water deficit, a common presentation in elderly patients with cognitive impairment who lose their access or thirst response to water. Correcting hypernatremia too rapidly causes water to shift down its osmotic gradient into brain cells, leading to life-threatening cerebral edema, seizures, and permanent neurological injury. Guidelines state that serum sodium should be lowered slowly at a controlled rate not exceeding 10 mmol/L over any 24-hour period using hypotonic fluids like 5% dextrose."
+  },
+  {
+    "question": "A 54-year-old male is reviewed in the chronic kidney disease clinic. His calculated Glomerular Filtration Rate (eGFR) has been stable at 24 mL/min/1.73m^2 over the past 6 months, and his urine albumin-to-creatinine ratio (ACR) is 42 mg/mmol.",
+    "questionEnd": "According to the international KDIGO classification framework for Chronic Kidney Disease (CKD), how should this patient's condition be staged?",
+    "options": [
+      "A. Stage G2, A2",
+      "B. Stage G3a, A1",
+      "C. Stage G4, A3",
+      "D. Stage G4, A2",
+      "E. Stage G5, A3"
+    ],
+    "answer": "C. Stage G4, A3",
+    "explanation": "The KDIGO staging framework cross-references the eGFR category (G Stage) with the albuminuria category (A Stage). An eGFR between 15 and 29 mL/min/1.73m^2 represents Stage G4 (severely decreased renal function). A urine ACR >30 mg/mmol (specifically >300 mg/g equivalent, or in standard definitions, >30 mg/mmol) is categorized as Stage A3 (severely increased albuminuria). Since this patient's ACR is 42 mg/mmol, it falls securely within the A3 range, making the complete staging G4, A3."
+  },
+  {
+    "question": "A 23-year-old male presents with visible, macroscopic hematuria that began 24 hours after developing a severe sore throat and fever. He reports having had a similar self-limiting episode of bloody urine during a bout of gastroenteritis one year ago. His blood pressure is 145/92 mmHg, serum creatinine is normal, and complement levels (C3 and C4) are normal.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Post-streptococcal glomerulonephritis (PSGN)",
+      "B. IgA Nephropathy (Berger's disease)",
+      "C. Alport syndrome",
+      "D. Granulomatosis with polyangiitis",
+      "E. Renal cell carcinoma"
+    ],
+    "answer": "B. IgA Nephropathy (Berger's disease)",
+    "explanation": "IgA nephropathy characteristically presents as recurrent episodes of macroscopic hematuria that occur concurrently with or within 1\u20132 days of an upper respiratory tract infection (known as \"synpharyngitic\" hematuria). Post-streptococcal glomerulonephritis (PSGN) also presents following a pharyngeal infection, but it features a distinct latent period of 1\u20133 weeks before renal symptoms appear, and it is classically accompanied by low serum complement C3 levels, which are normal in IgA nephropathy."
+  },
+  {
+    "question": "A 34-year-old woman is admitted to the intensive care unit following severe crush injuries sustained in a structural collapse. Her urine output is low, and her urine appears dark brown. Laboratory results reveal: Creatinine 240 mcmol/L and a markedly elevated serum creatine kinase (CK) level of 45,000 U/L. Urinalysis returns a strongly positive result for blood on the dipstick, but microscopic examination of the urine sediment reveals an absolute absence of red blood cells.",
+    "questionEnd": "What is the mechanism of kidney injury?",
+    "options": [
+      "A. Direct antibody-mediated basement membrane lysis",
+      "B. Intraballooning mechanical compression of the renal pelvis",
+      "C. Intratubular precipitation of myoglobin leading to direct tubular toxicity and cast obstruction",
+      "D. Autoimmune interstitial lymphocyte infiltration",
+      "E. Ascending pyelonephritic bacterial colonization"
+    ],
+    "answer": "C. Intratubular precipitation of myoglobin leading to direct tubular toxicity and cast obstruction",
+    "explanation": "This patient is experiencing pigment-induced Acute Tubular Necrosis (ATN) secondary to severe rhabdomyolysis. The crush injuries cause massive skeletal muscle breakdown, releasing large quantities of myoglobin into the systemic circulation. Myoglobin passes through the glomerulus and precipitates within the renal tubules, causing direct oxidant-mediated tubular toxicity and mechanical cast obstruction. The urine dipstick registers a false-positive result for blood because the orthotolidine reagent reacts with the heme component of myoglobin, explaining the discrepancy with the lack of intact RBCs on microscopy."
+  },
+  {
+    "question": "An 58-year-old woman with a history of small cell lung carcinoma is reviewed due to progressive confusion and lethargy. On physical examination, she is clinically euvolemic with no signs of peripheral edema or fluid depletion. Laboratory testing reveals: Serum Sodium 118 mmol/L, Serum Osmolality 242 mOsm/kg (suppressed), Urine Sodium 45 mmol/L (elevated), and Urine Osmolality 480 mOsm/kg (inappropriately concentrated).",
+    "questionEnd": "What is the first-line treatment choice for this metabolic state?",
+    "options": [
+      "A. Intravenous bolus of 0.45% hypotonic saline solution",
+      "B. Intravenous administration of high-dose loop diuretics wide-open",
+      "C. Strict fluid restriction (\u2264 500-800 mL/day) plus addressing the underlying cause",
+      "D. Immediate rapid infusion of 3% hypertonic saline to normalize sodium within 6 hours",
+      "E. High-dose oral sodium chloride tablets combined with fludrocortisone"
+    ],
+    "answer": "C. Strict fluid restriction (\u2264 500-800 mL/day) plus addressing the underlying cause",
+    "explanation": "This clinical scenario describes chronic hypotonic hyponatremia secondary to the Syndrome of Inappropriate Antidiuretic Hormone secretion (SIADH), an explicit paraneoplastic manifestation of small cell lung cancer. SIADH features a classic biochemistry profile of hypotonic hyponatremia in a clinically euvolemic patient with inappropriately concentrated urine. For stable, asymptomatic, or mildly symptomatic SIADH, the definitive first-line therapeutic strategy is strict free water fluid restriction. Rapid correction with hypertonic saline is strictly reserved for patients with severe neuro-symptoms (seizures, coma) due to the high risk of precipitating central pontine myelinolysis."
+  },
+  {
+    "question": "A 43-year-old woman with a long history of recurrent calcium oxalate nephrolithiasis undergoes a metabolic evaluation. Her blood tests demonstrate an elevated serum adjusted calcium level of 2.74 mmol/L (Normal 2.20-2.60 mmol/L) and an inappropriately elevated parathyroid hormone (PTH) level of 12.4 pmol/L.",
+    "questionEnd": "Which class of diuretic medication should be avoided as it would further worsen her systemic hypercalcemia?",
+    "options": [
+      "A. Loop diuretics (e.g., Furosemide)",
+      "B. Thiazide diuretics (e.g., Bendroflumethiazide or Indapamide)",
+      "C. Potassium-sparing diuretics (e.g., Amiloride)",
+      "D. Carbonic anhydrase inhibitors (e.g., Acetazolamide)",
+      "E. Osmotic diuretics (e.g., Mannitol)"
+    ],
+    "answer": "B. Thiazide diuretics (e.g., Bendroflumethiazide or Indapamide)",
+    "explanation": "Thiazide diuretics act on the distal convoluted tubule by inhibiting the Na/Cl-cotransporter, which secondarily enhances calcium reabsorption in that segment, lowering urinary calcium excretion but increasing serum calcium levels. Consequently, thiazides would exacerbate hypercalcemia in a patient with underlying primary hyperparathyroidism. Loop diuretics like furosemide, by contrast, inhibit calcium reabsorption in the thick ascending limb of the loop of Henle, promoting hypercalciuria and helping lower serum calcium levels."
+  },
+  {
+    "question": "A 48-year-old woman with a known history of advanced systemic lupus erythematosus (SLE) presents for routine evaluation. Her baseline serum creatinine has risen from 72 mcmol/L to 140 mcmol/L over the past month. Urinalysis demonstrates 3+ protein, 2+ blood, and microscopic examination of the sediment reveals multiple dysmorphic red blood cells and cellular erythrocyte (red blood cell) casts.",
+    "questionEnd": "What is the prognostic significance of finding red blood cell casts in this patient's urine?",
+    "options": [
+      "A. They indicate a lower urinary tract infection localized to the bladder wall",
+      "B. They confirm mechanical nephrolithiasis within the ureteral collecting network",
+      "C. They serve as a direct marker of active glomerular inflammation (nephritic glomerulonephritis)",
+      "D. They confirm drug-induced acute interstitial crystal nephropathy",
+      "E. They indicate chronic, irreversible ischemic renovascular stenosis"
+    ],
+    "answer": "C. They serve as a direct marker of active glomerular inflammation (nephritic glomerulonephritis)",
+    "explanation": "Finding dysmorphic red blood cells and red blood cell (RBC) casts in the urine sediment is diagnostic of a glomerular source of hematuria, indicating active inflammation within the glomeruli (nephritic syndrome). As red cells leak through holes in the inflamed glomerular basement membrane, they enter the renal tubules where they become trapped and compressed within a matrix of Tamm-Horsfall mucoprotein, forming cylindrical casts. In an SLE patient, this signifies active lupus nephritis, requiring urgent renal biopsy and immunosuppressive therapy."
+  },
+  {
+    "question": "A 62-year-old male with long-standing type 2 diabetes mellitus and chronic kidney disease stage G3b presents to the clinic. His blood tests demonstrate stable renal function with a creatinine of 154 mcmol/L and a serum potassium level of 5.3 mmol/L. His blood pressure is poorly controlled at 148/92 mmHg. Urinalysis shows significant microalbuminuria (A3).",
+    "questionEnd": "Which of the following anti-hypertensive drug classes is indicated as first-line therapy to provide optimal blood pressure control and slow the progression of diabetic nephropathy?",
+    "options": [
+      "A. Dihydropyridine calcium channel blockers (e.g., Amlodipine)",
+      "B. Centrally acting alpha-2 agonists (e.g., Clonidine)",
+      "C. Angiotensin-Converting Enzyme (ACE) Inhibitors (e.g., Ramipril) or Angiotensin Receptor Blockers (ARBs)",
+      "D. Direct alpha-1 adrenergic blockers (e.g., Doxazosin)",
+      "E. Direct loop diuretics (e.g., Bumetanide)"
+    ],
+    "answer": "C. Angiotensin-Converting Enzyme (ACE) Inhibitors (e.g., Ramipril) or Angiotensin Receptor Blockers (ARBs)",
+    "explanation": "For patients with diabetic nephropathy and persistent albuminuria, ACE inhibitors or ARBs are the first-line choice for blood pressure management and renal preservation. These agents inhibit the effects of angiotensin II, causing preferential vasodilation of the efferent arteriole in the glomerulus. This drops intraglomerular hydrostatic pressure, which directly reduces albumin filtration and slows the progression of glomerulosclerosis, independent of systemic blood pressure reduction. Potassium must be monitored closely, as these agents can cause mild hyperkalemia."
+  },
+  {
+    "question": "A 29-year-old woman is admitted following a severe, prolonged episode of infectious gastroenteritis with intractable vomiting. She is clinically dehydrated, with orthostatic hypotension and dry mucous membranes. An arterial blood gas (ABG) analysis is performed and reveals the following values: pH 7.52, pCO2 6.1 kPa (46 mmHg), and a Bicarbonate (HCO3) of 35 mmol/L.",
+    "questionEnd": "What is the correct interpretation of this acid-base disturbance?",
+    "options": [
+      "A. Metabolic acidosis with respiratory compensation",
+      "B. Respiratory alkalosis without systemic compensation",
+      "C. Metabolic alkalosis with partial respiratory compensation",
+      "D. Mixed respiratory and metabolic acidosis",
+      "E. Normal anion-gap metabolic acidosis"
+    ],
+    "answer": "C. Metabolic alkalosis with partial respiratory compensation",
+    "explanation": "The arterial pH (7.52) is elevated, confirming a primary alkalemia. The bicarbonate level (HCO3) is significantly increased (35 mmol/L), which matches the direction of the pH and establishes a primary metabolic alkalosis. This is commonly caused by severe vomiting, which leads to a loss of hydrochloric acid (HCl) and volume depletion, triggering the kidneys to retain bicarbonate. The elevated pCO2 represents partial respiratory compensation, as the respiratory center down-regulates ventilation (hypoventilation) to retain carbon dioxide and help lower the systemic pH back toward the normal range."
+  },
+  {
+    "question": "An 18-year-old female presents to her general practitioner complaining of progressive fatigue, muscle cramps, and recurrent episodes of generalized weakness. She is normotensive on evaluation. Laboratory investigations reveal a profound hypokalemia: Serum Potassium 2.4 mmol/L accompanied by hypomagnesemia and a metabolic alkalosis. A 24-hour urinary collection demonstrates marked hypercalciuria (elevated urinary calcium excretion). Genetic testing reveals a loss-of-function mutation in the Na/K/2Cl-cotransporter (NKCC2) within the loop of Henle.",
+    "questionEnd": "What inherited renal tubular disorder does this match?",
+    "options": [
+      "A. Liddle syndrome",
+      "B. Gitelman syndrome",
+      "C. Bartter syndrome",
+      "D. Fanconi syndrome",
+      "E. Distal Renal Tubular Acidosis (Type 1 RTA)"
+    ],
+    "answer": "C. Bartter syndrome",
+    "explanation": "Bartter syndrome is an inherited autosomal recessive renal channelopathy characterized by defective salt reabsorption within the thick ascending limb of the loop of Henle, mimicking the continuous action of a loop diuretic (like furosemide). This defect leads to salt wasting, secondary hyperaldosteronism, hypokalemia, hypomagnesemia, and metabolic alkalosis. A key feature that differentiates it from Gitelman syndrome (which mimics thiazide action in the distal tubule) is the presence of hypercalciuria, as loop defects disrupt the lumen-positive electrical gradient needed for passive paracellular calcium reabsorption."
+  },
+  {
+    "question": "A 34-year-old man presents with a 2-day history of severe, colicky right flank pain that radiates downwards into his right groin and scrotum. The pain is constant, severe, and accompanied by episodes of severe nausea and vomiting. Urinalysis demonstrates a 2+ micro-hematuria without white cells or nitrites.",
+    "questionEnd": "What is the diagnostic imaging gold standard used in the emergency department to confirm the suspected diagnosis?",
+    "options": [
+      "A. Contrast-enhanced intravenous pyelography (IVP)",
+      "B. Non-contrast Computed Tomography of the Kidneys, Ureters, and Bladder (CT KUB)",
+      "C. Transabdominal pelvic and renal ultrasound alone",
+      "D. Plain anteroposterior abdominal X-ray (KUB film)",
+      "E. Magnetic Resonance Urography (MRU)"
+    ],
+    "answer": "B. Non-contrast Computed Tomography of the Kidneys, Ureters, and Bladder (CT KUB)",
+    "explanation": "This patient is presenting with classic ureteric colic secondary to an obstructing nephrolithiasis (renal stone). A low-dose, non-contrast CT KUB is the international gold-standard imaging modality for confirmation. It has a sensitivity and specificity exceeding 95% for detecting all types of renal and ureteric calculi, regardless of their radiolucency on plain films, and allows for accurate measurement of stone size and location to guide management. Ultrasound is utilized preferentially in pregnant women or pediatric populations to avoid radiation."
+  },
+  {
+    "question": "A 45-year-old woman is admitted to the medical ward following a severe paracetamol overdose. Over the next 72 hours, she develops fulminant hepatic failure and progressive oliguria. Her serum creatinine rises rapidly from 62 mcmol/L to 280 mcmol/L. Urinalysis demonstrates completely normal urine sediment with no protein, cells, or casts, and a urine sodium concentration is measured at <10 mmol/L. Her blood failure shows no improvement after aggressive volume expansion with intravenous albumin.",
+    "questionEnd": "What complication has occurred?",
+    "options": [
+      "A. Post-infectious acute glomerulonephritis",
+      "B. Hepatorenal Syndrome (HRS)",
+      "C. Drug-induced acute allergic interstitial nephritis",
+      "D. Cortical nephrocalcinosis",
+      "E. Bilateral renal artery thrombosis"
+    ],
+    "answer": "B. Hepatorenal Syndrome (HRS)",
+    "explanation": "Hepatorenal Syndrome is a specific form of functional, pre-renal acute kidney injury that occurs in patients with advanced liver cirrhosis or fulminant hepatic failure. It is driven by severe splanchnic vasodilation, which triggers a profound, compensatory vasoconstriction of the renal arteries, compromising renal perfusion. HRS is diagnosed after ruling out other causes of AKI, confirmed by a normal urine sediment, low urinary sodium excretion (<15 mmol/L), and a failure to improve after stopping diuretics and expanding intravascular volume with intravenous albumin."
+  },
+  {
+    "question": "A 65-year-old male with a history of severe peripheral vascular disease and long-standing hypertension is started on an ACE inhibitor (Enalapril) to manage worsening blood pressure. One week later, his routine follow-up blood tests reveal an acute, dramatic increase in his serum creatinine by 45% above his baseline value. A physical examination reveals a faint abdominal bruit heard loudest on the right side.",
+    "questionEnd": "What underlying vascular structural pathology is responsible for this acute renal decline?",
+    "options": [
+      "A. Acute thromboembolic occlusion of the left renal vein",
+      "B. Fibromuscular dysplasia of the main aortic trunk",
+      "C. Bilateral renal artery stenosis (or unilateral stenosis in a solitary kidney)",
+      "D. Accelerated leukocytoclastic necrotizing vasculitis",
+      "E. Microscopic cholesterol crystal embolization"
+    ],
+    "answer": "C. Bilateral renal artery stenosis (or unilateral stenosis in a solitary kidney)",
+    "explanation": "In patients with significant bilateral renal artery stenosis, renal perfusion pressure is severely compromised. To maintain a sufficient glomerular filtration rate (GFR), the renin-angiotensin-aldosterone system is upregulated, inducing efferent arteriolar vasoconstriction to maintain intraglomerular pressure. Administering an ACE inhibitor or ARB removes this compensatory efferent vasoconstriction, causing an abrupt drop in intraglomerular pressure and a precipitous decline in GFR, presenting as an acute rise in creatinine (>30%). Hearing an abdominal vascular bruit further supports a diagnosis of renovascular atherosclerosis."
+  },
+  {
+    "question": "A 24-year-old woman is admitted to the emergency department following a severe, prolonged episode of infectious gastroenteritis with intractable vomiting. She is clinically dehydrated, displaying orthostatic hypotension and dry mucous membranes. An arterial blood gas (ABG) analysis reveals the following parameters:\npH: 7.52\npCO2: 6.1 kPa (46 mmHg)\nBicarbonate (HCO3): 35 mmol/L",
+    "questionEnd": "What is the correct clinical interpretation of this acid-base disturbance?",
+    "options": [
+      "A. Metabolic acidosis with appropriate respiratory compensation",
+      "B. Respiratory alkalosis without systemic metabolic compensation",
+      "C. Metabolic alkalosis with partial respiratory compensation",
+      "D. Mixed respiratory and metabolic acidosis with an elevated anion gap",
+      "E. Normal anion-gap metabolic alterations due to acute renal failure"
+    ],
+    "answer": "C. Metabolic alkalosis with partial respiratory compensation",
+    "explanation": "The patient's arterial pH is 7.52, confirming an alkalemia. The serum bicarbonate (HCO3) is elevated at 35 mmol/L, matching the direction of the pH and establishing a primary metabolic alkalosis. This is classic for severe vomiting, where the continuous loss of gastric hydrochloric acid (HCl) and volume depletion shifts the balance. The mildly elevated pCO2 (6.1 kPa / 46 mmHg) represents partial respiratory compensation, as the respiratory center down-regulates ventilation to retain carbon dioxide (an acidic gas) to balance the pH."
+  },
+  {
+    "question": "A 40-year-old male presents with severe fatigue, recurrent sinusitis, and a cough productive of blood-tinged sputum. His blood tests demonstrate an acute, rapid decline in renal function, with his creatinine rising from 80 mcmol/L to 290 mcmol/L over two weeks. A renal biopsy reveals extensive crescent formation within the glomeruli under light microscopy, and immunofluorescence demonstrates a negative immune deposition profile (pauci-immune).",
+    "questionEnd": "Which autoantibody is most specific for confirming this condition?",
+    "options": [
+      "A. Anti-Double Stranded DNA (anti-dsDNA) antibodies",
+      "B. Anti-Glomerular Basement Membrane (anti-GBM) antibodies",
+      "C. Antineutrophil Cytoplasmic Antibodies (ANCA)",
+      "D. Anti-Smooth Muscle Antibodies (ASMA)",
+      "E. Rheumatoid Factor (RF)"
+    ],
+    "answer": "C. Antineutrophil Cytoplasmic Antibodies (ANCA)",
+    "explanation": "This patient has a Crescentic Rapidly Progressive Glomerulonephritis (RPGN), characterized histologically by the formation of cellular 'crescents' within Bowman's space in response to severe glomerular injury. A pauci-immune pattern on immunofluorescence (minimal to no antibody deposition) combined with respiratory symptoms points to an ANCA-associated vasculitis, such as Granulomatosis with Polyangiitis (GPA, linked to c-ANCA/PR3) or Microscopic Polyangiitis (MPA, linked to p-ANCA/MPO)."
+  }
+]
+</script>
+{% endblock %}

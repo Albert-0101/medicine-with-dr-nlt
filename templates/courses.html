@@ -1,0 +1,109 @@
+{% extends 'base.html' %}
+{% block desc %}Expert medical course modules and comprehensive training for MRCP 1, MRCP 2, PACES, and internal medicine essentials with Dr. NLT.{% endblock %}
+{% block title %}Courses{% endblock %}
+{% block customCss %}
+    {{ super() }}
+{% endblock %}
+
+{% block content %}
+
+<h1 class="text-center fw-bold mb-4 h2">Courses</h1>
+<ul class="nav nav-tabs justify-content-center mb-3">
+    <li class="nav-item">
+        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#mrcp1">
+            MRCP 1
+        </button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#mrcp2">
+            MRCP 2
+        </button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#medicine">
+            Medicine
+        </button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#paces">
+            PACES
+        </button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#free">
+            Free Courses
+        </button>
+    </li>
+</ul>
+
+<div class="tab-content">
+
+{% macro course_section(id, courses) %}
+<div class="tab-pane fade {% if id == 'mrcp1' %}show active{% endif %}" id="{{ id }}">
+
+    <div class="accordion" id="accordion-{{ id }}">
+        {% for course in courses %}
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-bold"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#course{{ course.id }}">
+                    {{ course.name }}
+                </button>
+            </h2>
+
+            <div id="course{{ course.id }}"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#accordion-{{ id }}">
+                <div class="accordion-body">
+
+                    {% if course.image %}
+                    <img src="{{ url_for('static', filename=course.image) }}"
+                         class="img-fluid rounded mb-3">
+                    {% endif %}
+
+                    <h5>Description</h5>
+                    {% if course.category == 'Free Courses' %}
+                        <!-- Converts raw text links into clickable links safely -->
+                        <p style="white-space: pre-line;">{{ course.description|urlize(target='_blank') }}</p>
+                    {% else %}
+                        <p style="white-space: pre-line;">{{ course.description }}</p>
+                    {% endif %}
+
+                    {% if course.contents %}
+                    <h5>Contents</h5>
+                        {% if course.category == 'Free Courses' %}
+                            <p style="white-space: pre-line;">{{ course.contents|urlize(target='_blank') }}</p>
+                        {% else %}
+                            <p style="white-space: pre-line;">{{ course.contents }}</p>
+                        {% endif %}
+                    {% endif %}
+
+                    {% if course.fees %}
+                    <h5>Fees</h5>
+                        {% if course.category == 'Free Courses' %}
+                            <p style="white-space: pre-line;">{{ course.fees|urlize(target='_blank') }}</p>
+                        {% else %}
+                            <p style="white-space: pre-line;">{{ course.fees }}</p>
+                        {% endif %}
+                    {% endif %}
+
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+</div>
+{% endmacro %}
+
+{{ course_section('mrcp1', mrcp1_courses) }}
+{{ course_section('mrcp2', mrcp2_courses) }}
+{{ course_section('medicine', medicine_courses) }}
+{{ course_section('paces', paces_courses) }}
+{{ course_section('free', free_courses) }}
+
+</div>
+
+{% endblock %}

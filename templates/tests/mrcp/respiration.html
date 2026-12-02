@@ -1,0 +1,271 @@
+{% extends 'tests/testBase.html' %}
+
+{% block quizTitle %}MRCP Respiration Test{% endblock %}
+{% block quizHeaderTitle %}MRCP Respiration Test{% endblock %}
+
+{% block quizQuestionDataset %}
+<script id="quiz-data-carrier" type="application/json">
+    [
+  {
+    "question": "A 40-year-old woman presents with progressive breathlessness. Examination reveals a loud pulmonary component of the second heart sound and a parasternal heave. Right heart catheterisation confirms pulmonary arterial hypertension.",
+    "questionEnd": "Which hemodynamic measurement currently defines pulmonary hypertension?",
+    "options": [
+      "A. Mean pulmonary artery pressure >15 mmHg",
+      "B. Mean pulmonary artery pressure >20 mmHg",
+      "C. Mean pulmonary artery pressure >25 mmHg",
+      "D. Systolic pulmonary artery pressure >20 mmHg",
+      "E. Pulmonary capillary wedge pressure >20 mmHg"
+    ],
+    "answer": "B. Mean pulmonary artery pressure >20 mmHg",
+    "explanation": "Updated clinical guidelines classify pulmonary hypertension as a mean pulmonary artery pressure (mPAP) greater than 20 mmHg measured at rest during right heart catheterisation. Older exam questions may still reference the historical threshold of 25 mmHg."
+  },
+  {
+    "question": "A 67-year-old man with a 45-pack-year smoking history presents to the emergency department with progressive shortness of breath and a productive cough for three days. He is known to have chronic obstructive pulmonary disease and uses salbutamol and tiotropium inhalers. On examination, he is tachypnoeic with a respiratory rate of 28 breaths per minute. Oxygen saturation is 84% on air. There is widespread expiratory wheeze and reduced air entry bilaterally. Arterial blood gas on room air shows: pH: 7.31, PaCO2: 8.2 kPa, PaO2: 6.5 kPa. A chest radiograph shows hyperinflated lungs with no focal consolidation. Despite initial nebulised salbutamol and ipratropium, his work of breathing remains high.",
+    "questionEnd": "What is the most appropriate next step in management?",
+    "options": [
+      "A. High-flow oxygen at 15 L/min via non-rebreathe mask",
+      "B. Controlled oxygen therapy targeting 88–92%",
+      "C. Intravenous aminophylline infusion immediately",
+      "D. Non-invasive ventilation (BiPAP)",
+      "E. Immediate intubation and ventilation"
+    ],
+    "answer": "D. Non-invasive ventilation (BiPAP)",
+    "explanation": "This patient has an acute exacerbation of COPD complicated by acute-on-chronic Type 2 respiratory failure (hypercapnia and respiratory acidosis). Non-invasive ventilation (NIV) is indicated when a patient remains acidotic (pH < 7.35) and hypercapnic (PaCO2 > 6.5 kPa) despite initial optimal medical therapy and controlled oxygenation."
+  },
+  {
+    "question": "A 24-year-old man presents with recurrent sinusitis, a chronic productive cough, and infertility. High-resolution CT demonstrates widespread bronchiectasis.",
+    "questionEnd": "Which underlying diagnosis is most likely?",
+    "options": [
+      "A. Alpha-1 antitrypsin deficiency",
+      "B. Sarcoidosis",
+      "C. Kartagener syndrome",
+      "D. Tuberculosis",
+      "E. Pulmonary fibrosis"
+    ],
+    "answer": "C. Kartagener syndrome",
+    "explanation": "Kartagener syndrome is a subset of primary ciliary dyskinesia (PCD) characterized by the triad of bronchiectasis, chronic sinusitis, and situs inversus. It causes male infertility due to impaired sperm flagellar motility."
+  },
+  {
+    "question": "A 65-year-old man with metastatic lung adenocarcinoma develops increasing breathlessness over several hours. On examination, his trachea is deviated to the right, he has a hyper-resonant left hemithorax, and breath sounds are completely absent on the left. His blood pressure is 90/55 mmHg.",
+    "questionEnd": "What is the most appropriate immediate management?",
+    "options": [
+      "A. Urgent chest radiograph",
+      "B. Large-bore chest drain immediately",
+      "C. Needle decompression followed by chest drain",
+      "D. Bronchoscopy",
+      "E. CT thorax"
+    ],
+    "answer": "C. Needle decompression followed by chest drain",
+    "explanation": "This is a life-threatening tension pneumothorax causing hemodynamic instability (hypotension). This is a purely clinical diagnosis; treatment must never be delayed to obtain imaging. Immediate management consists of emergency needle decompression (typically via the 2nd intercostal space, mid-clavicular line) to relieve pressure, followed immediately by intercostal chest drain insertion."
+  },
+  {
+    "question": "A 49-year-old woman presents with erythema nodosum and exertional dyspnoea. Chest radiography demonstrates symmetrical bilateral hilar lymphadenopathy.",
+    "questionEnd": "Which diagnosis is most likely?",
+    "options": [
+      "A. Tuberculosis",
+      "B. Sarcoidosis",
+      "C. Lung carcinoma",
+      "D. Silicosis",
+      "E. Bronchiectasis"
+    ],
+    "answer": "B. Sarcoidosis",
+    "explanation": "Symmetrical bilateral hilar lymphadenopathy paired with erythema nodosum (painful red nodules over the shins) in a young-to-middle-aged adult is pathognomonic for acute sarcoidosis. When these features present alongside polyarthritis/arthralgia, it is specifically termed Löfgren syndrome."
+  },
+  {
+    "question": "A 73-year-old man presents with progressive dyspnoea and weight loss. Chest radiography demonstrates a large left pleural effusion. Pleural fluid analysis reveals: Pleural fluid/Serum Protein ratio >0.5, Pleural fluid/Serum LDH ratio >0.6, Pleural fluid pH: 7.05.",
+    "questionEnd": "What is the most appropriate management?",
+    "options": [
+      "A. Observation",
+      "B. Repeat thoracentesis in one month",
+      "C. Chest drain insertion",
+      "D. Oral antibiotics only",
+      "E. Pleurodesis"
+    ],
+    "answer": "C. Chest drain insertion",
+    "explanation": "Light's criteria confirms this is an exudative pleural effusion. Crucially, a pleural fluid pH < 7.20 denotes a complicated parapneumonic effusion or empyema. This indicates that the fluid is infected or highly inflammatory and cannot resolve with antibiotics alone; prompt intercostal chest drain insertion is mandatory to avoid loculation."
+  },
+  {
+    "question": "A 25-year-old woman presents with episodic wheeze, a cough, and chest tightness. Symptoms are particularly troublesome at night and after exercise. Clinic spirometry is entirely normal. Peak expiratory flow (PEF) recordings performed over two weeks demonstrate a diurnal variability of 25%.",
+    "questionEnd": "Which investigation finding would provide the strongest evidence supporting a diagnosis of asthma?",
+    "options": [
+      "A. Reduced TLCO",
+      "B. Fixed airflow obstruction",
+      "C. Significant reversibility following bronchodilator administration",
+      "D. Hyperinflation on chest radiograph",
+      "E. Elevated ESR"
+    ],
+    "answer": "C. Significant reversibility following bronchodilator administration",
+    "explanation": "Asthma is defined by variable, reversible airflow limitation. Demonstrating a post-bronchodilator increase in FEV1 of >12% and >200 mL offers clear confirmation. While peak flow variability >20% is highly suggestive, significant bronchodilator reversibility is a primary diagnostic standard."
+  },
+  {
+    "question": "A 56-year-old woman presents with recurrent episodes of wheeze, a cough, and fleeting pulmonary infiltrates on chest radiography. She has a long-standing history of asthma. Blood tests show eosinophils at 2.4 x 10^9/L and a markedly elevated total IgE level. A CT thorax demonstrates central bronchiectasis.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Eosinophilic granulomatosis with polyangiitis (EGPA)",
+      "B. Allergic bronchopulmonary aspergillosis (ABPA)",
+      "C. Chronic eosinophilic pneumonia",
+      "D. Tuberculosis",
+      "E. Hypersensitivity pneumonitis"
+    ],
+    "answer": "B. Allergic bronchopulmonary aspergillosis (ABPA)",
+    "explanation": "ABPA is a hypersensitivity reaction to Aspergillus fumigatus that occurs almost exclusively in patients with asthma or cystic fibrosis. Diagnostic features include peripheral eosinophilia, high total serum IgE, transient pulmonary infiltrates (\"fleeting shadows\"), and characteristically, central bronchiectasis."
+  },
+  {
+    "question": "A 44-year-old man presents with haemoptysis, chronic sinusitis, weight loss, and declining renal function. A chest CT demonstrates multiple bilateral cavitating pulmonary nodules. Urinalysis reveals microscopic haematuria and proteinuria.",
+    "questionEnd": "Which investigation is most likely to confirm the diagnosis?",
+    "options": [
+      "A. Anti-GBM antibodies",
+      "B. Serum ACE level",
+      "C. PR3-ANCA testing",
+      "D. Quantiferon-TB Gold",
+      "E. Aspergillus precipitins"
+    ],
+    "answer": "C. PR3-ANCA testing",
+    "explanation": "This multi-system presentation represents a classic pulmonary-renal syndrome caused by Granulomatosis with Polyangiitis (GPA, formerly Wegener's). It classically targets the upper respiratory tract (chronic sinusitis, saddle-nose deformity), lower respiratory tract (cavitating nodules), and kidneys (pauci-immune crescentic glomerulonephritis). It is strongly associated with proteinase 3 antineutrophil cytoplasmic antibodies (PR3-ANCA / c-ANCA)."
+  },
+  {
+    "question": "A 53-year-old man presents with increasing daytime somnolence, morning headaches, and loud snoring. His BMI is 42 kg/m²; Arterial blood gas analysis demonstrates: pH: 7.37, PaCO2: 7.0 kPa, PaO2: 7.8 kPa.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. COPD",
+      "B. Pulmonary embolism",
+      "C. Obesity hypoventilation syndrome",
+      "D. Asthma",
+      "E. Sarcoidosis"
+    ],
+    "answer": "C. Obesity hypoventilation syndrome",
+    "explanation": "OHS (Pickwickian syndrome) is defined by the triad of obesity (BMI ≥ 30 kg/m²), daytime hypercapnia (PaCO2 > 6.0 kPa or 45 mmHg), and sleep-disordered breathing during wakefulness, in the absence of alternative causes of hypoventilation (like severe advanced COPD)."
+  },
+  {
+    "question": "A 72-year-old man presents with fever, a cough productive of rusty sputum, and pleuritic chest pain. He is hypotensive with a blood pressure of 85/60 mmHg and a respiratory rate of 32 breaths per minute. A chest radiograph shows consolidation involving the right middle and lower lobes. Blood tests reveal a urea of 12.8 mmol/L, sodium of 132 mmol/L, and white cell count of 18 x 10^9/L.",
+    "questionEnd": "What is the most appropriate initial management?",
+    "options": [
+      "A. Oral amoxicillin at home",
+      "B. IV co-amoxiclav and clarithromycin",
+      "C. Oral doxycycline only",
+      "D. Nebulised bronchodilators only",
+      "E. Delay antibiotics until sputum culture results"
+    ],
+    "answer": "B. IV co-amoxiclav and clarithromycin",
+    "explanation": "This patient has severe community-acquired pneumonia (CAP), graded using the CURB-65 scoring system. He scores 3 points: Urea > 7 mmol/L, Respiratory rate > 30, and Blood pressure < 90/60 mmHg. A CURB-65 score ≥ 3 indicates severe pneumonia requiring urgent admission and empirical broad-spectrum intravenous dual antibiotics (e.g., a beta-lactam combined with a macrolide to cover atypical pathogens)."
+  },
+  {
+    "question": "A 58-year-old woman presents with a chronic dry cough and progressive exertional breathlessness. Pulmonary function testing reveals a reduced FVC, a normal FEV1/FVC ratio, and a reduced total lung capacity (TLC).",
+    "questionEnd": "Which pattern of ventilatory defect is present?",
+    "options": [
+      "A. Obstructive",
+      "B. Restrictive",
+      "C. Mixed obstructive and restrictive",
+      "D. Variable extrathoracic obstruction",
+      "E. Normal lung function"
+    ],
+    "answer": "B. Restrictive",
+    "explanation": "A restrictive lung defect is characterized by a reduction in lung volumes (reduced FVC and total lung capacity) with a preserved or elevated FEV1/FVC ratio (typically > 0.70 or 70%). This contrasts with obstructive deficits (like COPD or asthma) where the ratio drops."
+  },
+  {
+    "question": "A 45-year-old man presents with a chronic cough, low-grade fever, and weight loss. He has recently emigrated from India. A chest radiograph shows bilateral upper lobe cavitating lesions. Sputum microscopy is positive for acid-fast bacilli.",
+    "questionEnd": "What is the most appropriate initial treatment regimen?",
+    "options": [
+      "A. Rifampicin and isoniazid only",
+      "B. Rifampicin, isoniazid, pyrazinamide, and ethambutol",
+      "C. Streptomycin and ethambutol only",
+      "D. Isoniazid monotherapy",
+      "E. Fluoroquinolone monotherapy"
+    ],
+    "answer": "B. Rifampicin, isoniazid, pyrazinamide, and ethambutol",
+    "explanation": "Sputum positive for acid-fast bacilli confirms active pulmonary tuberculosis. The standard, evidence-based initial treatment consists of an intensive phase using four drugs (RIPE: Rifampicin, Isoniazid, Pyrazinamide, and Ethambutol) for 2 months, followed by a 4-month continuation phase of Rifampicin and Isoniazid."
+  },
+  {
+    "question": "A 62-year-old man is admitted with a fever, productive cough, and pleuritic chest pain. Chest radiography demonstrates right lower lobe consolidation.",
+    "questionEnd": "Which organism is the most common cause of community-acquired pneumonia in adults?",
+    "options": [
+      "A. Mycoplasma pneumoniae",
+      "B. Legionella pneumophila",
+      "C. Staphylococcus aureus",
+      "D. Streptococcus pneumoniae",
+      "E. Klebsiella pneumoniae"
+    ],
+    "answer": "D. Streptococcus pneumoniae",
+    "explanation": "Streptococcus pneumoniae (pneumococcus) remains the single most common bacterial pathogen isolated in community-acquired pneumonia across all age groups worldwide."
+  },
+  {
+    "question": "A 63-year-old man with known small cell lung cancer presents with worsening dyspnoea and facial swelling. On examination, he has distended neck veins and prominent collateral veins visible over the chest wall. A chest radiograph shows a right hilar mass with mediastinal widening.",
+    "questionEnd": "What is the most appropriate immediate management?",
+    "options": [
+      "A. Oral steroids only",
+      "B. Urgent radiotherapy",
+      "C. Chemotherapy only",
+      "D. High-dose antibiotics",
+      "E. Thoracic surgery referral"
+    ],
+    "answer": "B. Urgent radiotherapy",
+    "explanation": "This clinical picture describes superior vena cava obstruction (SVCO), an oncological emergency caused by external compression of the SVC by a mediastinal or hilar tumor mass. Immediate management involves securing the airway, elevating the patient's head, giving high-dose corticosteroids to reduce surrounding edema, and arranging urgent radiotherapy (or endovascular stenting) to relieve the obstruction."
+  },
+  {
+    "question": "A 54-year-old woman presents with progressive breathlessness and a dry cough. She has never smoked. Examination reveals bilateral fine end-inspiratory crackles at both lung bases and finger clubbing. Pulmonary function testing demonstrates a reduced FVC, reduced TLC, and a reduced TLCO.",
+    "questionEnd": "Which diagnosis is most likely?",
+    "options": [
+      "A. COPD",
+      "B. Idiopathic pulmonary fibrosis",
+      "C. Asthma",
+      "D. Pulmonary embolism",
+      "E. Acute bronchitis"
+    ],
+    "answer": "B. Idiopathic pulmonary fibrosis",
+    "explanation": "IPF typically occurs in older individuals presenting with subacute exertional dyspnea, dry cough, finger clubbing, and bilateral fine end-inspiratory \"Velcro-like\" crackles. The lung function demonstrates a classic restrictive physiology with impaired gas exchange (TLCO)."
+  },
+  {
+    "question": "A 69-year-old retired shipyard worker is referred to the respiratory clinic because of progressive exertional breathlessness over the past year. He has a 20-pack-year smoking history but stopped smoking 15 years ago. He reports occasional dull right-sided chest discomfort. On examination, there is reduced expansion of the right hemithorax and dullness to percussion at the right lung base. A chest radiograph demonstrates a moderate right-sided pleural effusion and diffuse pleural thickening. Pleural fluid aspiration reveals an exudative effusion; cytological examination is negative for malignant cells. A contrast-enhanced CT scan demonstrates circumferential pleural thickening involving the mediastinal pleura.",
+    "questionEnd": "What is the most appropriate next step in establishing the diagnosis?",
+    "options": [
+      "A. Repeat pleural fluid cytology",
+      "B. Bronchoscopy",
+      "C. CT-guided pleural biopsy",
+      "D. Sputum cytology",
+      "E. Ventilation–perfusion scan"
+    ],
+    "answer": "C. CT-guided pleural biopsy",
+    "explanation": "The clinical markers point heavily toward malignant mesothelioma (history of shipyard employment implying asbestos exposure, pleural effusion, chest pain, and nodular circumferential/mediastinal pleural thickening on CT). Pleural fluid cytology has a notoriously low diagnostic yield for mesothelioma (often < 30%). Therefore, a histological tissue diagnosis via image-guided (CT) pleural biopsy or video-assisted thoracoscopic surgery (VATS) is necessary."
+  },
+  {
+    "question": "A 61-year-old smoker presents with weight loss and haemoptysis. A CT thorax reveals a large central hilar mass. Laboratory investigations reveal a corrected serum calcium level of 3.2 mmol/L.",
+    "questionEnd": "Which lung cancer subtype is most likely?",
+    "options": [
+      "A. Adenocarcinoma",
+      "B. Small cell carcinoma",
+      "C. Squamous cell carcinoma",
+      "D. Large cell carcinoma",
+      "E. Carcinoid tumour"
+    ],
+    "answer": "C. Squamous cell carcinoma",
+    "explanation": "Squamous cell lung carcinomas are classically central, hilar masses strongly associated with a heavy smoking history. They are uniquely prone to causing hypercalcaemia due to parathyroid hormone-related peptide (PTHrP) tumor secretion. Adenocarcinoma is typically peripheral and less associated with hypercalcemia."
+  },
+  {
+    "question": "A 62-year-old lifelong non-smoker undergoes investigation for a persistent cough. A CT thorax demonstrates a peripheral adenocarcinoma of the lung measuring 2.5 cm in diameter. A PET-CT scan shows no nodal involvement or distant metastases. Pulmonary function testing demonstrates excellent respiratory reserve.",
+    "questionEnd": "What is the most appropriate treatment strategy?",
+    "options": [
+      "A. Palliative chemotherapy",
+      "B. Radical radiotherapy",
+      "C. Surgical lobectomy with curative intent",
+      "D. Immunotherapy alone",
+      "E. Observation with serial CT imaging"
+    ],
+    "answer": "C. Surgical lobectomy with curative intent",
+    "explanation": "This patient has an early-stage, localized non-small cell lung cancer (NSCLC) staging at T1N0M0. Because there is no nodal or distant metastatic spread and the patient has the respiratory fitness to tolerate structural lung resection, a surgical lobectomy offers the highest absolute probability of structural cure."
+  },
+  {
+    "question": "A 35-year-old man develops sudden-onset right-sided pleuritic chest pain and dyspnoea while resting. He is tall and slim, with no previous respiratory history. Physical examination reveals reduced breath sounds, a hyper-resonant percussion note, and decreased chest expansion over the right hemithorax.",
+    "questionEnd": "What is the most likely diagnosis?",
+    "options": [
+      "A. Pulmonary oedema",
+      "B. Pleural effusion",
+      "C. Primary spontaneous pneumothorax",
+      "D. Asthma",
+      "E. Pulmonary fibrosis"
+    ],
+    "answer": "C. Primary spontaneous pneumothorax",
+    "explanation": "Primary spontaneous pneumothoraces classically affect young, tall, slender men due to the rupture of subpleural apical blebs. The examination findings of hyper-resonance paired with absent or quiet breath sounds on the affected side are diagnostic."
+  }
+]
+</script>
+{% endblock %}
