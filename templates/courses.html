@@ -3,12 +3,103 @@
 {% block title %}Courses{% endblock %}
 {% block customCss %}
     {{ super() }}
+    <style>
+        .upcoming-tab {
+            color: #664d03;
+            background-color: rgba(255, 193, 7, 0.14);
+            border: 1px solid rgba(255, 193, 7, 0.55) !important;
+            border-bottom-color: transparent !important;
+            font-weight: 600;
+            margin-left: 0.25rem;
+            margin-right: 0.25rem;
+        }
+
+        .upcoming-tab:hover,
+        .upcoming-tab:focus-visible {
+            color: #4d3800;
+            background-color: rgba(255, 193, 7, 0.24);
+        }
+
+        .upcoming-tab.active {
+            color: #212529 !important;
+            background-color: #ffc107 !important;
+            border-color: #ffc107 !important;
+            font-weight: 700;
+        }
+
+        .upcoming-section {
+            background-color: rgba(255, 193, 7, 0.06);
+            border: 1px solid rgba(255, 193, 7, 0.45);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+        }
+
+        .upcoming-section-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.25rem;
+            padding-bottom: 0.875rem;
+            border-bottom: 1px solid rgba(255, 193, 7, 0.35);
+        }
+
+        .upcoming-icon-box {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 0.5rem;
+            background-color: #ffc107;
+            color: #212529;
+            flex-shrink: 0;
+        }
+
+        .upcoming-accordion .accordion-item {
+            border-color: rgba(255, 193, 7, 0.45);
+        }
+
+        .upcoming-accordion .accordion-button:not(.collapsed) {
+            background-color: rgba(255, 193, 7, 0.16);
+            color: inherit;
+            box-shadow: inset 0 -1px 0 rgba(255, 193, 7, 0.35);
+        }
+
+        .upcoming-accordion .accordion-button:focus {
+            border-color: rgba(255, 193, 7, 0.65);
+            box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.25);
+        }
+
+        [data-bs-theme="dark"] .upcoming-tab {
+            color: #ffda6a;
+            background-color: rgba(255, 193, 7, 0.12);
+            border-color: rgba(255, 193, 7, 0.45) !important;
+        }
+
+        [data-bs-theme="dark"] .upcoming-tab:hover,
+        [data-bs-theme="dark"] .upcoming-tab:focus-visible {
+            color: #ffe69c;
+            background-color: rgba(255, 193, 7, 0.22);
+        }
+
+        [data-bs-theme="dark"] .upcoming-section {
+            background-color: rgba(255, 193, 7, 0.07);
+            border-color: rgba(255, 193, 7, 0.4);
+        }
+    </style>
 {% endblock %}
 
 {% block content %}
 
 <h1 class="text-center fw-bold mb-4 h2">Courses</h1>
 <ul class="nav nav-tabs justify-content-center mb-3">
+    <li class="nav-item">
+        <button class="nav-link upcoming-tab d-inline-flex align-items-center gap-2" data-bs-toggle="tab" data-bs-target="#upcoming">
+            <i class="bi bi-calendar2-plus"></i>
+            <span>New &amp; Upcoming</span>
+            <span class="badge bg-warning text-dark">New</span>
+        </button>
+    </li>
     <li class="nav-item">
         <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#mrcp1">
             MRCP 1
@@ -103,6 +194,71 @@
 {{ course_section('medicine', medicine_courses) }}
 {{ course_section('paces', paces_courses) }}
 {{ course_section('free', free_courses) }}
+
+<div class="tab-pane fade" id="upcoming">
+    <div class="upcoming-section">
+        <div class="upcoming-section-header">
+            <span class="upcoming-icon-box" aria-hidden="true">
+                <i class="bi bi-calendar2-event fs-5"></i>
+            </span>
+            <div>
+                <h2 class="h5 fw-bold mb-0">New &amp; Upcoming Courses</h2>
+                <p class="text-body-secondary small mb-0">Newly launched batches and upcoming training sessions with Dr. NLT.</p>
+            </div>
+        </div>
+
+        {% if upcoming_courses %}
+        <div class="accordion upcoming-accordion" id="accordion-upcoming">
+            {% for course in upcoming_courses %}
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-bold d-flex align-items-center gap-2"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#course{{ course.id }}">
+                        <span class="badge bg-warning text-dark">Upcoming</span>
+                        <span>{{ course.name }}</span>
+                    </button>
+                </h2>
+
+                <div id="course{{ course.id }}"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#accordion-upcoming">
+                    <div class="accordion-body">
+
+                        {% if course.image %}
+                        <img src="{{ url_for('static', filename=course.image) }}"
+                             class="img-fluid rounded mb-3"
+                             alt="{{ course.name }}">
+                        {% endif %}
+
+                        <h5>Description</h5>
+                        <p style="white-space: pre-line;">{{ course.description|urlize(target='_blank') }}</p>
+
+                        {% if course.contents %}
+                        <h5>Contents</h5>
+                        <p style="white-space: pre-line;">{{ course.contents|urlize(target='_blank') }}</p>
+                        {% endif %}
+
+                        {% if course.fees %}
+                        <h5>Fees</h5>
+                        <p style="white-space: pre-line;">{{ course.fees|urlize(target='_blank') }}</p>
+                        {% endif %}
+
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        {% else %}
+        <div class="text-center py-4">
+            <i class="bi bi-calendar2-plus fs-2 text-warning d-block mb-2" aria-hidden="true"></i>
+            <p class="fw-semibold mb-1">No upcoming courses announced yet</p>
+            <p class="text-body-secondary small mb-0">New batches and upcoming courses will appear here soon. Check back or explore our current modules in the other tabs.</p>
+        </div>
+        {% endif %}
+    </div>
+</div>
 
 </div>
 

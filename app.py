@@ -89,7 +89,8 @@ def courses():
         mrcp2_courses=Course.query.filter_by(category="MRCP2").order_by(Course.display_order).all(),
         medicine_courses=Course.query.filter_by(category="MEDICINE").order_by(Course.display_order).all(),
         paces_courses=Course.query.filter_by(category="PACES").order_by(Course.display_order).all(),
-        free_courses=Course.query.filter_by(category="Free Courses").order_by(Course.display_order).all()
+        free_courses=Course.query.filter_by(category="Free Courses").order_by(Course.display_order).all(),
+        upcoming_courses=Course.query.filter_by(category="New & Upcoming").order_by(Course.display_order).all()
     )
 
 
